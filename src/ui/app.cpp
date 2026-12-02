@@ -461,7 +461,11 @@ int App::run(HINSTANCE, const std::wstring& cmdLine) {
         if (!PostMessageW(App::get().mainHwnd(), WM_APP + 43, 0, reinterpret_cast<LPARAM>(c))) delete c;
     };
     e.onEvent = [](EngineEvent ev, const std::string& id) {
-        if (ev == EngineEvent::Completed && !id.empty()) { after::finished(id); sound::play(sound::Event::Complete); }
+        if (ev == EngineEvent::Completed && !id.empty()) {
+            after::finished(id);
+            sound::play(sound::Event::Complete);
+            App::get().checkUpdatesIfStale();   // a good moment to look: the download is done, nothing is interrupted
+        }
         if (ev == EngineEvent::Failed && !id.empty()) {   // the first failure only: automatic retries don't ring again
             Task t;
             if (Engine::get().find(id, t) && !t.hidden && t.autoTries == 0) sound::play(sound::Event::Failed);
@@ -604,11 +608,21 @@ void App::offerUpdate(bool manual, bool atStart) {
         if (manual) ui::askBox(owner, "Check for updates", u.error.empty() ? "You have the newest DDM (" DDM_VERSION ")." : u.error, {"OK"}, 0);
         return;
     }
+    // How often this one version has been announced: at most three times, and never twice in a day. A version
+    // already announced that many times is not brought up again, however often DDM is started — only a check
+    // the person asks for themselves still answers.
+    const long long day = nowMs() / 86400000;
     std::string mark = joinPath(dataDir(), "update-offered.txt"), last;
     readFile(mark, last);
-    std::string today = u.version + " " + std::to_string(nowMs() / 86400000);
-    if (!manual && !atStart && trim(last) == today && !settings().autoUpdate) return;   // found while DDM runs: asked at most once a day (at every start: always)
-    writeFileAtomic(mark, today);
+    auto f = split(trim(last), ' ');
+    bool sameVersion = !f.empty() && f[0] == u.version;
+    int shown = sameVersion && f.size() > 1 ? atoi(f[1].c_str()) : 0;
+    long long lastDay = sameVersion && f.size() > 2 ? atoll(f[2].c_str()) : -1;
+    if (!manual && !settings().autoUpdate) {
+        if (shown >= 3) return;          // already said three times: it would only be nagging
+        if (lastDay == day) return;      // already said today
+    }
+    if (!manual) writeFileAtomic(mark, u.version + " " + std::to_string(shown + 1) + " " + std::to_string(day));
     if (!manual && settings().autoUpdate && !u.setup.empty()) {   // fetched quietly; DDM asks only once it's ready to install
         std::string setup = u.setup;
         HWND hw = mainHwnd();
@@ -676,9 +690,28 @@ void App::showOptions() { ui::showOptionsWindow(mainHwnd()); }
 void App::showHelp() { ui::showHelpWindow(mainHwnd()); }
 void App::showAbout() { ui::showAboutWindow(mainHwnd()); }
 
+// Is this path inside the folder the person chose, rather than one of DDM's own? While a download runs its
+// data sits in DDM's parts folder under a working name, and showing somebody that folder hands them a list of
+// .ddmpart files instead of their download. Nothing outside their own folder is ever opened or pointed at.
+static bool inDownloadFolder(const std::string& path, const std::string& dir) {
+    if (path.empty() || dir.empty()) return false;
+    auto tidy = [](std::string s) {
+        while (!s.empty() && (s.back() == '\\' || s.back() == '/')) s.pop_back();
+        return s;
+    };
+    return iequals(tidy(dirName(path)), tidy(dir));
+}
+
 void App::openFile(const std::string& id) {
     Task t;
     if (!Engine::get().find(id, t)) return;
+    if (t.state != State::Complete && !fileExists(t.path())) {
+        ui::askBox(mainHwnd(), "Open",
+                   "This download hasn't finished yet, so there's no file to open.\n\n"
+                   "DDM will save it as " + t.fileName + " in " + t.dir + " once it's done.",
+                   {"OK"}, 0);
+        return;
+    }
     if (!fileExists(t.path())) { ui::askBox(mainHwnd(), "Open", "The file isn't in " + t.dir + " any more (moved or deleted).", {"OK"}, 0); return; }
     if (t.scanState == "threat" &&
         ui::askBox(mainHwnd(), "Threat found", t.scanNote + "\n\nOpening it could harm your computer.", {"Don't open", "Open anyway"}, 0) != 1) return;
@@ -688,7 +721,9 @@ void App::openFile(const std::string& id) {
 void App::openFolder(const std::string& id) {
     Task t;
     if (!Engine::get().find(id, t)) return;
-    std::string target = fileExists(t.path()) ? t.path() : (fileExists(t.partPath()) ? t.partPath() : "");
+    std::string target;
+    if (fileExists(t.path())) target = t.path();
+    else if (inDownloadFolder(t.partPath(), t.dir) && fileExists(t.partPath())) target = t.partPath();
     if (!target.empty()) {
         PIDLIST_ABSOLUTE pidl = ILCreateFromPathW(W(target).c_str());
         if (pidl) { SHOpenFolderAndSelectItems(pidl, 0, nullptr, 0); ILFree(pidl); return; }

@@ -422,7 +422,7 @@ public:
         size_t n = tree.chosen().size();
         int64_t sz = 0;
         for (size_t i : tree.chosen()) sz += std::max<int64_t>(0, idx.entries[i].size);
-        go.setText(n ? (isTorrent() ? "Download " : "Download ") + std::to_string(n) + (n == 1 ? " file" : " files") + " (" + formatBytes(sz) + ")" : "Download selected");
+        go.setText(n ? std::string("Download ") + std::to_string(n) + (n == 1 ? " file" : " files") + " (" + formatBytes(sz) + ")" : "Download selected");
         EnableWindow(go.hwnd(), n > 0 && !busy);
         layout();
     }

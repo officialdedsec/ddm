@@ -8,7 +8,7 @@ SetCompressor /SOLID lzma
 !define APP "DDM"
 !define FULL "DDM - DedSec Download Manager"
 !ifndef VER
-  !define VER "4.3.3"
+  !define VER "4.4.2"
 !endif
 !define ORG "DedSec Cyber Security Research Institute"
 !define UNINST "Software\Microsoft\Windows\CurrentVersion\Uninstall\DDM"
@@ -101,7 +101,9 @@ Section "DDM" SecMain
   File "..\out\ddmhost.exe"
   File "..\out\ffmpeg.exe"
   File "..\out\sites.json"
-  File "..\out\sites.json.sig"
+  ; the two signatures are shipped with an official build and missing from one somebody built themselves; DDM
+  ; checks every signature it does have and falls back to its built-in rules when sites.json has none
+  File /nonfatal "..\out\sites.json.sig"
   File "THIRD-PARTY-NOTICES.txt"
   File "/oname=LICENSE.txt" "..\LICENSE"
   File /nonfatal "..\out\DDM.exe.sig"

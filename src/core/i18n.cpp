@@ -26,7 +26,13 @@ struct Table {
 };
 
 std::mutex g_mu;
-std::map<std::string, Table> g_tables;   // every language found, by code
+// Where each language's text lives, and the few words of its header. A table is built from these only when
+// somebody actually reads in that language: all ten together are well over a megabyte of text, and DDM shows
+// one at a time, so parsing them all at startup spent both memory and time on nine nobody asked for.
+struct Source { std::wstring resource; std::string file; };
+std::map<std::string, std::vector<Source>> g_sources;
+std::map<std::string, Language> g_heads;   // code -> its name, in its own language
+std::map<std::string, Table> g_tables;     // only the ones in use
 bool g_loaded = false;
 std::string g_code;                      // current ("" = English)
 const Table* g_cur = nullptr;
@@ -135,20 +141,55 @@ void merge(const std::string& text) {
     }
 }
 
-void loadAll() {   // (g_mu held)
+void noteSource(const std::string& text, const Source& src) {   // (g_mu held) its header only
+    Table t;
+    parse(text, t, true);
+    if (t.lang.code.empty() || t.lang.code == "en") return;
+    Language& h = g_heads[t.lang.code];
+    if (h.code.empty()) h = t.lang;
+    if (!t.lang.name.empty()) h.name = t.lang.name;
+    if (!t.lang.english.empty()) h.english = t.lang.english;
+    h.rtl = t.lang.rtl || h.rtl;
+    g_sources[t.lang.code].push_back(src);
+}
+
+void loadAll() {   // (g_mu held) finds the languages; does not read them in
     if (g_loaded) return;
     g_loaded = true;
     std::vector<std::wstring> names;
     EnumResourceNamesW(nullptr, RT_RCDATA, onResource, reinterpret_cast<LONG_PTR>(&names));
-    for (auto& n : names) merge(resourceText(n.c_str()));
+    for (auto& n : names) {
+        std::string text = resourceText(n.c_str());
+        Source s; s.resource = n;
+        noteSource(text.substr(0, std::min<size_t>(text.size(), 1024)), s);
+    }
     std::string dir = joinPath(dataDir(), "lang");   // your own or corrected translations
     for (auto& f : listDir(dir)) {
         if (lower(extOf(f)) != "txt") continue;
-        std::string text;
-        if (readFile(joinPath(dir, f), text) && text.size() < 8 * 1024 * 1024) merge(text);
+        std::string text, path = joinPath(dir, f);
+        if (!readFile(path, text) || text.size() >= 8 * 1024 * 1024) continue;
+        Source s; s.file = path;
+        noteSource(text.substr(0, std::min<size_t>(text.size(), 1024)), s);
     }
-    for (auto& kv : g_tables)   // longest first: the most specific sentence wins when two fit
-        std::stable_sort(kv.second.templates.begin(), kv.second.templates.end(), [](const Template& a, const Template& b) { return a.litLen > b.litLen; });
+}
+
+// The table for one language, read in the first time it is asked for. (g_mu held)
+const Table* tableFor(const std::string& code) {
+    loadAll();
+    auto have = g_tables.find(code);
+    if (have != g_tables.end()) return &have->second;
+    auto src = g_sources.find(code);
+    if (src == g_sources.end()) return nullptr;
+    for (auto& s : src->second) {
+        std::string text = s.file.empty() ? resourceText(s.resource.c_str()) : std::string();
+        if (!s.file.empty() && !readFile(s.file, text)) continue;
+        merge(text);   // the person's own file comes after the built-in one, so it wins
+    }
+    auto it = g_tables.find(code);
+    if (it == g_tables.end()) return nullptr;
+    // longest first: the most specific sentence wins when two fit
+    std::stable_sort(it->second.templates.begin(), it->second.templates.end(), [](const Template& a, const Template& b) { return a.litLen > b.litLen; });
+    return &it->second;
 }
 
 // does `s` fit the template? caps = the changing parts
@@ -254,7 +295,7 @@ std::vector<Language> languages() {
     Language en;
     en.code = "en"; en.name = "English"; en.english = "English";
     v.push_back(en);
-    for (auto& kv : g_tables) v.push_back(kv.second.lang);
+    for (auto& kv : g_heads) v.push_back(kv.second);
     std::sort(v.begin() + 1, v.end(), [](const Language& a, const Language& b) { return a.english < b.english; });
     return v;
 }
@@ -264,23 +305,32 @@ std::string systemLanguage() {
     typedef int(WINAPI * L2N)(LCID, LPWSTR, int, DWORD);
     auto f = reinterpret_cast<L2N>(GetProcAddress(GetModuleHandleW(L"kernel32.dll"), "LCIDToLocaleName"));
     if (!f || !f(MAKELCID(GetUserDefaultUILanguage(), SORT_DEFAULT), name, LOCALE_NAME_MAX_LENGTH, 0)) return "";
-    std::string full = U(name);                 // "pt-BR", "bn-BD"
+    std::string full = U(name);                 // "pt-BR", "bn-BD", "zh-Hans-CN"
     std::string base = full.substr(0, full.find('-'));
     std::lock_guard<std::mutex> l(g_mu);
     loadAll();
-    if (g_tables.count(full)) return full;
-    if (g_tables.count(base)) return base;
-    for (auto& kv : g_tables) if (kv.first.substr(0, kv.first.find('-')) == base) return kv.first;   // pt -> pt-BR
+    if (base == "zh") {   // Windows says zh-CN, zh-SG, zh-TW, zh-HK, zh-MO or zh-Hans-…/zh-Hant-…
+        std::string low = lower(full);
+        bool traditional = low.find("hant") != std::string::npos || endsWith(low, "-tw") || endsWith(low, "-hk") || endsWith(low, "-mo");
+        std::string want = traditional ? "zh-Hant" : "zh-Hans";
+        if (g_heads.count(want)) return want;
+    }
+    if (g_heads.count(full)) return full;
+    if (g_heads.count(base)) return base;
+    for (auto& kv : g_heads) if (kv.first.substr(0, kv.first.find('-')) == base) return kv.first;   // pt -> pt-BR
     return "";
 }
 
 void setLanguage(const std::string& code) {
     std::lock_guard<std::mutex> l(g_mu);
-    loadAll();
-    auto it = g_tables.find(code);
-    g_cur = it == g_tables.end() ? nullptr : &it->second;
+    const Table* t = tableFor(code);
+    g_cur = t;
     g_code = g_cur ? code : "";
     g_cache.clear();
+    // the language DDM was reading in before is no longer needed
+    for (auto it = g_tables.begin(); it != g_tables.end();) {
+        if (&it->second == g_cur) ++it; else it = g_tables.erase(it);
+    }
 }
 
 const std::string& current() { static std::string en = "en"; return g_code.empty() ? en : g_code; }

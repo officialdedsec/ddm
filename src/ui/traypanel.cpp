@@ -92,7 +92,7 @@ void place(HWND h, bool first) {
     else if (at.x < wa.left) { x = wa.left + gap; y = at.y - hgt / 2; }          // on the left
     x = std::max<int>(wa.left + gap, std::min<int>(x, wa.right - w - gap));
     y = std::max<int>(wa.top + gap, std::min<int>(y, wa.bottom - hgt - gap));
-    SetWindowPos(h, HWND_TOPMOST, x, y + (first ? 0 : 0), w, hgt, SWP_NOACTIVATE);
+    SetWindowPos(h, HWND_TOPMOST, x, y, w, hgt, SWP_NOACTIVATE);
 }
 
 void refresh(HWND h) {
@@ -117,7 +117,7 @@ void paint(HWND h, HDC dc, RECT rc) {
     RECT t1{lg.right + S(12), S(12), rc.right - S(16), S(32)};
     text(dc, "DedSec Download Manager", t1, P.text, fontBold(), DT_LEFT | DT_SINGLELINE | DT_VCENTER);
     RECT t2{lg.right + S(12), S(32), rc.right - S(16), S(50)};
-    std::string sum = g_running ? std::to_string(g_running) + (g_running == 1 ? " downloading · " : " downloading · ") + formatKBps(glidedSpeed("*tray*", g_speed))
+    std::string sum = g_running ? std::to_string(g_running) + " downloading · " + formatKBps(glidedSpeed("*tray*", g_speed))
                     : g_rows.empty() ? "Nothing is downloading" : "Nothing is downloading right now";
     text(dc, sum, t2, g_running ? P.accent : P.muted, fontSmall(), DT_LEFT | DT_SINGLELINE | DT_VCENTER);
     RECT sep{S(12), headH() - S(4), rc.right - S(12), headH() - S(3)};

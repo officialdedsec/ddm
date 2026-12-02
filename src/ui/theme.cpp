@@ -73,6 +73,28 @@ const wchar_t* uiFace() {
     const wchar_t* pick = L"Segoe UI";
     if (c == "bn") pick = faceInstalled(L"Nirmala UI") ? L"Nirmala UI" : faceInstalled(L"Vrinda") ? L"Vrinda" : L"Segoe UI";
     else if (c == "hi") pick = faceInstalled(L"Nirmala UI") ? L"Nirmala UI" : faceInstalled(L"Mangal") ? L"Mangal" : L"Segoe UI";
+    // Chinese: Segoe UI has no Chinese characters, so Windows would fall back face by face and the text would
+    // look pieced together. These are the faces Windows itself uses, newest first, back to Windows 7's.
+    else if (c == "zh-Hans")
+        pick = faceInstalled(L"Microsoft YaHei UI") ? L"Microsoft YaHei UI"
+             : faceInstalled(L"Microsoft YaHei") ? L"Microsoft YaHei"
+             : faceInstalled(L"SimSun") ? L"SimSun" : L"Segoe UI";
+    else if (c == "zh-Hant")
+        pick = faceInstalled(L"Microsoft JhengHei UI") ? L"Microsoft JhengHei UI"
+             : faceInstalled(L"Microsoft JhengHei") ? L"Microsoft JhengHei"
+             : faceInstalled(L"PMingLiU") ? L"PMingLiU" : L"Segoe UI";
+    // Japanese, Korean and Thai are the same story: Segoe UI has none of their letters.
+    else if (c == "ja")
+        pick = faceInstalled(L"Yu Gothic UI") ? L"Yu Gothic UI"
+             : faceInstalled(L"Meiryo UI") ? L"Meiryo UI"
+             : faceInstalled(L"MS UI Gothic") ? L"MS UI Gothic" : L"Segoe UI";
+    else if (c == "ko")
+        pick = faceInstalled(L"Malgun Gothic") ? L"Malgun Gothic"
+             : faceInstalled(L"Gulim") ? L"Gulim" : L"Segoe UI";
+    else if (c == "th")
+        pick = faceInstalled(L"Leelawadee UI") ? L"Leelawadee UI"
+             : faceInstalled(L"Leelawadee") ? L"Leelawadee"
+             : faceInstalled(L"Tahoma") ? L"Tahoma" : L"Segoe UI";
     return pick;
 }
 

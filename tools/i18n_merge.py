@@ -27,6 +27,9 @@ def main(code):
         if idx < 0 or idx >= len(table):
             print('%s:%d: no line %s' % (code, n, m.group(1) + m.group(2))); bad += 1; continue
         en, to = table[idx], m.group(3).strip()
+        # an English text that begins or ends with a space is joined onto other text: the translation needs it too
+        if en[:1] == ' ' and to[:1] != ' ': to = ' ' + to
+        if en[-1:] == ' ' and to[-1:] != ' ': to = to + ' '
         if not to or (to == en and not re.search(r'\{\d\}', en)):   # (a template kept as it is still matters: its parts get translated)
             continue
         if sorted(re.findall(r'\{\d\}', en)) != sorted(re.findall(r'\{\d\}', to)):

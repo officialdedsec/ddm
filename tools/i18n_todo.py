@@ -6,6 +6,7 @@ SKIP = [r'\\r\\n', r'Mozilla/5\.0', r'User Data', r'\\\\', r'\|\*', r'^HLP_', r'
         r'ytInitialData', r"default-src", r'^text/html', r'^avi mpg', r'^doc docx', r'^exe msi', r'^mp3 wav', r'^zip rar', r'^bytes \*/', r'youtubei',
         r'SOCS=', r'^Accept-Encoding', r'^Content-Type', r'^\d\d\d [A-Z]', r'^(Bad Request|Method Not Allowed|No Content|Not Found|Range Not Satisfiable|Service Unavailable|Too Many Requests|Partial Content|unknown request|bad request|access denied|not found)$',
         r'^(facebook|instagram|tiktok|log in|log into|make your day|for you|sign in)', r'^URL:Magnet', r'^(Epic Games|OBS Studio|Opera GX|Chrome|Edge|Firefox|Google Chrome|Microsoft Edge|Mozilla Firefox|Yandex Browser|Microsoft Defender|Internet Download Manager|Free Download Manager|Neat Download Manager|Xtreme Download Manager|Tor|Ethernet|CRC-32|Ag|KB/s|MB/s|MBytes|English|DDM|DedSec Download Manager)$',
+        r'^\d+(\.\d+)? (B|KB|MB|GB|TB)(/s)?$', r'^\d+ kbps$', r'^DDM — DedSec Download Manager$',
         r'^Ctrl\+|^Shift\+|^Alt\+|^Del$', r'^%zu', r'^\\xEF', r'^\{1\}\.\{2\} KB/s$', r'^\{1\} (KB/s|MB/s|kbps)$', r'^DDM \{1\}$', r'^\{1\}  \(\{2\} bytes\)$', r'^\{1\} × \{2\}', r'^\{1\}\|\{2\}',
         r'^Opera Software', r'^Microsoft Security', r'^Windows Defender\\', r'^Vivaldi', r'^Yandex\\', r'^Chromium', r'^Google\\', r'^BraveSoftware', r'^\\xEF']
 lines = []

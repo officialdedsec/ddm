@@ -71,12 +71,12 @@ static bool trackLeave(HWND h) {
 
 // ---------------------------------------------------------------- menus
 namespace {
-struct MenuData { std::string text, shortcut; bool separator, bold, checked, disabled, hasSub; };
+struct MenuData { std::string text, shortcut, image; bool separator, bold, checked, disabled, hasSub; };
 std::vector<std::unique_ptr<MenuData>> g_menuData;   // lives until the next menu is built
 
 void addItems(HMENU m, const std::vector<MenuItem>& items) {
     for (auto& it : items) {
-        auto d = std::make_unique<MenuData>(MenuData{it.text, it.shortcut, it.separator, it.bold, it.checked, it.disabled, !it.sub.empty()});
+        auto d = std::make_unique<MenuData>(MenuData{it.text, it.shortcut, it.image, it.separator, it.bold, it.checked, it.disabled, !it.sub.empty()});
         UINT flags = MF_OWNERDRAW | (it.disabled ? MF_GRAYED : 0) | (it.checked ? MF_CHECKED : 0);
         if (it.separator) AppendMenuW(m, MF_OWNERDRAW | MF_SEPARATOR, 0, reinterpret_cast<LPCWSTR>(d.get()));
         else if (!it.sub.empty()) { HMENU s = CreatePopupMenu(); addItems(s, it.sub); AppendMenuW(m, flags | MF_POPUP, reinterpret_cast<UINT_PTR>(s), reinterpret_cast<LPCWSTR>(d.get())); }
@@ -119,7 +119,7 @@ bool handleMenuMeasure(LPARAM l) {
     SIZE a = textSize(dc, d->text, d->bold ? fontBold() : fontUI());
     SIZE b = textSize(dc, d->shortcut, fontUI());
     ReleaseDC(nullptr, dc);
-    mi->itemWidth = static_cast<UINT>(S(36) + a.cx + (d->shortcut.empty() ? 0 : S(28) + b.cx) + S(28));
+    mi->itemWidth = static_cast<UINT>(S(36) + (d->image.empty() ? 0 : S(26)) + a.cx + (d->shortcut.empty() ? 0 : S(28) + b.cx) + S(28));
     mi->itemHeight = static_cast<UINT>(S(28));
     return true;
 }
@@ -139,6 +139,12 @@ bool handleMenuDraw(LPARAM l) {
     RECT tr = r;
     tr.left += S(32);
     tr.right -= S(14);
+    if (!d->image.empty()) {   // the flag sits between the tick and the name
+        int fh = S(13), fw = fh * 3 / 2;
+        RECT fr{tr.left, r.top + ((r.bottom - r.top) - fh) / 2, tr.left + fw, r.top + ((r.bottom - r.top) - fh) / 2 + fh};
+        drawResImage(dc, fr, d->image);
+        tr.left += fw + S(8);
+    }
     ui::text(dc, d->text, tr, fg, d->bold ? fontBold() : fontUI());
     if (!d->shortcut.empty()) text(dc, d->shortcut, tr, P.muted, fontUI(), DT_RIGHT);
     // Windows draws the submenu arrow itself after this; exclude it so our colours stay.
@@ -361,6 +367,12 @@ LRESULT DropDown::proc(UINT m, WPARAM w, LPARAM l) {
             fillRound(dc, r, Sf(5), !en ? blend(P.field, P.win, 0.6f) : hover ? blend(P.field, P.hover, 0.6f) : P.field);
             strokeRound(dc, r, Sf(5), GetFocus() == h ? P.accent : P.fieldLine);
             int x = S(9);
+            if (selected >= 0 && static_cast<size_t>(selected) < images.size() && !images[static_cast<size_t>(selected)].empty()) {
+                int fh = S(13), fw = fh * 3 / 2;
+                RECT fr{x, (r.bottom - fh) / 2, x + fw, (r.bottom - fh) / 2 + fh};
+                drawResImage(dc, fr, images[static_cast<size_t>(selected)]);
+                x += fw + S(8);
+            }
             if (!iconName.empty()) { RECT ir{x, (r.bottom - S(15)) / 2, x + S(15), (r.bottom - S(15)) / 2 + S(15)}; icon(dc, iconName, ir, useIconColor ? iconColor : P.folder, 1.8f); x += S(22); }
             RECT tr{x, 0, r.right - S(26), r.bottom};
             ui::text(dc, value(), tr, IsWindowEnabled(h) ? P.text : P.muted, fontUI());
@@ -374,7 +386,7 @@ LRESULT DropDown::proc(UINT m, WPARAM w, LPARAM l) {
             if (m == WM_KEYDOWN && w != VK_SPACE && w != VK_DOWN && w != VK_F4) break;
             SetFocus(h);
             std::vector<MenuItem> items;
-            for (size_t i = 0; i < options.size(); i++) { MenuItem it; it.text = options[i]; it.id = static_cast<UINT>(i + 1); it.checked = static_cast<int>(i) == selected; items.push_back(it); }
+            for (size_t i = 0; i < options.size(); i++) { MenuItem it; it.text = options[i]; it.image = i < images.size() ? images[i] : std::string(); it.id = static_cast<UINT>(i + 1); it.checked = static_cast<int>(i) == selected; items.push_back(it); }
             RECT r; GetWindowRect(h, &r);
             UINT c = popupMenu(h, items, POINT{r.left, r.bottom + S(2)});
             if (c) { selected = static_cast<int>(c) - 1; redraw(); if (onChange) onChange(selected); }

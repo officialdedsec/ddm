@@ -1,0 +1,1665 @@
+@code pl
+@name Polski
+@english Polish
+1|!Nie udało się przenieść pliku (czy jest otwarty w innym programie?).
+5|1 dzień
+6|1 pobieranie
+8|128 kb/s (muzyka)
+15|3 godziny
+19|6 godzin
+21|64 kb/s (mowa)
+22|Archiwum 7z
+24|Nowy Chrome w systemie Windows (zalecane)
+25|Hasło-wabik otwiera drugi, oddzielny sejf, który wygląda dokładnie tak jak ten. Jeśli ktoś zmusi Cię do otwarcia sejfu, podaj mu hasło-wabik: zobaczy tylko to, co włożono do sejfu-wabika, i nic nie zdradzi, że ten sejf istnieje.
+26|Pobieranie się nie uda
+27|Pobieranie się skończy
+28|Przycisk – okna pobierania
+29|Skracacz odnośników ukrywa, skąd naprawdę pochodzi plik.
+30|Nowy DDM
+31|Jest nowy DDM
+32|Brakuje części DDM (ffmpeg.exe). Zainstaluj DDM ponownie.
+33|Nie udało się odszyfrować fragmentu filmu.
+34|Brakuje fragmentu filmu.
+35|Program z nieszyfrowanego połączenia (http): mógł zostać zmieniony po drodze.
+36|Archiwum samorozpakowujące (program z plikiem ZIP w środku).
+37|Małe okno z przyciskami Otwórz i Otwórz folder.
+38|Mniejsza kopia (dłuższy bok 1920 pikseli) pliku JPEG, PNG, BMP lub GIF
+39|O programie DDM
+41|Odmowa dostępu — odnośnik mógł wygasnąć. Użyj polecenia Odśwież odnośnik pobierania.
+42|Aktywuj
+43|Dodawaj pliki .torrent z tego folderu
+44|Dodaj DDM do przeglądarki
+45|Dodaj URL
+46|Dodaj URL…
+47|Dodaj kategorię
+48|Dodaj kategorię…
+49|Dodaj pliki…
+50|Dodaj ze schowka
+51|Dodaj nowe pobieranie…
+52|Włóż do sejfu
+53|Dodaj trackery
+54|Dodano
+55|Dodano / ukończono
+56|Dodane z telefonu
+57|Dodawane po zakończeniu: Windows SmartScreen i Office sprawdzają plik przed otwarciem
+58|Adres
+59|Adres pliku do pobrania
+60|Adres:
+62|Wszystkie pobierania
+63|Wszystkie pobierania się skończą
+64|Wszystkie pobierania ukończone
+65|Wszystkie narzędzia do plików…
+66|Wszystkie pliki
+68|Cały okres
+69|Zezwól (zalecane)
+70|Już pobrano · Otwórz
+71|Już na liście
+72|Pobieraj też samodzielnie nowe filmy (subskrybuj)
+73|Zapisz obok także obrazek filmu (.jpg)
+74|Zapisz obok także napisy filmu (.srt) — języki w Opcje → Ogólne
+77|Animowany GIF z kilku sekund filmu
+78|Tryb anonimowy (nie mów innym użytkownikom ani trackerom, co to za program)
+79|Inny program antywirusowy…
+80|Antywirus
+82|Program antywirusowy (.exe)
+83|Każdy rodzaj pliku
+84|Wygląd
+85|Zastosuj
+86|Kwiecień
+87|Archiwum
+88|Archiwa
+89|Archiwa, obrazy płyt, torrenty i programy: zobacz, co jest w środku, zanim pobierzesz
+91|Jak w Opcjach
+92|Pytaj za każdym razem
+93|Dźwięk
+94|Sierpień
+95|Automatycznie
+96|Dostępność
+97|Średnia prędkość
+98|Kompresja BZip2
+99|Wstecz
+100|Kopia zapasowa co
+101|Zrób kopię teraz i otwórz folder
+102|Automatycznie twórz kopię listy pobierań (zaszyfrowany .ddm — otworzy go tylko DDM)
+103|Kopie zapasowe
+105|Zrównoważone
+106|Uwaga
+107|Uważaj na to pobieranie
+108|Zachowanie
+109|Najlepsza
+110|Najlepsza dostępna
+111|Najlepsza jakość
+112|BitTorrent v1 (działa w każdym programie)
+113|Tylko BitTorrent v2
+115|Zupełnie nowe witryny, nazwy podszywające się pod inne (micros0ft…), witryny rozsiewające złośliwe oprogramowanie, programy udające obrazy lub dokumenty. Wynik pojawia się jako kolorowy przycisk w Informacjach o pobieranym pliku i na karcie Bezpieczeństwo okna pobierania. Nic o Twoich pobieraniach nigdzie nie trafia: DDM pyta tylko publiczny rejestr, kiedy witryna została zarejestrowana.
+117|Przywrócono
+118|Przeglądarka
+119|Przeglądarka nie widzi DDM?
+120|Integracja z przeglądarką…
+121|Przeglądarki na tym komputerze
+122|Przeglądaj…
+123|Kup licencję
+124|Według kategorii
+126|Archiwum Cabinet (CAB)
+127|Oblicz SHA-256 pliku (do porównania z tym, co podaje witryna)
+128|Obliczanie…
+129|Można wznowić
+130|Anuluj
+131|Kategorie
+132|Kategoria
+133|Zmień folder…
+134|Zmień hasło
+135|Zmień hasło…
+136|Zmień hasło-wabik…
+137|Sprawdzaj sumę kontrolną każdego pliku (SHA-256, MD5…), gdy serwer ją podaje
+138|Sprawdzaj każdy odnośnik i każdy plik przed pobieraniem i w jego trakcie
+139|Sprawdź pliki ponownie
+140|Sprawdź aktualizacje
+141|Sprawdź teraz
+142|Sprawdzaj zmiany w plikach co
+143|Sprawdzaj limit ponownie przy starcie DDM
+144|Sprawdź datę w komputerze
+145|Sprawdzanie
+146|Sprawdzanie plików…
+147|Sprawdzanie pliku…
+148|Sprawdzanie, skąd pochodzi…
+149|Sprawdzanie…
+150|Suma kontrolna
+151|Suma kontrolna się nie zgadza
+152|Suma kontrolna się zgadza
+153|Sumy kontrolne
+154|Wybierz plik .wav…
+155|Wybierz plik dźwiękowy .wav.
+156|Wybierz inne hasło.
+157|Wybierz folder
+158|Wybierz plik dźwiękowy na tym komputerze (nie w udziale sieciowym).
+159|Wybierz plik…
+160|Wybierz folder…
+161|Wybierz obraz…
+162|Wybierz plik lub folder do udostępnienia.
+163|Wybierz film…
+164|Wybierz plik .exe swojego antywirusa albo użyj antywirusa Windows.
+165|Wybierz…
+167|Rozszerzenia Chrome
+168|Chrome na Androidzie
+170|Czysto
+171|Wyczyść
+172|Wyczyść statystyki
+173|Naciśnij Dodaj URL, wklej odnośnik (Ctrl+V) albo pobierz coś w przeglądarce.
+174|Zamknij
+175|Opcje wiersza poleceń (%1 = plik)
+176|Komentarz
+177|Porównaj z tym, co podaje witryna…
+178|Ukończono
+179|Ukończono · sprawdzanie sumy kontrolnej…
+180|Ukończono · uszkodzony (suma kontrolna się nie zgadza)
+181|Ukończono · skanowanie…
+182|Ukończono · plik przeniesiono lub usunięto
+183|Ukończono · antywirus znalazł zagrożenie
+184|Ukończono · zweryfikowano
+185|Zmniejsz obraz
+186|Zmniejsz film
+187|Spakuj do ZIP
+188|Zmniejsz obraz
+189|Zmniejsz film…
+190|Spakowane
+191|Pakowanie…
+192|Połączono: 
+193|Łączenie z innymi użytkownikami…
+194|Łączenie…
+195|Połączenie
+196|Test prędkości połączenia
+197|Połączeń na pobieranie
+198|Połączeń, wszystkie torrenty razem
+199|Kontakt
+200|Zawartość
+201|Kontynuuj okres próbny
+202|Wznawiaj nieukończone pobierania przy starcie DDM
+203|Przekonwertuj na MP3
+204|Konwertowanie na MP3
+205|Konwertowanie na MP3…
+206|Skopiowano
+207|Kopiuj
+208|Kopiuj identyfikator instalacji
+209|Kopiuj adres
+210|Kopiuj do sejfu
+211|Kopiuj odnośnik
+212|Kopiuj odnośnik magnet
+213|Nie udało się połączyć z serwerem.
+214|Nie udało się utworzyć pliku ZIP.
+215|Nie udało się utworzyć sejfu.
+216|Nie udało się odszyfrować pliku.
+217|Nie znaleziono serwera — sprawdź adres albo połączenie z internetem.
+218|Nie udało się pobrać początku filmu.
+219|Nie udało się zaimportować
+220|Nie udało się zajrzeć do środka
+221|Nie udało się nawiązać bezpiecznego połączenia z serwerem.
+222|Nie udało się utworzyć sejfu-wabika.
+223|Nie udało się utworzyć obrazu (za mało pamięci?).
+224|Nie udało się przenieść pliku (czy jest otwarty w innym programie?).
+225|Nie udało się otworzyć tego folderu MEGA
+226|Nie udało się złożyć filmu (dysk jest pełny?).
+227|Nie udało się połączyć z MEGA. Sprawdź połączenie z internetem.
+228|Nie udało się połączyć z YouTube. Sprawdź połączenie z internetem.
+229|Nie udało się połączyć z serwerem proxy.
+230|Nie udało się połączyć z serwerem pliku .torrent.
+231|Nie udało się połączyć z serwerem.
+232|Nie udało się połączyć z witryną.
+233|Nie udało się połączyć z witryną. Sprawdź połączenie z internetem.
+234|Nie udało się połączyć z serwerem aktualizacji. Sprawdź połączenie z internetem.
+235|Nie udało się połączyć z serwerem filmu.
+236|Nie udało się odczytać pliku.
+237|Nie udało się odświeżyć odnośnika
+238|Nie udało się zapisać pliku.
+239|Nie udało się zapisać strony jako PDF
+240|Nie udało się zapisać sejfu.
+241|Nie udało się zapisać do sejfu.
+242|Nie udało się zapisać pliku — dysk jest pełny?
+243|Nie udało się zapisać na dysk (jest pełny?).
+244|Nie udało się zapisać na dysk.
+245|Liczone tylko na Twoim komputerze.
+246|Utwórz
+247|Utwórz plik ZIP
+248|Utwórz torrent
+249|Utwórz torrent…
+250|Utwórz sejf
+251|Utworzono
+257|Obecne hasło
+258|Wytnij fragment filmu lub utworu (bez utraty jakości)
+259|Pomoc DDM
+260|DDM potrafi usuwać metadane z obrazów (JPEG, PNG, WebP), filmów, dźwięku i dokumentów Office (Word, Excel, PowerPoint, OpenDocument).
+261|DDM potrafi usuwać metadane z obrazów (JPEG, PNG, WebP), filmów, dźwięku i dokumentów Office.
+262|DDM przechwytuje pobierania jako pierwszy
+263|DDM sprawdza co kilka godzin i sam pobiera nowe filmy w wybranej przez Ciebie jakości.
+264|DDM nie zdołał odczytać tego pliku.
+265|DDM nie zdołał odczytać pliku.
+266|DDM nie zdołał przepisać tego dokumentu.
+267|DDM nie zdołał zapisać oczyszczonego pliku.
+268|DDM nie zdołał zapisać dźwięku.
+269|DDM nie zdołał uruchomić swojego odtwarzacza na tym komputerze.
+270|DDM jest aktywowany
+271|DDM wygasł
+272|DDM jest zablokowany
+275|DDM wymaga aktywacji (otwórz DDM).
+279|Folder danych DDM
+280|Pliki DDM zostały zmienione. Zainstaluj DDM ponownie, aby to naprawić. Do tego czasu DDM pozostaje zablokowany.
+281|Sieć DHT (znajduje użytkowników bez trackerów; potrzebna dla większości odnośników magnet)
+282|NIE pasuje
+283|Codziennie
+284|Dzienny limit dodatkowych połączeń (MB)
+285|Uszkodzony (suma kontrolna)
+286|Uszkodzone pobieranie
+287|Niebezpieczne
+288|Niebezpieczne pobieranie
+289|Ciemny
+290|Tryb ciemny
+291|Dane
+292|Dane pobrane dziennie (ostatnie 30 dni)
+293|Grudzień
+294|Hasło-wabik
+295|Hasło-wabik (inne niż prawdziwe)
+296|Sejf-wabik
+297|Odszyfrowywanie
+299|Kompresja Deflate64
+301|Usuń
+302|Usuń wszystkie ukończone
+303|Usuń kategorię
+304|Usuń dane
+305|Usuń ukończone
+306|Usuń z kolejki
+307|Usuń tylko dane
+308|Usuń tylko pobrane dane
+309|Usuń kolejkę
+310|Usuń plik .torrent
+311|Usuń torrent
+312|Usuń torrent i dane
+313|Opis
+314|Opis lub jego część
+315|Opis:
+316|Dysk i sieć
+317|Ekran
+318|Dokument
+319|Dokumenty
+320|Nie zgadza się z SHA-256 serwera: plik jest uszkodzony albo został zmieniony
+321|Nie przechwytuj plików mniejszych niż (KB)
+322|Nie pobieraj
+323|Nie otwieraj
+324|Nie przypominaj mi więcej
+325|Gotowe
+326|Gotowe. Uruchom przeglądarkę ponownie.
+327|W dół
+328|Pobierz
+329|Pobierz 
+330|Pobierz 1 film
+331|Informacje o pobieranym pliku
+332|Pobierz później
+333|Pobierz folder MEGA
+334|Pobierz torrent
+335|Pobierz film
+336|Pobierz ponownie
+337|Pobierz wszystko
+338|Pobierz i zainstaluj
+339|Pobierz mimo to
+340|Pobieranie ukończone
+341|Pobranie uszkodzone
+342|Folder pobierania
+343|Pobierz obrazy
+344|Pobieraj po kolei (oglądaj film, zanim się skończy)
+345|Pobieraj po kolei (oglądaj film w trakcie pobierania)
+346|Osiągnięto limit pobierania
+347|Osiągnięto limit pobierania — czekanie
+348|Limity pobierania
+349|Odnośnik pobierania odświeżony
+350|Odnośniki pobierania
+351|Nie pobieraj więcej niż
+352|Nie pobieraj żadnego
+353|Pobierz playlistę
+354|Pobierz playlistę lub kanał
+355|Pobierz playlistę lub kanał…
+356|Pobierz zaznaczone
+357|Stan pobierania
+358|Pobierz je
+359|Pobierz cały plik
+360|Okna pobierania
+361|Pobrano
+362|Pobrane pliki
+363|Pobrano, ale nie udało się zmienić nazwy pliku (czy jest otwarty w innym programie?).
+364|Pobieranie
+365|Pobierania
+366|Pobierań jednocześnie
+367|Pobiera pliki, filmy i torrenty
+368|Powtarzające się pliki
+369|Efekt pyłu przy usuwaniu pobierań oraz zamykaniu i minimalizowaniu okien pobierania
+371|Dodatki Edge
+372|Nie udało się uruchomić Edge ani Chrome na tym komputerze.
+373|Szyfrowanie
+374|Szyfrowanie
+375|Szyfrowanie się nie powiodło.
+377|Wprowadź
+378|Wprowadź inny klucz
+379|Wprowadź klucz licencyjny
+380|Wprowadź klucz licencyjny…
+381|Wprowadź klucz licencyjny otrzymany po zakupie DDM.
+382|Wprowadź adres serwera proxy albo wybierz inne ustawienie proxy.
+383|Wprowadź hasło.
+385|Błąd
+386|Błąd — niepowodzenie
+388|Każdy pobrany plik
+389|Każdy odnośnik
+390|Wszystko dzieje się na Twoim komputerze: pliki nigdy nie są wysyłane.
+391|Zakończ
+392|Zakończ DDM
+393|Zakończ DDM po skończeniu
+394|Eksportuj
+395|Eksportuj ustawienia
+396|Eksportuj listę
+397|Eksportuj…
+398|Rozszerzenia oddzielone spacjami. Folder każdej kategorii powstaje w folderze Pobrane, gdy jest po raz pierwszy potrzebny.
+399|Rozpakuj
+400|Rozpakowuj archiwa po pobraniu (ZIP, 7z, RAR — do folderu obok archiwum)
+401|Rozpakuj tutaj
+402|Najszybsze pobieranie
+403|Luty
+404|Plik
+405|Właściwości pliku
+406|Plik już pobrany
+407|Lista plików gotowa
+408|Nazwa pliku
+409|Nazwa pliku lub jej część
+410|Plik lub folder do udostępnienia
+411|Narzędzia do plików
+412|Narzędzia do plików…
+413|Rodzaje plików
+414|Rodzaje plików (na przykład: psd ai svg)
+415|Rodzaje plików do przechwytywania
+416|Rodzaje plików…
+417|Pliki
+418|Pliki trafiają w nim do folderów kategorii (Spakowane, Dokumenty, Muzyka, Programy, Filmy, Torrenty).
+419|Pliki w kolejce
+420|Pliki w sejfie są zaszyfrowane (AES-256) i ukryte. Otworzy je tylko DDM i tylko Twoim hasłem — żaden inny program ani inny użytkownik Windows ich nie zobaczy. Jeśli zapomnisz hasła, nie da się odzyskać plików.
+421|Pliki o nazwach w rodzaju crack, keygen czy activator to ulubiona kryjówka złośliwego oprogramowania.
+422|Plik…
+423|Znajdź
+424|Znajdź powtarzające się pliki
+425|Znajdź plik
+426|Znajdź następny
+427|Szukaj użytkowników w mojej sieci lokalnej
+428|Znajdź:
+429|Szukanie użytkowników
+430|Szukanie obiektu…
+431|Sprawdza, ile połączeń daje najlepszą prędkość w Twojej sieci, i tyle używa
+432|Znajdź…
+433|Ukończone
+434|Ukończone pobierania
+435|Kończenie
+437|Dodatki Firefox
+438|Firefox w systemie Windows
+439|Najpierw pierwsze i ostatnie fragmenty każdego pliku
+440|Najpierw pierwsze i ostatnie fragmenty każdego pliku (podgląd)
+441|Folder, w którym zapisywany jest plik
+442|Foldery według witryn
+443|Folder…
+444|Wymuś zakończenie procesów
+445|Uruchom mimo to (zignoruj limity)
+446|Dalej
+448|Piątek
+449|Z internetu
+450|Pozycję GPS, aparat, autora, daty i znaczniki z obrazów, filmów, dźwięku i plików Office
+451|Plik spakowany GZ
+452|Ogólne
+453|Pobierz rozszerzenie
+454|Pobieranie
+455|Pobieranie listy jakości…
+456|Pobieranie jakości filmu…
+457|Pobieranie informacji o torrencie…
+460|Przechwytywacz
+461|Przechwytywacz…
+462|Proxy HTTP
+463|Rozłącz modem po skończeniu
+464|Ma
+465|Pomoc
+466|Hibernacja
+467|Hibernuj teraz
+468|Ukryj
+469|Ukryj kategorie
+470|Ukryj szczegóły
+471|Ukryj karty
+472|Ukryj "
+473|Chowa je w obszarze powiadomień
+474|Wysoki
+475|Przytrzymaj Alt podczas klikania odnośnika, aby pobrała go przeglądarka.
+476|Początek
+477|Jak
+478|Jak małe?
+479|Hybrydowy v1 + v2
+480|ZNAK INTERNETU
+481|Plik z listą blokowanych adresów IP (.dat / .p2p)
+482|Obraz płyty ISO
+483|Obraz płyty ISO (Joliet)
+484|Obraz płyty ISO (UDF)
+485|Przedstawiaj DDM jako
+486|Importuj
+487|Importuj listę
+488|Importuj ustawienia
+489|Zaimportowano
+490|Importuj…
+491|Indeks
+492|Skrót informacji
+493|Zainstaluj teraz
+494|Identyfikator instalacji
+495|Skopiowano identyfikator instalacji. Wyślij go wraz z zakupem na admin@dedseec.com, aby otrzymać klucz.
+497|Jej rodzaje plików, na przykład: psd ai svg
+498|Nazwa ukrywa prawdziwe rozszerzenie niewidocznymi znakami.
+499|Nazwa ukrywa prawdziwe rozszerzenie za spacjami.
+500|Nazwa jest odwrócona, aby ukryć, co to jest
+501|Jego podpis jest uszkodzony.
+502|Jego okno jest w obszarze powiadomień z własną ikoną: kliknij dwukrotnie, aby je przywrócić, kliknij prawym przyciskiem, aby wstrzymać, zatrzymać lub anulować.
+503|Styczeń
+504|Łączenie
+505|Łączenie obrazu i dźwięku…
+506|Lipiec
+507|Czerwiec
+509|Zachowaj wszystko
+510|Zachowaj foldery
+511|Zostaw tak, jak jest
+512|Udostępniaj dalej (seedowanie) po zakończeniu
+513|Udostępniaj dalej po zakończeniu
+514|Zapamiętaj ostatni wybór
+515|Rodzaj
+516|Rodzaj pliku
+517|SPRAWDZENIE ODNOŚNIKA
+518|Kompresja LZMA
+519|Język
+520|Ostatnie 30 dni
+521|Ostatnie 7 dni
+522|Ostatni nowy film
+523|Ostatnia próba
+524|Później
+525|Zostaw puste, aby zostały tam, gdzie je pobrano.
+526|Długość
+527|Klucz licencyjny
+528|Licencja…
+529|Użytkownik z licencją
+530|Licencja dożywotnia.
+531|Zdejmij ograniczenie prędkości, gdy nic innego nie korzysta z internetu
+532|Jasny
+533|Tryb jasny
+534|Ogranicz prędkość tego pobierania
+535|Ograniczone
+536|Sprawdzenie odnośnika i witryny
+537|Sprawdzenie odnośnika
+538|Odnośnik playlisty lub kanału YouTube albo strony z wieloma filmami
+539|Odnośnik, do którego chcesz zajrzeć (archiwum, obraz płyty, torrent lub program), albo plik na tym komputerze
+540|Odnośniki
+541|Lista tematów
+542|Tworzenie listy plików…
+543|Transmisji DASH na żywo nie można zapisać.
+544|Zablokuj
+545|Użytkownik:
+546|Dzienniki
+547|Szukaj w
+548|Zajrzyj do środka
+549|Szukanie powtórzeń
+550|Szukanie użytkowników
+551|Wygląda na podróbkę
+552|Wygląda na podróbkę: nazwa jak filmu lub muzyki, ale największy plik to program.
+553|Niski
+554|Obniż przepływność utworu lub podcastu
+557|MEGA nie podała adresu pobierania. Spróbuj później.
+558|MEGA nie podała rozmiaru pliku. Spróbuj później.
+559|Plik MEGA
+560|MEGA usunęła ten plik.
+561|MEGA jest chwilowo niedostępna. DDM spróbuje ponownie.
+562|MEGA ciągle odmawia pobrania. Naciśnij Wznów, aby spróbować później.
+563|MEGA odmówiła dostępu do tego odnośnika.
+564|Według MEGA ten odnośnik jest nieprawidłowy. Skopiuj cały odnośnik jeszcze raz.
+565|Darmowy limit transferu MEGA dla Twojego łącza się wyczerpał. Postęp jest zapisany: naciśnij Wznów później (MEGA zwalnia limit w ciągu kilku godzin) albo zmień sieć.
+566|Dźwięk MP3
+567|Odnośnik magnet
+568|Skopiowano odnośnik magnet
+569|Główna kolejka pobierania
+570|Utworzyć nowy tajny odnośnik? Telefony używające starego nie połączą się, dopóki nie zeskanują nowego kodu QR.
+571|Zrób film dużo mniejszy (H.264), z dźwiękiem
+572|Tworzenie GIF-a
+573|Zmniejszanie
+574|Tworzenie GIF-a
+575|Tworzenie pliku filmu…
+576|Marzec
+577|Oznaczaj pobrane pliki jako pochodzące z internetu, tak jak robi to przeglądarka (SmartScreen, Widok chroniony)
+578|Uwzględniaj wielkość liter
+579|Tylko cały ciąg
+580|Zgadza się z SHA-256 serwera: plik jest dokładnie tym, co opublikowano
+581|Maksimum użytkowników (0 = jak w Opcjach)
+582|Maksimum użytkowników na torrent
+583|Maj
+587|Microsoft Edge w systemie Windows
+591|Minimalizuj do obszaru powiadomień
+592|Minimalizuje go na pasek zadań
+593|Telefon
+594|Zmodyfikowano
+595|Poniedziałek
+596|Przenieś
+597|Przenieś / zmień nazwę
+598|Przenieś / zmień nazwę…
+599|Przesuń w dół
+600|Przenieś nadmiarowe kopie do Kosza
+601|Przenoś ukończone torrenty do
+602|Przenieś do sejfu
+603|Wyjmij z sejfu…
+604|Wyjmij…
+605|Przenieś do prywatnego sejfu
+606|Przenieś do kolejki
+607|Przenieś do sejfu
+608|Przenieś do…
+609|Przesuń w górę
+610|Przenieś…
+611|Wyjmowanie
+612|Przenoszenie…
+622|Muzyka
+623|Mój dźwięk
+624|Nazwa
+625|Nazwa (w folderze Pobrane powstanie folder o tej nazwie)
+626|Nazwa nowej kategorii
+627|Nazwa nowej kolejki
+629|Połączenia sieciowe
+630|Błąd sieci: 
+631|Nigdy nie przechwytuj na tych witrynach
+632|Nowa kategoria
+633|Nowy odnośnik
+634|Nowa nazwa
+635|Nowe hasło (co najmniej 4 znaki)
+636|Nowa kolejka
+637|Nie
+639|Na tej stronie nie znaleziono filmu, który można pobrać.
+640|Nie ma tu jeszcze pobierań
+641|Bez ograniczeń
+642|Na tej stronie nie znaleziono odnośników do filmów.
+643|Dla tego torrenta nie ma jeszcze odnośnika magnet
+644|Bez znaku
+645|Brak sieci
+646|Nie znaleziono połączenia sieciowego
+647|Brak nowych filmów.
+648|Nikt nie jest teraz połączony.
+649|Bez proxy
+650|Bez dźwięku
+651|Na tym obrazie nie znaleziono obiektu.
+652|Nie znaleziono tematów.
+653|Brak trackerów: użytkownicy pochodzą z DHT i wymiany między użytkownikami.
+654|Dla tego pobierania nie jest znany adres filmu. Użyj polecenia Odśwież odnośnik pobierania.
+655|Na tej stronie nie znaleziono filmu.
+656|Na tej stronie nie znaleziono filmu. Odtwórz go w przeglądarce i użyj przycisku Pobierz ten film.
+657|Brak sygnałów ostrzegawczych
+658|Na razie brak sygnałów ostrzegawczych (plik jest nadal badany)
+659|Brak sygnałów ostrzegawczych: witryna nie jest nowa, nie figuruje wśród rozsiewających złośliwe oprogramowanie i nie podszywa się pod znaną nazwę.\n
+660|Jeszcze nic. Wklej odnośnik playlisty lub kanału YouTube (albo Zadania → Pobierz playlistę lub kanał…) i zaznacz Subskrybuj.
+661|Zwykły
+663|To nie jest odnośnik do folderu.
+664|Nieaktywowany
+665|Niedostępne
+666|Jeszcze bez kontaktu
+667|Nie ma tego w sejfie.
+668|Nie teraz
+669|Nie działa (uruchamia się z pierwszym torrentem).
+670|Niepodpisany: nikt nie ręczy za to, kto zrobił ten program.
+671|Nieobsługiwane
+672|Uwaga
+673|Nie ma tu jeszcze nic.
+674|Nic wewnątrz nie pasuje.
+675|Niczego takiego nie ma na stronie.
+676|Nic podejrzanego na liście plików. Zaznacz tylko te pliki, które chcesz.
+677|Nie ma czego spakować.
+678|Nic nie zostałoby pobrane. Zostawić przynajmniej jeden plik?
+679|Jeszcze nic.
+680|Listopad
+681|Liczba ponownych prób dla każdego pliku, gdy pobieranie się nie uda:
+683|Październik
+684|Wyłączone
+685|Wyłączone (Opcje → Bezpieczeństwo)
+686|Na tym komputerze
+687|Raz o
+689|Pobieranie jednorazowe
+690|Pobieraj tylko, gdy laptop jest podłączony do prądu
+691|Zwalnia tylko to pobieranie; pozostałe zachowują swoją prędkość.
+692|Jako PDF można zapisać tylko strony internetowe (http / https).
+693|Jako PDF można zapisać tylko strony internetowe.
+694|Otwórz
+695|Otwórz DDM
+696|Otwórz mimo to
+697|Otwórz folder
+698|Otwórz to
+699|Otwórz stronę pobierania
+700|Otwórz plik po zakończeniu
+701|Otwórz folder
+702|Po zakończeniu otwórz następujący plik:
+703|Otwórz stronę ponownie
+704|Otwieraj port na routerze automatycznie (UPnP / NAT-PMP)
+705|Otwórz najpierw prawdziwy sejf.
+706|Otwórz najpierw sejf.
+707|Otwórz sejf…
+708|Otwarte zdalnie
+709|Otwarte — kliknij tam "Dodaj"
+710|Otwieranie
+711|Otwieranie odnośnika MEGA…
+712|Otwieranie…
+713|Otwiera go zwykłym programem.
+714|Otwórz…
+720|Opcje
+721|Opcje…
+722|Oryginał
+723|Inne
+724|Inny procesor
+725|Brak pamięci.
+726|Pliki PDF nie są obsługiwane: ich właściwości nie dają się usunąć bez pozostawienia kopii wewnątrz pliku.
+727|OPUBLIKOWANA SUMA KONTROLNA
+728|Spakuj folder do pliku ZIP obok niego
+729|Stronę zapisano jako PDF
+731|Fragmenty pliku — wypełniają się, gdy nadchodzą
+732|Hasło
+733|Hasło (opcjonalnie)
+734|Odnośniki MEGA chronione hasłem nie są obsługiwane. Poproś o zwykły odnośnik (z kluczem).
+735|Archiwa chronione hasłem w torrencie to częsta sztuczka, aby skłonić Cię do wejścia na witrynę.
+736|Hasło:
+737|Wklej adres…
+738|Wstrzymaj
+739|Wstrzymaj wszystko
+740|Wstrzymuj pobierania, gdy bateria spadnie poniżej
+741|Najpierw wstrzymaj pobieranie, potem je przenieś.
+742|Wstrzymane
+743|Wstrzymywanie
+744|Szczyt
+745|Wymiana między użytkownikami (użytkownicy informują się o kolejnych)
+746|Użytkownicy
+747|Okresowa synchronizacja
+748|Pilot w telefonie
+749|Pilot w telefonie jest włączony
+750|Pilot w telefonie…
+751|Obraz
+752|Obrazy
+753|Obrazy i prywatność
+756|Rozmiar fragmentu
+757|Fragmenty
+758|Odtwórz
+759|Odtwórz w DDM
+760|Odtwórz w przeglądarce
+761|Odtwórz to
+762|Odtwarzaj dźwięki
+763|Odtwarzaj w trakcie pobierania
+764|Port
+765|Port dla połączeń przychodzących
+766|Przygotowywanie
+767|Poprzedni
+768|Drukuj
+769|Drukuj…
+770|Priorytet
+771|Prywatność
+772|Polityka prywatności
+773|Torrent prywatny (tylko jego trackery: bez DHT i wymiany między użytkownikami)
+774|Prywatny sejf
+775|Prywatny sejf…
+776|Program
+777|Programy
+778|Tylko programy, archiwa i dokumenty
+779|Postęp
+780|Właściwości
+781|Proxy
+782|Umieszczaj ukończone pobierania od razu w prywatnym sejfie (zaszyfrowane, usunięte z folderu)
+783|Jakość
+784|Jakość nowego pliku
+785|Kolejka
+786|W kolejce
+787|Kolejki
+788|Archiwum RAR 5
+789|Archiwum RAR
+790|Losowo
+792|Odczytywanie folderu MEGA…
+793|Odczytywanie archiwum…
+794|Odczytywanie plików…
+795|Odczytywanie listy…
+796|Odczytywanie strony…
+797|Odczytywanie obrazu…
+798|Odczytywanie strumienia…
+799|Odczytywanie spisu treści…
+800|Ponowne odczytywanie strony filmu…
+801|Odczytywanie…
+802|Odbieranie danych…
+803|Odbieranie dźwięku…
+804|Nagrywanie transmisji na żywo…
+805|Pobierz ponownie
+806|Referer:
+807|Dopracowywanie krawędzi…
+808|Odśwież odnośnik pobierania
+809|Odśwież odnośnik pobierania…
+810|Zarejestruj DDM
+811|Zarejestruj DDM…
+812|Zapamiętaj tę ścieżkę
+813|Usuń
+814|Usunąć z listy wszystkie ukończone pobierania? Pliki zostaną na komputerze.
+815|Usuń wraz z plikiem
+816|Usuń wraz z plikiem
+817|Usuń wraz z plikiem .torrent
+818|Usuń wraz z torrentem i danymi
+819|Usuń wraz z tym, co przyszło
+820|Usuń tło
+821|Usuń z listy pobierań
+822|Usuń z kolejki
+823|Usuń tło z obrazu
+824|Usuń metadane
+825|Usuń metadane…
+826|Usuń zaznaczone
+827|Usuń sejf-wabik
+828|Usunąć sejf-wabik i wszystko, co w nim jest?
+829|Usuń torrent (zostaw pliki)
+830|Usuń wraz z plikiem (do Kosza)
+831|Usunięte przez antywirusa
+832|Usunięte przez antywirusa
+833|Usuwanie metadanych
+834|Usuwanie metadanych…
+835|Zmień nazwę
+836|Zmień nazwę kategorii
+837|Zmień nazwę…
+838|Zmienianie nazwy
+839|Odnów licencję
+840|Napraw
+841|Zastąp go
+842|Wymagane (tylko szyfrowani użytkownicy)
+843|Rezerwuj na dysku cały rozmiar przy starcie torrenta
+844|Uruchom ponownie
+845|Zacznij od początku
+846|Uruchom ponownie teraz
+847|Wznów
+848|Wznów wszystko
+849|Wznawianie: nie
+850|Wznawianie: tak
+851|Ponawiaj automatycznie, gdy połączenie padnie
+852|Kliknij dowolną stronę w przeglądarce prawym przyciskiem i wybierz "Pobierz wszystkie odnośniki za pomocą DDM", aby wybrać z niej pliki.
+853|Uruchom test
+854|Proxy SOCKS5
+855|Safari na Macu
+856|Safari na iPhonie
+857|Bezpieczny odnośnik
+858|Jak Windows
+859|Sobota
+860|Zapisz
+861|Zapisz jako
+862|Zapisz w:
+863|Zapisz kopię…
+864|Zapisuj wszystko w
+865|Zapisz jako… (dowolny folder, dowolna nazwa)
+866|Zapisuj pliki w
+867|Zapisz napisy
+868|Zapisz miniaturę
+869|Zapisuj napisy filmu obok niego (.srt)
+870|Zapisuj miniaturę filmu obok niego (.jpg)
+871|Zapisz w
+872|Zapisz pod nową nazwą
+873|Zapisano
+874|Zapisano jako PDF
+875|Zapisano w
+876|Do zapisania strony jako PDF potrzebny jest Microsoft Edge lub Google Chrome na tym komputerze.
+877|Skanuj pobrane pliki antywirusem po zakończeniu
+878|Szukaj wirusów
+879|Skanowany przez Twojego antywirusa zaraz po zakończeniu
+880|Skanowany po zakończeniu, jeśli może zawierać szkodliwy kod
+881|Harmonogram
+882|Zaplanowane
+883|Harmonogram
+884|Harmonogram…
+885|Szukaj
+886|Podświetlanie wyników włączone
+887|Szukaj wewnątrz…
+888|Bezpieczeństwo
+889|Bezpieczeństwo…
+890|Oglądaj swoje pobierania i steruj nimi z telefonu w tej samej sieci Wi-Fi co ten komputer.
+891|Seedowanie
+892|Seedów
+893|Seedów / użytkowników
+894|Zaznacz wszystko
+895|Odznacz wszystko
+896|Wrzesień
+898|Ustaw hasło-wabik…
+899|Najpierw przygotuj prywatny sejf (Narzędzia → Prywatny sejf).
+900|Najpierw przygotuj prywatny sejf: wybierz do niego hasło.
+901|Przygotuj sejf
+902|Przygotuj swój prywatny sejf
+903|Ustawienia
+904|Zaimportowano ustawienia.
+905|Zapisano ustawienia.
+906|Udostępniaj (seeduj)
+907|Udostępniony
+908|Udostępnianie (seedowanie)
+910|Pokaż
+911|Pokazuj "Informacje o pobieranym pliku" dla nowych pobierań
+912|Pokazuj "Pobieranie ukończone", gdy pobieranie się skończy
+913|Pokazuj "Pobieranie ukończone" po skończeniu
+914|Pokaż kategorie
+915|Pokaż szczegóły
+916|Pokaż w folderze
+917|Pokaż to
+918|Pokaż ponownie w Opcje → Ogólne
+919|Pokazuj postęp
+920|Pokazuj okno postępu
+921|Pokaż karty
+922|Pokazuj przycisk "Pobierz ten film" przy filmach w przeglądarce
+923|Pokazuj kartę "Bezpieczeństwo" (sprawdzenie odnośnika, SHA-256 na bieżąco, antywirus)
+924|Pokazuj kartę "Ogranicznik prędkości"
+925|Pokazuj kartę "Po zakończeniu"
+926|Pokazuj okno postępu, gdy zaczyna się pobieranie
+927|Ostrzegaj po osiągnięciu limitu
+928|Zamknij system
+929|Zamknij teraz
+930|Wyłącz komputer po zakończeniu
+931|Nazwa witryny / Odnośnik pobierania / Strona nadrzędna / Referer
+932|Rozmiar
+933|Rozmiar:
+934|Uśpij
+935|Uśpij teraz
+936|Mniejszy dźwięk
+937|Mniejszy dźwięk…
+938|Najmniejszy
+939|Niektórzy dostawcy internetu pozwalają na określoną ilość danych w okresie rozliczeniowym. DDM wstrzymuje pobierania po osiągnięciu limitu i wznawia je, gdy znów jest to możliwe.
+940|Porządkuj w folderach kategorii (Filmy, Muzyka, Dokumenty…)
+941|Dźwięk
+942|Tylko dźwięk
+943|Tylko dźwięk (MP3)
+944|Dźwięki
+945|Dźwięki mogą mieć najwyżej 10 MB (kilka sekund w zupełności wystarczy).
+946|Źródło
+947|Prędkość
+948|Ograniczenie prędkości (wszystkie pobierania)
+949|Ograniczenie prędkości pobierania: Ogranicznik prędkości w oknie pobierania.
+950|Ograniczenie prędkości: wyłączone
+951|Ogranicznik prędkości
+952|Prędkość teraz
+953|Test prędkości
+954|Uruchom
+955|Uruchamiaj DDM razem z Windows (w obszarze powiadomień)
+956|Rozpocznij pobieranie
+957|Początek i długość w sekundach (na przykład 0:12 4)
+958|Zacząć liczenie od zera?
+959|Rozpocznij pobieranie o
+960|Rozpoczynaj pobieranie przy starcie DDM
+961|Uruchom teraz
+962|Uruchom kolejkę
+963|Zacznij udostępniać go w DDM, gdy powstanie
+964|Najpierw uruchom torrent (albo go udostępnij); DDM sprawdzi wtedy każdy fragment na dysku.
+965|Uruchom torrent, aby zobaczyć jego trackery w działaniu.
+966|Uruchom torrent, aby zobaczyć, z kim jest połączony.
+967|Uruchamianie…
+968|Zacznie się, gdy nadejdą dane
+969|Stan
+970|Statystyki
+971|Statystyki…
+972|Stan
+973|Stan:
+974|Zatrzymaj
+975|Zatrzymaj pobieranie o
+976|Zatrzymaj kolejkę
+977|Przestań udostępniać
+978|Przestań udostępniać (seedować)
+979|Przestań udostępniać po (minuty, 0 = nigdy)
+980|Przestań udostępniać po tylu minutach (puste = jak w Opcjach)
+981|Przestań udostępniać przy współczynniku (0 = nigdy)
+982|Przestań udostępniać przy współczynniku (puste = jak w Opcjach)
+983|Zatrzymane
+984|Zatrzymywanie…
+985|Subskrybowane
+986|Subskrypcja
+987|Subskrypcje
+988|Subskrypcje…
+989|Języki napisów (en, es, … lub all)
+990|Niedziela
+991|Super-seedowanie (tylko gdy udostępniasz jako pierwszy)
+992|Obsługiwane
+993|Kolejka synchronizacji
+994|Archiwum TAR
+995|Znaczniki (tytuł, wykonawca, album, komentarze, okładka), rozdziały i nazwa kodera zostały usunięte.
+996|Znaczniki (tytuł, komentarze, data utworzenia, miejsce, urządzenie), rozdziały i nazwa kodera zostały usunięte.
+997|Przejmuj pobierania z moich przeglądarek
+998|Zadania
+999|Sprawdź połączenie
+1000|Sprawdzanie…
+1001|To nie wygląda na sumę kontrolną. Powinna mieć 8, 32, 40, 64, 96 lub 128 liter i cyfr (0-9, a-f).
+1002|Tego pliku nie można użyć.
+1003|Tego pliku już nie ma w sejfie.
+1004|To nie jest odnośnik ani plik, który DDM potrafi otworzyć.
+1005|Ta lista jest stara: kliknij przycisk jeszcze raz.
+1006|Nie udało się pobrać pliku .torrent.
+1007|Nie udało się zapisać pliku .torrent.
+1008|Nie udało się odczytać manifestu DASH.
+1009|Manifest DASH nie ma zawartości.
+1010|W manifeście DASH nie ma nic, co DDM mógłby zapisać (może być chroniony).
+1011|Archiwum RAR jest uszkodzone.
+1012|Spis treści pliku ZIP jest uszkodzony.
+1013|Spis treści ZIP64 jest uszkodzony.
+1014|Antywirus używany przez Windows
+1015|Antywirus znajdzie zagrożenie
+1016|Usuwanie tła nie zostało dokończone.
+1017|W tej kopii DDM brakuje modułu usuwania tła. Zainstaluj DDM ponownie.
+1018|Plik modułu usuwania tła jest uszkodzony.
+1019|Przeglądarka nie zdołała wydrukować tej strony.
+1020|Przycisk zamykania (X) zostawia DDM działający w obszarze powiadomień
+1021|Połączenie zamknęło się za wcześnie.
+1022|Utracono połączenie z serwerem filmu.
+1023|Utracono połączenie.
+1024|Obecne hasło jest błędne.
+1025|Hasło-wabik ponownie
+1026|Hasło-wabik jest ustawione. Zablokuj sejf i otwórz go hasłem-wabikiem, aby włożyć do niego nieszkodliwe pliki.
+1027|Hasło-wabik musi być inne niż prawdziwe.
+1028|Usunięto sejf-wabik.
+1029|Dysk jest pełny.
+1030|Właściwości dokumentu (autor, firma, ostatnio zapisał, daty, tytuł, znaczniki, pola własne) zostały usunięte.
+1031|Pobieranie trwa dalej
+1032|Zapisano listę pobierań.
+1033|Pobieranie zostało przerwane.
+1034|Pobrane dane trafią do Kosza, a pobieranie zacznie się od 0%.
+1035|Pobrane pliki trafią do Kosza. Torrent zostanie na liście, wstrzymany na 0%: uruchom go, aby pobrać ponownie.
+1036|Pobrany instalator nie zgadza się z informacjami o aktualizacji. Nie został uruchomiony.
+1037|Pobrany instalator nie jest podpisany przez DedSec. Nie został uruchomiony: pobierz DDM z oficjalnej strony.
+1038|Koniec musi być po początku.
+1039|Plik przyszedł uszkodzony (kontrola spójności MEGA nie powiodła się). Usuń go i pobierz ponownie.
+1040|Plik na serwerze się zmienił — uruchom pobieranie od nowa.
+1041|Plik kończy się za wcześnie.
+1042|Plik jest uszkodzony.
+1043|Plik jest za duży dla tego narzędzia (najwyżej 512 MB).
+1044|Plik jest za duży, aby pokazać go tutaj.
+1045|Pliku już nie ma na dysku.
+1046|Pliku już nie ma.
+1047|Lista plików przychodzi razem z informacjami o torrencie (odnośnik magnet potrzebuje najpierw użytkowników).
+1048|Lista plików tego archiwum 7z jest chroniona hasłem.
+1049|Lista plików tego archiwum RAR jest chroniona hasłem.
+1050|Plik na serwerze zmienił się, gdy X-Ray go czytał. Spróbuj ponownie.
+1051|Nie ma takiego pliku ani folderu.
+1052|Folder jest pusty.
+1053|Klucz w tym odnośniku do folderu MEGA jest błędny albo folder jest pusty.
+1054|Klucz w tym odnośniku MEGA jest błędny. Skopiuj cały odnośnik jeszcze raz.
+1055|Odnośnik wygasł albo plik został przeniesiony. Użyj polecenia Odśwież odnośnik pobierania.
+1056|Odnośnik to goły adres IP, a nie witryna z nazwą.
+1057|Nowe hasło ponownie
+1058|Strona nie ma obrazka dla tego filmu.
+1059|Strona, z której pochodzi, figuruje wśród rozsiewających złośliwe oprogramowanie (URLhaus).
+1060|Strona wczytywała się za długo. Spróbuj ponownie, gdy skończy się wczytywać.
+1061|Hasło zostało zmienione.
+1062|Port musi być liczbą od 1024 do 65535.
+1063|Prywatny sejf jest zablokowany
+1064|Ten sam plik pod różnymi nazwami: zobacz je i zwolnij miejsce
+1065|To samo hasło ponownie
+1066|Skanowanie rusza w tle zaraz po zapisaniu pliku, zanim go otworzysz. Plik z zagrożeniem jest zaznaczany na liście na czerwono i dostajesz komunikat; jeśli antywirus go usunie, DDM to powie.
+1067|Tylko wybraną kategorię
+1068|Serwer jej nie podał
+1069|Serwer ciągle wysyła inne dane dla tego samego pliku. Zacznij od nowa.
+1070|Serwer odmówił wznowienia tego pliku.
+1071|Serwer przysłał niewłaściwą część pliku.
+1072|Serwer przestał odpowiadać.
+1073|Serwer przestał wysyłać fragmenty pliku, więc X-Ray nie może kontynuować. Pobierz cały plik.
+1074|Witryna odmówiła (może wymagać zalogowania). Odtwórz film w przeglądarce i użyj przycisku Pobierz ten film.
+1075|Certyfikat bezpieczeństwa witryny nie jest zaufany.
+1076|Dźwięk z filmu albo dowolny dźwięk jako MP3
+1077|Strumień nie ma fragmentów.
+1078|W strumieniu nie ma nic do pobrania.
+1079|Strumień nie podaje żadnych jakości.
+1080|Obiekt wycięty na przezroczystym tle (PNG), obliczony na Twoim komputerze: nic nie jest wysyłane
+1081|Nie udało się połączyć z serwerem testowym. Sprawdź połączenie z internetem.
+1082|Silnik torrentów nie wystartował (inny program może zajmować jego port sieciowy). Uruchom DDM ponownie i spróbuj jeszcze raz.
+1083|Silnik torrentów nie wystartował (zobacz dziennik).
+1084|Silnik torrentów nie wystartował.
+1085|Torrent nieoczekiwanie się zatrzymał. Naciśnij Wznów, aby kontynuować.
+1086|Torrent został usunięty.
+1087|Dwa nowe hasła się różnią.
+1088|Oba hasła się różnią.
+1089|Informacje o aktualizacji są w tej chwili niedostępne.
+1090|Informacje o aktualizacji są nieprawidłowe.
+1091|Odnośnik aktualizacji musi być https.
+1092|Tego sejfu nie da się otworzyć na tym koncie Windows.
+1093|Nie da się odczytać sejfu.
+1094|Sejf jest pusty. Kliknij Dodaj pliki… albo upuść tu pliki.
+1095|Sejf jest zablokowany.
+1096|Nie udało się połączyć obrazu i dźwięku.
+1097|Filmu już nie ma na jego stronie.
+1098|Nie udało się złożyć filmu.
+1099|Brakuje modułu łączącego filmy. Zainstaluj DDM ponownie.
+1100|Adres filmu wygasł. Otwórz stronę filmu ponownie (Odśwież odnośnik pobierania).
+1101|Strona, z której pobrano ten plik:
+1102|W tym folderze nie ma plików.
+1103|Kategoria o tej nazwie już istnieje (albo tej nazwy nie można użyć).
+1104|To archiwum 7z jest niekompletne lub uszkodzone.
+1105|To archiwum 7z trzyma swoją listę w sposób, którego X-Ray nie potrafi odczytać. Pobierz cały plik.
+1106|Lista tego archiwum 7z jest uszkodzona.
+1107|Ten plik CAB jest uszkodzony.
+1108|Nie udało się otworzyć tego pliku listy DDM.
+1109|Ten plik listy DDM jest uszkodzony, został zmieniony albo nie pochodzi z DDM.
+1110|Ten folder MEGA jest pusty.
+1111|Ten odnośnik MEGA nie ma klucza (części po znaku #). Poproś o pełny odnośnik wraz z kluczem.
+1112|Ten odnośnik MEGA jest niepełny. Skopiuj cały odnośnik jeszcze raz.
+1113|Ten komputer nie jest teraz połączony z siecią.
+1114|Ten film z TikToka jest prywatny, został usunięty albo wymaga zalogowania.
+1115|W tym pliku WAV nie ma dźwięku.
+1116|Ten plik WAV ma nietypowe ustawienia i nie da się go użyć.
+1117|Ten plik WAV jest skompresowany w sposób, którego odtwarzacz dźwięku Windows może nie odtworzyć. Użyj nieskompresowanego pliku WAV (PCM).
+1118|Ten plik WAV jest uszkodzony (jego część wykracza poza koniec).
+1119|Ten plik WAV jest uszkodzony.
+1120|Ten adres YouTube to nie jeden film.
+1121|Ten dokument jest uszkodzony (to nie jest prawidłowy plik Office).
+1123|Ten plik nie jest listą pobierań DDM.
+1124|Tego pliku już nie ma w udostępnionym folderze.
+1125|Tego pliku już nie ma w MEGA (usunięty albo odnośnik jest błędny).
+1126|To odnośnik do folderu, a nie do pliku.
+1127|To transmisja na żywo, którą można odtworzyć tylko w odtwarzaczu witryny.
+1128|To jeden z niekończących się miksów YouTube, a nie playlista.
+1129|To nie jest manifest DASH.
+1130|To nie jest plik listy DDM.
+1131|To nie jest plik ustawień DDM.
+1132|To nie jest plik GZ.
+1133|To nie jest plik dźwiękowy WAV.
+1134|To nie jest program Windows.
+1135|To nie jest kompletny plik ZIP (brakuje spisu treści).
+1136|To nie jest obraz płyty, który X-Ray zna.
+1137|To nie jest playlista ani kanał.
+1138|To nie jest strumień wideo.
+1139|To nie jest adres internetowy.
+1140|Tego elementu już nie ma w udostępnionym folderze.
+1141|Ten klucz nie działa na tym komputerze. Sprawdź, czy skopiowano cały klucz i czy został utworzony dla tego identyfikatora instalacji.
+1142|Ten rodzaj pobierania nie jest obsługiwany.
+1143|Ten odnośnik otwiera stronę internetową, a nie plik.
+1144|Na tej liście nie ma filmów, które DDM mógłby pobrać (mogą być prywatne albo tylko dla członków).
+1145|Ta transmisja na żywo jeszcze się nie zaczęła.
+1146|Ten odnośnik magnet jest nieprawidłowy.
+1147|Potrzebny jest procesor z SSE2 (dowolny komputer z ostatnich 20 lat).
+1148|Tego obrazu nie da się tutaj pokazać.
+1149|Ten obraz jest za duży (ponad 60 megapikseli).
+1150|Ta jakość nie jest już oferowana.
+1151|Ten serwer nie pozwala czytać części pliku, więc X-Ray nie zajrzy do środka. Nadal możesz pobrać go normalnie.
+1152|Ta witryna nie oferuje napisów do swoich filmów.
+1153|Ta witryna figuruje wśród rozsiewających złośliwe oprogramowanie (URLhaus).
+1154|Ten plik torrent jest uszkodzony.
+1155|Ten plik torrent jest za duży.
+1156|Lista plików tego torrenta nie jest jeszcze znana: przyjdzie, gdy torrent wystartuje i znajdzie innych, którzy go udostępniają.
+1157|Ten plik sejfu jest uszkodzony.
+1158|Ten plik sejfu został zmieniony albo uszkodzony; nie da się go otworzyć.
+1159|Ten film nie ma adresu, który DDM potrafiłby odczytać.
+1160|Ten film nie ma napisów w żadnym języku.
+1161|Ten film ma ograniczenie wiekowe: YouTube wymaga zalogowania.
+1162|Ten film jest tylko dla członków kanału.
+1163|Ten film jest prywatny.
+1164|Ten film jest chroniony (DRM): da się go odtworzyć tylko we własnym odtwarzaczu witryny.
+1165|Ten film wymaga zalogowania. Zaloguj się na witrynie w przeglądarce i użyj tam przycisku Pobierz ten film.
+1166|Znaleziono zagrożenie
+1167|Znaleziono zagrożenie!
+1168|Usunięto zagrożenie
+1169|Czwartek
+1170|Zaznacz wszystkie widoczne
+1171|Zaznacz przynajmniej jedno miejsce do przeszukania.
+1172|Zaznacz, co pobrać. Kliknij wiersz, aby go zaznaczyć; Shift+kliknięcie zaznacza wszystko pomiędzy.
+1173|Czas
+1174|Pozostało
+1175|Dzisiaj
+1177|Trwało
+1178|Narzędzia
+1179|Najczęstsze witryny
+1181|Port Tora (9150 Tor Browser, 9050 usługa)
+1182|Torrent
+1183|Szczegóły torrenta…
+1185|Torrenty
+1186|Torrentów jednocześnie
+1187|Torrenty nie używają odnośnika pobierania: DDM sam znajduje innych, którzy udostępniają plik.
+1188|Tracker
+1189|Adresy trackerów do dodania, po jednym w wierszu
+1190|Trackery
+1191|Trackery (po jednym w wierszu; pusty wiersz zaczyna grupę zapasową)
+1192|Trackery dodawane do każdego nowego torrenta
+1193|Prędkość przesyłu
+1194|Okres próbny się skończył — wprowadź klucz licencyjny, aby pobierać dalej
+1195|Próbuje zapisać poza swoim folderem
+1196|Przytnij
+1197|Przytnij…
+1198|Spróbuj ponownie
+1199|Próbowanie
+1200|Wtorek
+1201|Włącz to, a potem zeskanuj kod aparatem telefonu.\n\nWejdzie tylko ten, kto ma kod (albo jego odnośnik): w odnośniku jest tajny klucz. Działa tylko w Twojej sieci domowej; nic nie idzie przez internet.
+1202|Wyłącz komputer po zakończeniu
+1203|Wyłączone w DDM (Opcje → Przeglądarka).
+1204|Typ
+1205|Wpisz adresy trackerów (jak udp://tracker.example.org:1337/announce), po jednym w wierszu.
+1206|Typ:
+1208|Cofnij
+1209|Nieoczekiwana odpowiedź z MEGA.
+1210|Nieukończone
+1211|Nieukończone pobierania
+1212|Nieznane
+1213|Nieznany rozmiar
+1214|Odblokuj
+1215|Anuluj subskrypcję
+1216|Odznacz wszystko
+1217|W górę
+1218|Aktualizacja
+1219|Aktualizuj DDM samodzielnie (nowe wersje instalują się po cichu, gdy nic się nie pobiera)
+1220|Aktualizuj teraz
+1221|Aktualizacja gotowa
+1222|Limit wysyłania (KB/s, 0 = brak)
+1223|Limit wysyłania (KB/s, 0 = bez ograniczeń)
+1224|Używaj najpierw DDM
+1225|Używaj ustawień proxy z Windows
+1226|Używaj wszystkich połączeń sieciowych razem (Wi-Fi + Ethernet + hotspot)
+1227|Użyj co najmniej 4 znaków.
+1228|Użyj tego
+1229|Używane dla odnośników, które wklejasz, dodajesz przez Dodaj URL albo kopiujesz. Pobierania z przeglądarki zachowują jej własny. Niektóre witryny dają telefonom, innym przeglądarkom albo menedżerom pobierania inne pliki (albo żadnych).
+1230|User agent
+1231|User agent (pobierania dodawane przez Ciebie)
+1232|Nazwa użytkownika (opcjonalnie)
+1233|Zweryfikuj sumę kontrolną
+1234|Zweryfikuj sumę kontrolną…
+1235|Film
+1236|Obraz i dźwięk
+1238|Jakość filmu
+1239|Film na GIF
+1240|Film na GIF…
+1241|Filmy
+1242|Filmy na tej stronie
+1244|Widok
+1247|Oczekiwanie
+1248|Czekanie na ładowarkę
+1249|Czekanie na nowy odnośnik pobierania
+1250|Czekanie w kolejce
+1251|Obserwuj schowek: skopiowane odnośniki do plików, magnet i MEGA otwierają okno pobierania
+1252|Strona internetowa
+1253|Strony internetowe
+1254|Web seedy (opcjonalnie: adresy internetowe z tymi samymi plikami)
+1255|Witryna
+1256|Środa
+1257|Czego DDM dowiedział się o tym odnośniku i pliku
+1258|Co DDM zanotował podczas pracy (przydatne, gdy coś pójdzie nie tak)
+1259|Co skanować
+1260|Gdy ustawiono proxy (Połączenie), inni użytkownicy też idą przez nie
+1261|Po zakończeniu
+1262|Który menedżer pobierania?
+1263|Podczas pobierania
+1264|Kto go podpisał, sprawdzane jest po pobraniu na Twój komputer.
+1266|Pakiet Instalatora Windows (MSI)
+1267|Windows nie odtworzy tutaj tego pliku. Użyj polecenia Odtwórz w przeglądarce.
+1268|Windows nie odtworzy tutaj tego formatu. Użyj polecenia Odtwórz w przeglądarce.
+1269|Windows nie potrafi odczytać tego obrazu (JPEG, PNG, BMP, GIF lub TIFF).
+1270|Windows nie potrafi odczytać tego obrazu.
+1271|Windows nie potrafi zapisywać obrazów PNG.
+1272|Windows nie potrafi zapisać tego rodzaju obrazu.
+1273|Biblioteka Windows (DLL)
+1274|Windows na tym komputerze nie ma kodera wideo H.264 (edycje Windows N wymagają Media Feature Pack od Microsoftu).
+1275|Program Windows
+1276|Skrót Windows
+1277|Na tym komputerze brakuje składników odtwarzacza multimediów Windows (Windows N wymaga Media Feature Pack od Microsoftu). Użyj polecenia Odtwórz w przeglądarce.
+1278|Dźwięk Windows
+1279|Z dodatkiem DDM przechwytuje pobierania i pokazuje "Pobierz ten film" przy filmach. Wystarczy jedno kliknięcie w sklepie przeglądarki.
+1280|Obliczane po zakończeniu
+1281|Pracuję…
+1282|Zapisz to tak: 0:12 4 (początek, potem długość).
+1283|Zapisz to tak: 1:20-2:45 (początek-koniec).
+1284|Błędne hasło.
+1285|Błędne hasło. Sejf jest przez chwilę zablokowany.
+1286|X-Ray (zajrzyj do środka)…
+1287|Prześwietl odnośnik lub plik
+1288|X-Ray nie potrafi tego wyciągnąć
+1289|X-Ray nie zdołał się połączyć.
+1290|X-Ray nie zdołał pobrać tej części.
+1291|X-Ray nie zdołał zajrzeć do środka.
+1292|X-Ray nie zdołał odczytać tej części pliku.
+1293|X-Ray nie zdołał odczytać folderów tego obrazu płyty.
+1294|X-Ray nie wie, jak zajrzeć do tego pliku.
+1295|X-Ray: gotowe
+1296|X-Ray…
+1300|Tak
+1301|Tak (Windows sprawdza go przed uruchomieniem)
+1302|Najpierw masz 60 sekund na anulowanie.
+1303|YouTube odpowiedział o innym filmie.
+1304|YouTube poprosił o potwierdzenie, że to nie bot. Upewnij się, że jesteś zalogowany w YouTube w tej przeglądarce, i odtwórz film ponownie.
+1305|Nie udało się odczytać YouTube.
+1306|Nie udało się odczytać YouTube. Spróbuj za chwilę.
+1307|YouTube nie podał zwykłych strumieni dla tego filmu.
+1308|YouTube nie udostępnił tej transmisji DDM. Spróbuj, gdy się skończy.
+1309|YouTube nie udostępnił tego filmu.
+1310|Według YouTube ta lista nie istnieje.
+1311|Nie udało się odczytać odpowiedzi YouTube.
+1312|Nie udało się odczytać strony YouTube (może być prywatna).
+1313|Nie udało się odczytać strumienia YouTube.
+1314|Twój 30-dniowy okres próbny się skończył. Wprowadź klucz licencyjny, aby odblokować wszystkie funkcje, albo kup licencję na stronie DDM — odblokowuje od razu. Do czasu aktywacji nie da się używać DDM.
+1315|Twoja licencja DDM wygasa dzisiaj
+1316|Twoja licencja DDM się skończyła. Odnów ją (albo kup nową) na stronie DDM, a potem wprowadź nowy klucz. DDM jest zablokowany, dopóki nie wprowadzisz ważnej licencji.
+1317|Data i godzina w Twoim komputerze są wcześniejsze niż przy ostatnim użyciu DDM. Ustaw poprawną datę i godzinę (albo połącz się z internetem), a potem kliknij Spróbuj ponownie.
+1318|Twoja lista pobierań
+1319|Klucz jest przypisany do tego komputera: wyślij identyfikator instalacji wraz z zakupem (admin@dedseec.com).
+1320|Twoja licencja niedługo wygaśnie. Odnów ją, aby DDM dalej działał — po wygaśnięciu DDM będzie zablokowany, dopóki nie wprowadzisz nowego klucza.
+1321|Własny user agent
+1322|Własny…
+1323|Archiwum ZIP
+1324|Archiwum ZIP (ZIP64)
+1325|ZIP, TAR, TAR.GZ, GZ i ISO, do folderu obok archiwum
+1326|Kompresja Zstandard
+1327|odnośnik, a nie plik
+1329|dowolny język
+1332|od DedSec Cyber Security Research Institute · admin@dedseec.com
+1333|zmieniony na serwerze
+1334|spakowany (7z)
+1335|spakowany (CAB)
+1336|spakowany (GZ)
+1337|spakowany (RAR)
+1338|nie udało się pobrać
+1339|nie udało się zapisać na dysk
+1340|utworzyć plik
+1347|plik trafi
+1348|plików jednocześnie
+1349|pliki trafią
+1351|uśpić
+1354|nie jest obsługiwane
+1355|jego plik .torrent
+1356|jego suma kontrolna się nie zgadza (uszkodzony na serwerze)
+1357|jego dane kończą się za wcześnie
+1358|jego dane są uszkodzone
+1359|jego pobrane pliki i plik .torrent
+1360|ciągle odmawia
+1363|odnośnik magnet
+1365|pliki multimedialne
+1367|bez TLS
+1368|nie plik
+1370|nieotwarty na routerze
+1371|jeszcze nic nie pobrano
+1372|obrazy i dokumenty
+1373|program skryptowy
+1374|wyłączyć
+1376|rozmiar jeszcze nieznany
+1377|rozmiar nieznany
+1378|tylko dźwięk · przekonwertowano na Twoim komputerze
+1379|tylko dźwięk · oryginalna jakość
+1380|podzielony na kilka części
+1381|zapisany w nietypowy sposób
+1382|strumień · dźwięk
+1383|strumień · obraz + dźwięk
+1385|archiwum jest tu uszkodzone
+1386|strona filmu nie odpowiedziała.
+1387|ta lista
+1392|za dużo prób
+1393|plik torrent
+1394|torrenty: silnik nie wystartował: 
+1396|nietypowa kompresja
+1398|obraz + dźwięk
+1399|strona internetowa
+1401|Twój antywirus
+1403|µTP (łagodniejszy dla Twojego łącza, gdy działają torrenty)
+1404|\n\nInne sieci tego komputera: {1}
+1405|\n\nPobrany {1} do Kosza (można go stamtąd przywrócić).
+1406|\n\nPobrane {1} do Kosza (można je stamtąd przywrócić).
+1407|\n\nCo nowego:\n{1}
+1408|\n• {1} — kopii: {2}, po {3}
+1409|\n• …i jeszcze {1}
+1410|\n• …i jeszcze {1}.
+1411| (certyfikat od {1})
+1412| (serwer odpowiedział {1})
+1413| i jeszcze plików: {1}
+1414| do {1}
+1415| · DHT, węzłów: {1}
+1416| · utworzono {1}
+1417| · odczytano w {1} ({2})
+1418| · udostępnia {1}
+1419| · trwało {1}
+1420| · do {1}
+1421| · cały torrent {1}
+1422| · {1} / {2} w roju
+1423| · pozostało {1}
+1424| · w kolejce: {1}
+1425| · działa: {1}, udostępnia: {2}
+1426| · {1} kl./s
+1427|Witryny .{1} są często używane do oszustw i złośliwego oprogramowania.
+1428|Plik .tar.gz pokaże swoją zawartość dopiero po rozpakowaniu w całości (jest spakowany jednym kawałkiem). Pokazany rozmiar: plik .tar w środku{1}
+1429|Program wśród {1}
+1430|Program udający .{1}
+1431|O programie {1}
+1432|Dodaj do {1}
+1433|Dodać plików do prywatnego sejfu: {1}?
+1434|Dodać {1} do prywatnego sejfu?
+1435|Podstawowy {1}
+1436|Bateria poniżej {1}%
+1437|Najlepsze: {1}.
+1438|Kompilacja {1}
+1439|Aparat, pozycja GPS, daty, oprogramowanie, komentarze i inne ukryte szczegóły zostały usunięte (części: {1}).
+1440|Aparat, pozycja GPS, daty, oprogramowanie, komentarze i inne ukryte szczegóły zostały usunięte (części: {1}).
+1441|Dodano kategorię: {1}
+1442|Sprawdzone przez {1}: nie znaleziono zagrożeń.
+1443|Dotąd sprawdzono {1}
+1444|Sprawdzanie plików… {1}%
+1445|Suma kontrolna ({1}) się zgadza: plik dotarł nienaruszony.
+1446|Porównywanie {1}…
+1447|Pakowanie {1}
+1448|Połączeń: razem {1}
+1450|Konwertowanie {1}
+1451|Nie udało się utworzyć pliku w {1}.
+1452|Nie udało się utworzyć {1}.
+1453|Nie udało się zaszyfrować {1} (dysk jest pełny?).
+1454|Nie udało się otworzyć {1} (czy jest otwarty w innym programie?).
+1455|Nie udało się otworzyć {1}.
+1456|Nie udało się spakować {1}.
+1457|Nie udało się zapisać {1} (dysk jest pełny?).
+1458|Nie udało się zapisać {1}.
+1459|Nie udało się uruchomić {1}.
+1460|Nie udało się zapisać pliku (błąd {1}).
+1461|Nie udało się zapisać do {1}.
+1462|Wycinanie {1}
+1463|DDM nie może utworzyć folderu {1}.
+1464|DDM nie może użyć folderu {1}.
+1465|DDM sprawdza tę listę co kilka godzin i sam pobiera jej nowe filmy ({1}).\n\nNarzędzia → Subskrypcje pokazują i zatrzymują Twoje subskrypcje.
+1466|DDM sprawdza {1} co kilka godzin i sam pobiera nowe filmy ({2}).\n\nNarzędzia → Subskrypcje pokazują i zatrzymują Twoje subskrypcje.
+1467|DDM nie zdołał odczytać {1}.
+1468|DDM nie zdołał zapisać pliku PDF w {1}.
+1469|DDM nie wie, z której strony pochodzi ten plik. Otwórz tę stronę w przeglądarce i kliknij odnośnik pobierania pliku: DDM rozpozna go jako to pobieranie i podejmie je od {1}.
+1470|DDM pobrał {1} MB w ciągu ostatnich {2} godz. Pobierania ruszą dalej, gdy limit na to pozwoli.
+1471|DDM znalazł oznaki, że ten plik może zaszkodzić Twojemu komputerowi:\n\n{1}\nPobierz go tylko, jeśli ufasz źródłu.
+1472|Licencja DDM wygaśnie za {1} dzień
+1473|Licencja DDM wygaśnie za {1} dni
+1474|DDM przejmuje teraz pobierania z Twoich przeglądarek i otwiera odnośniki magnet.\n\nJeszcze jeden krok: przeglądarki pozwalają przejąć pobieranie tylko jednemu dodatkowi. W każdej przeglądarce wyłącz dodatek {1}, aby nie zabierał pliku przed DDM (DDM może otworzyć stronę dodatków przeglądarki).
+1475|DDM otworzył w przeglądarce stronę, z której pochodzi ten plik. Kliknij tam odnośnik pobierania tego pliku (zaloguj się albo przejdź weryfikację, jeśli witryna o to prosi). DDM rozpozna go jako to pobieranie, weźmie nowy odnośnik i podejmie je od {1}: nic z pobranego nie przepadnie.
+1476|Okres próbny DDM — został {1} dzień
+1477|Okres próbny DDM — zostało {1} dni
+1479|DDM — pobiera się: {1} · {2}
+1480|Uszkodzony: suma kontrolna {1} się nie zgadza. Pobierz ponownie.
+1481|Usunąć kategorię {1}?\n\nJej pobierania i pliki zostaną tam, gdzie są; znów pojawią się we wbudowanych kategoriach.
+1482|Usunąć kolejkę "{1}"? Jej pobierania zostaną na liście.
+1483|Usunąć {1} z sejfu na stałe? Nie da się tego cofnąć.
+1484|Przebrany program: {1}
+1485|Gotowe: {1}
+1486|Pobieranie {1} · Wysyłanie {2}
+1487|Pobierz {1}
+1488|Pobierz plików: {1} ({2})
+1489|Pobierz plików: {1} ({2})
+1490|Pobrać elementów: {1}? DDM uruchamia po kilka naraz (Opcje → Połączenie → Pobierań jednocześnie).
+1491|Pobierz filmów: {1}
+1492|Pobieranie {1}%
+1493|Błąd — {1}
+1494|Błąd: {1}
+1495|Rozpakowywanie {1}
+1496|Rodzaje plików kategorii {1}
+1497|Znaleziono {1} z {2}
+1502|Ukryj kartę "{1}"
+1504|Identyfikator instalacji: {1}
+1505|To program udający .{1} ({2}).
+1506|Nazywa się .{1}, ale naprawdę jest programem Windows.
+1507|Nazywa się .{1}, ale naprawdę jest skrótem Windows.
+1508|Nazywa się .{1}, ale naprawdę jest programem skryptowym.
+1509|Nazywa się .{1}, ale naprawdę jest dokumentem Office albo instalatorem.
+1510|Zostaw {1}
+1511|Licencja dla {1} · dożywotnia
+1512|Licencja dla {1}. {2} Dziękujemy za zakup DDM.
+1513|Błąd MEGA {1}. DDM spróbuje ponownie.
+1514|MEGA jest zajęta (błąd {1}).
+1515|Utworzono {1} — DDM go udostępnia (Torrenty → Seedowanie).
+1516|Utworzono {1}.
+1517|Zmniejszanie {1}
+1518|Przeniesiono do {1}
+1519|Przenoszenie {1}…
+1520|Nowy adres dla {1}
+1521|Nowe pobierania kategorii {1} trafiają do {2}
+1522|Brak powtórzeń w {1}.
+1523|Nic nie pasuje do "{1}"
+1524|Nic nie pasuje do "{1}".
+1525|Nic podejrzanego w środku. Pobierane są tylko pliki, które zaznaczysz{1}
+1526|Teraz: {1}
+1527|Jeden adres trackera w wierszu. {1}
+1528|Teraz online: {1}
+1529|Otwieranie {1}
+1530|Pakowanie {1}
+1531|Pakowanie {1}…
+1532|Wstrzymane na {1}%
+1533|Odtwórz — {1}
+1534|Port {1}
+1535|Portu {1} nie da się użyć ({2})
+1536|Port {1} jest zajęty przez inny program.
+1537|Odczytywanie folderów… {1}
+1538|Odczytywanie plików… {1}%
+1539|Odczytywanie listy… {1}
+1540|Odczytywanie listy… filmów: {1}
+1541|Ponowne odczytywanie strony filmu dla {1}…
+1542|Odbieranie danych · seedów: {1} · użytkowników: {2}
+1543|Odbieranie danych · seedów: {1} · użytkowników: {2}
+1544|Odbieranie danych · seedów: {1} · użytkowników: {2}
+1545|Odbieranie danych · seedów: {1} · użytkowników: {2}
+1547|Usunąć z {1} wszystko, co mówi gdzie, kiedy, przez kogo i czym zostało zrobione (aparat, pozycja GPS, daty, autor, oprogramowanie, komentarze, znaczniki)?\n\nSam obraz, dźwięk czy tekst zostaną dokładnie takie, jakie są. Oryginał trafi do Kosza.
+1548|Usunąć {1} z listy pobierań?{2}
+1549|Usunąć {1} z listy i wysłać jego plik .torrent do Kosza?
+1550|Usunąć {1} z listy i wysłać jego pobrane pliki oraz plik .torrent do Kosza?
+1551|Usunięto {1}
+1552|Usunięto {1} i plik .torrent
+1553|Usuwanie metadanych z {1}
+1554|Usuwanie tła z {1}
+1555|Jak Windows ({1})
+1556|Zapisano {1} (przezroczyste tło) w {2} s.
+1557|Zapisano {1} ({2}).
+1558|Zapisano {1}: {2} → {3}.
+1559|Zeskanuj kod aparatem telefonu (telefon musi być w tej samej sieci Wi-Fi) albo otwórz na nim ten odnośnik:\n\n{1}\n\nDodawaj odnośniki, wstrzymuj, wznawiaj, zatrzymuj lub usuwaj pobierania i śledź ich postęp.\n\nJeśli Windows zapyta, czy DDM może korzystać z sieci, zezwól na sieci prywatne.
+1560|Przeskanowane przez {1}: nie znaleziono zagrożeń.
+1561|Skanowanie programem {1}…
+1562|Zaplanowane · {1}%
+1563|Pokaż: {1}
+1564|Podpisane przez {1}.
+1565|Podpisane przez {1}. Windows sprawdzi podpis w całości, gdy plik znajdzie się na Twoim komputerze.
+1566|Ograniczenie prędkości: {1}
+1567|Start za {1} s…
+1568|Przestać pobierać nowe filmy z {1}?\n\nJuż pobrane filmy zostaną.
+1569|ZAGROŻENIE: {1}
+1570|Test z {1} połączeniami…
+1571|Test z {1} połączeniem…
+1572|Nie udało się pobrać pliku .torrent (serwer odpowiedział {1}).
+1573|Nie ma pliku z listą blokad: {1}
+1574|Suma kontrolna, którą witryna podaje dla {1} (MD5, SHA-1, SHA-256, SHA-512 lub CRC-32). Zostaw puste, aby tylko zobaczyć SHA-256 pliku
+1575|Oczyszczoną kopię zapisano jako {1} (oryginał jest w użyciu, więc DDM go zostawił).
+1576|Oczyszczoną kopię zapisano jako {1}.
+1577|Pliku już nie ma w {1} (przeniesiono go albo usunięto).
+1578|Nie ma folderu do obserwowania: {1}
+1579|Nie udało się uruchomić instalatora. Uruchom go sam: {1}
+1580|Odnośnik wygasł (serwer odpowiedział {1}). Otwórz stronę pobierania ponownie.
+1581|Fragment do zachowania, od-do (na przykład 1:20-2:45). Plik trwa {1}
+1582|Odtwarzacz się zatrzymał ({1}). Użyj polecenia Odtwórz w przeglądarce.
+1583|Serwer odpowiedział {1} (odnośnik mógł wygasnąć).
+1584|Serwer odpowiedział {1}.
+1585|Serwer miał problem ({1}). DDM spróbuje ponownie.
+1586|Serwer opublikował {1} {2}
+1587|Serwer odmówił pobrania ({1}).
+1588|Witryna odpowiedziała {1}.
+1589|Witryna istnieje od {1}.
+1590|Witryna podszywa się pod {1} ({2}).
+1591|Witryna jest nowa (zarejestrowana {1} dni temu).
+1592|Witryna używa nazwy {1}, ale nie należy do {2} ({3}).
+1593|Witrynę zarejestrowano zaledwie {1} dzień temu.
+1594|Witrynę zarejestrowano zaledwie {1} dni temu.
+1595|Nazwa witryny różni się od {1} jedną literą ({2}).
+1596|Nazwa witryny używa liter z innych alfabetów, które mogą wyglądać jak nasze ({1}).
+1597|Nie udało się uruchomić torrenta ({1}).
+1598|Torrent jest gotowy:\n{1}
+1599|Torrent jest gotowy:\n{1}\n\nJego odnośnik magnet można skopiować, aby udostępnić go bez pliku.
+1600|Nie udało się pobrać aktualizacji: {1}
+1601|Serwer aktualizacji odpowiedział {1}.
+1602|Serwer filmu odpowiedział {1}.
+1603|W {1} nie było metadanych.
+1604|To archiwum jest spakowane w sposób, którego DDM nie potrafi rozpakować ({1}). Otwórz je programem do archiwów.
+1605|Nie udało się przekonwertować tego pliku: {1}
+1606|Ten plik jest uszkodzony albo naprawdę nie jest plikiem .{1}.
+1607|To nie jest własna witryna {1}, choć nosi jej nazwę ({2}).
+1608|Ten odnośnik już jest w Twoich pobieraniach ({1}).
+1609|Ten plik torrent jest uszkodzony albo nie jest torrentem ({1}).
+1610|Ten film nie ma napisów w języku {1}.
+1611|Za dużo błędnych haseł. Spróbuj ponownie za {1} s.
+1612|Torrent — {1}
+1613|Okres próbny · został {1} dzień
+1614|Okres próbny · zostało {1} dni
+1615|Rozpakowywanie {1}…
+1616|Ważna do {1}.
+1617|Film {1}
+1618|Pracuję · {1}
+1619|Pracuję… {1}%
+1620|X-Ray zagląda do archiwów (ZIP, RAR, 7z, TAR, CAB), obrazów płyt (ISO), torrentów i programów (EXE, MSI). {1} nie jest żadnym z nich.
+1621|Jesteś w {1}. dniu z 30. W okresie próbnym wszystko jest odblokowane. Kup licencję w dowolnej chwili, aby zachować DDM po jego końcu.
+1622|YouTube odpowiedział {1}.
+1623|Komputer {1} za {2} sekundę.
+1624|Komputer {1} za {2} s.
+1627|aktywne {1}
+1629|nie udało się uruchomić {1} (błąd {2})
+1631|pobieranie {1}%
+1633|otwarty na routerze ({1})
+1634|film {1}
+1635|{1}\n\nOtwarcie go może zaszkodzić komputerowi.
+1636|{1}\n\nSHA-256: {2}
+1637|{1}\n\nUżywać odtąd {2} połączeń na pobieranie?
+1638|{1}\nJego suma kontrolna {2} się nie zgadza: plik uszkodził się po drodze. Pobierz ponownie.
+1639|{1}\n{2} Nie otwieraj go.
+1641|{1} (antywirus Windows)
+1642|{1} / {2}   ·   pobrano
+1643|{1} / {2} połączonych
+1644|{1} / {2} połączonych{3}
+1645|{1} / …   ·   pobrano
+1648|Dodatki {1}
+1649|{1} już pobrano
+1650|Archiwum {1}
+1651|Na tym komputerze jest też {1}.\n\nCzy to DDM ma jako pierwszy przechwytywać Twoje pobierania, filmy i odnośniki magnet?
+1652|{1} zablokował ten plik: może zawierać zagrożenie.
+1653|{1} ruszy dalej od miejsca, w którym się zatrzymał.
+1654|{1} ruszy dalej od {2}.
+1655|{1} połączenie · po {2}
+1656|{1} połączenie: {2}\n
+1657|{1} połączeń · po {2}
+1658|{1} połączeń: {2}\n
+1659|{1} pobierań
+1660|{1} kod wyjścia {2}
+1661|{1} kod wyjścia {2} (przekroczono czas)
+1662|{1} kod wyjścia {2} (przekroczono czas){3}
+1663|{1} kod wyjścia {2}{3}
+1664|{1} plik
+1665|{1} pliku nie da się wyciągnąć osobno (hasło, kompresja lub odnośnik): użyj do niego "{2}".
+1666|{1} pliku nie da się wyciągnąć osobno (hasło, kompresja lub odnośnik): użyj do nich "{2}".
+1667|{1} plik rozpakowano do {2}.
+1668|{1} plik ma kopie (można zwolnić {2}).
+1669|{1} plik w środku wygląda groźnie (zaznaczony niżej): DDM zobaczył go, zanim trafił na Twój komputer.
+1670|{1} plik w środku wygląda groźnie (zaznaczony niżej): DDM zobaczył go, zanim trafiły na Twój komputer.
+1671|{1} plik w środku wygląda groźnie (zaznaczony niżej): DDM zobaczył je, zanim trafił na Twój komputer.
+1672|{1} plik w środku wygląda groźnie (zaznaczony niżej): DDM zobaczył je, zanim trafiły na Twój komputer.
+1673|{1} plik wymaga programu do archiwów (spakowany albo chroniony hasłem).
+1674|{1} plik zapisano w {2}.
+1675|{1} plik · {2} · zaszyfrowany
+1676|{1} plik · {2} · zapisany w folderze o nazwie "{3}"
+1677|{1} plik · {2} · {3}
+1678|{1} plików
+1679|{1} plików zostaje zaszyfrowanych w prywatnym sejfie i usuniętych ze swoich folderów oraz z listy.
+1680|{1} plików nie da się wyciągnąć osobno (hasło, kompresja lub odnośnik): użyj do niego "{2}".
+1681|{1} plików nie da się wyciągnąć osobno (hasło, kompresja lub odnośnik): użyj do nich "{2}".
+1682|{1} plików rozpakowano do {2}.
+1683|{1} plików ma kopie (można zwolnić {2}).
+1684|{1} plików w środku wygląda groźnie (zaznaczone niżej): DDM zobaczył go, zanim trafił na Twój komputer.
+1685|{1} plików w środku wygląda groźnie (zaznaczone niżej): DDM zobaczył go, zanim trafiły na Twój komputer.
+1686|{1} plików w środku wygląda groźnie (zaznaczone niżej): DDM zobaczył je, zanim trafił na Twój komputer.
+1687|{1} plików w środku wygląda groźnie (zaznaczone niżej): DDM zobaczył je, zanim trafiły na Twój komputer.
+1688|{1} plików wymaga programu do archiwów (spakowane albo chronione hasłem).
+1689|{1} plików zapisano w {2}.
+1690|{1} plików · {2} · zaszyfrowane
+1691|{1} plików · {2} · zapisane w folderze o nazwie "{3}"
+1692|{1} plików · {2} · {3}
+1693|{1} znalazł w tym pliku zagrożenie. Nie otwieraj go.
+1694|{1} NIE jest plikiem, który opisuje witryna: uszkodził się po drodze albo został zmieniony. Pobierz go ponownie i nie otwieraj, jeśli to program.\n\nOczekiwano: {2}\nTen plik: {3}
+1695|{1} jest już pobrany w tym folderze.
+1696|Na tym komputerze jest też {1}.\n\nCzy to DDM ma jako pierwszy przechwytywać Twoje pobierania, filmy i odnośniki magnet?
+1697|{1} jest pobrany i sprawdzony (podpisany przez DedSec).\n\nZainstalować teraz? DDM zamknie się na kilka sekund i sam się uruchomi; nieukończone pobierania ruszą dalej od miejsca, w którym były.{2}
+1698|{1} zostaje zaszyfrowany w prywatnym sejfie i usunięty z tego folderu oraz z listy.
+1699|{1} to dokładnie ten plik, który opisuje witryna ({2}).
+1700|{1} ukończono
+1702|Dodano nowych filmów do pobierania: {1}.
+1703|Pobiera się nowych filmów: {1}.
+1704|Dodano nowych filmów do pobierania: {1}.
+1705|Pobiera się nowych filmów: {1}.
+1706|Zaznaczonych plików wygląda groźnie: {1}. Pobrać mimo to?
+1707|Zaznaczonych plików wygląda groźnie: {1}. Pobrać mimo to?
+1708|{1} z {2} fragmentów · trackerów: {3}
+1709|{1} z {2} fragmentów · trackerów: {3}
+1710|{1} usunął ten plik: zawiera zagrożenie.
+1711|{1} zgłosił problem z tym plikiem (kod {2}). Sprawdź go w {3}.
+1712|{1} teraz
+1713|Wysłano {1} · współczynnik {2}
+1714|Dźwięk {1}
+1715|{1} torrentów
+1716|{1} film
+1717|{1} filmów
+1718|{1} filmów · odnośniki na tej stronie
+1719|{1} filmów{2}
+1720|{1} filmów{2} · odnośniki na tej stronie
+1721|{1} filmów{2}
+1722|{1} · F3 znajdzie następne
+1723|{1} · obraz + dźwięk
+1724|{1} · obraz + dźwięk{2}
+1729|{1}: nie da się wyciągnąć ({2}).
+1730|{1}: nie udało się zapisać.
+1731|{1}: nie udało się utworzyć {2}.
+1732|{1}: odmowa (próbuje zapisać poza folderem).
+1733|{1}: strona filmu nie odpowiedziała.
+1734|{1}: elementów w środku: {2}, nic podejrzanego.
+1740|✓ Połączono ({1} ms)
+1741|✗ Brak połączenia{1}
+E5|Pliki torrent (*.torrent)
+E6|Dźwięki WAV (*.wav)
+E7|Ustawienia DDM (*.json)
+E8|Lista DDM (*.ddm;*.json)
+E9|Lista DDM, zaszyfrowana (*.ddm)
+E10|Lista DDM, zwykła (*.json)
+E11|Program antywirusowy (*.exe)
+E12|Listy blokad (*.dat;*.p2p;*.txt)
+E14|Obrazy, filmy, dźwięk i dokumenty Office
+E15|pozostało {1}
+E16|{1} temu
+E17|{1} sty
+E18|{1} lut
+E19|{1} mar
+E20|{1} kwi
+E21|{1} maj
+E22|{1} cze
+E23|{1} lip
+E24|{1} sie
+E25|{1} wrz
+E26|{1} paź
+E27|{1} lis
+E28|{1} gru
+E30|Wczoraj
+E31|Połączono: {1}
+E32|pobiera się: {1}
+E33|w kolejce: {1}
+E34|pełna prędkość, gdy internet jest wolny
+E35|Bilibili nie udostępniło tego filmu DDM (może wymagać zalogowania albo być tylko dla członków).
+E36|Ten film z Bilibili został usunięty albo jest prywatny.
+E37|Ten film z Bilibili wymaga zalogowania.
+E38|Ten odcinek jest tylko dla płatnych członków Bilibili.
+E39|Minimalizuj do obszaru powiadomień
+E40|URL
+E41|Rozmiar pliku
+E42|Możliwość wznowienia
+E43|PRĘDKOŚĆ
+E44|Szczyt {1}
+E45|Folder nieukończonych pobierań
+E46|Pobierania leżą tutaj, dopóki się nie skończą, a potem trafiają do swojego folderu: w Twoich folderach zawsze są tylko gotowe pliki.
+E47|Najpierw wstrzymaj pobierania, potem zmień ten folder.
+E48|Przenoszenie do swojego folderu…
+E49|Ten wpis z TikToka to pokaz zdjęć bez filmu.
+E50|Minimalizuj
+E51|Maksymalizuj
+E52|Okna pobierania w obszarze powiadomień
+E53|Wspólna ikona DDM (jak w IDM)
+E54|Każde z własną ikoną
+E55|Jego okno jest w ikonie DDM w obszarze powiadomień: kliknij ikonę, aby zobaczyć wszystkie pobierania na żywo, kliknij dwukrotnie, aby przywrócić okna.
+E56|DDM zaktualizowano do {1} (z {2}). Starą wersję zastąpiono, a jej instalator usunięto; pobierania i ustawienia zostały bez zmian.
+E57|DDM jest aktualny
+E58|Co nowego:
+E59|pobiera się: {1} · {2}
+E60|Nic się nie pobiera
+E61|Teraz nic się nie pobiera
+E62|Twoje pobierania pojawiają się tutaj, gdy trwają.
+E63|W obszarze powiadomień
+E64|+ jeszcze {1} w DDM
+E65|Pokaż okna
+E66|Kod źródłowy na GitHubie
+E67|Licencja (GPL-3.0)
+E68|Wolny i otwarty
+E69|Bezpłatny dla wszystkich, bez ograniczeń czasowych. Na licencji GNU GPL w wersji 3.
+E70|Wybierz języki
+E71|Języków: {1}
+E72|Wszystkie języki
+E73|Bez napisów
+E74|Zapisuj napisy filmu obok niego (.srt)
+E75|Wszystkie języki napisów, jakie ma ten film: zaznacz te do zapisania
+E76|Przeciągnij plik stąd do folderu, na pulpit albo do innego programu

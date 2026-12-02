@@ -1,5 +1,6 @@
 #include "downloader.hpp"
 #include "speedmeter.hpp"
+#include "pagecheck.hpp"
 #include "links.hpp"
 #include "settings.hpp"
 #include "../common/util.hpp"
@@ -329,6 +330,22 @@ size_t Download::onWrite(Conn* c, const char* p, size_t len) {
         if (status == 0) curl_easy_getinfo(c->h, CURLINFO_RESPONSE_CODE, &status);
         bool ftp = urlScheme(snap.url) == "ftp";
         if (!ftp && status >= 400) { lastStatus = status; return 0; }
+        // A web page where a file was expected is the site saying no, not the file: saving it would leave a
+        // "downloaded" file that is really Drive's quota notice, a sign-in page or an error page.
+        bool wantsPage = false;   // a web page really was the thing being downloaded
+        { std::string fn = lower(snap.fileName);
+          for (const char* e : {".html", ".htm", ".xhtml", ".svg", ".xml", ".txt", ".md", ".json"}) if (endsWith(fn, e)) wantsPage = true; }
+        if (c->first && !ftp && status < 300 && !wantsPage && !ctx.transform
+            && c->info.mime.find("text/html") != std::string::npos && pagecheck::looksLikeHtml(p, len)) {
+            bool drive = links::isDrive(snap.url) || snap.url.find("google.com/") != std::string::npos;
+            if (drive) links::forgetDrive(snap.url);   // whatever address this was, it is used up: find a new one
+            fatalError = drive
+                ? "Google Drive sent its own web page instead of the file. Press Resume to try once more; if it keeps "
+                  "happening the file has hit its daily download limit, or it isn't shared with everyone."
+                : "The site sent a web page instead of the file. The link may have expired or need you to be signed in.";
+            c->fatal = true;
+            return 0;
+        }
         if (!ftp && !ctx.rangeUrl && c->requestedFrom > 0 && status != 206) { c->rangeIgnored = true; return 0; }
         int64_t t = c->info.total;
         if (t < 0) { curl_off_t cl = -1; if (curl_easy_getinfo(c->h, CURLINFO_CONTENT_LENGTH_DOWNLOAD_T, &cl) == CURLE_OK && cl >= 0) t = cl + c->requestedFrom; }
@@ -596,7 +613,11 @@ DownloadResult Download::run() {
         std::lock_guard<std::mutex> g(*ctx.mu);
         snap = *ctx.task;
     }
-    if (links::isDrive(snap.url)) snap.url = links::resolveDrive(snap.url, snap.cookies);   // Google Drive: the file itself, past the warning page
+    if (links::isDrive(snap.url)) {   // Google Drive: the file itself, past the warning page
+        std::string why;
+        snap.url = links::resolveDrive(snap.url, snap.cookies, &why);
+        if (!why.empty()) { std::lock_guard<std::mutex> g(*ctx.mu); ctx.task->error = why; return DownloadResult::Failed; }
+    }
     const Settings& st = settings();
     maxConns = std::max(1, std::min(32, snap.connections > 0 ? snap.connections : st.connections));
     wantConns = maxConns;
@@ -666,6 +687,18 @@ DownloadResult Download::run() {
             if (bad < 0) break;                       // fatalError explains
             if (bad > 0 && validateRounds++ < 2) continue;
             if (bad > 0) { fatalError = "The server keeps sending different data for the same file. Restart it from the beginning."; break; }
+            // One last look at the file itself. The parts can all say they are finished while what is on the disk
+            // is shorter — a write that failed quietly, a sparse file that was never filled — and a short file
+            // reported as finished is exactly the "it downloaded but won't open" that this is here to stop.
+            if (total > 0 && file != INVALID_HANDLE_VALUE) {
+                FlushFileBuffers(file);
+                LARGE_INTEGER got{};
+                if (GetFileSizeEx(file, &got) && got.QuadPart != total) {
+                    fatalError = "The file is " + formatBytes(got.QuadPart) + " on the disk but the server said it is "
+                                 + formatBytes(total) + ". It isn't complete, so DDM hasn't finished it.";
+                    break;
+                }
+            }
             result = DownloadResult::Done; break;
         }
 

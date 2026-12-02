@@ -76,7 +76,10 @@ std::string textOf(const Json& j) {   // {"simpleText": "…"} or {"runs": [{"te
 
 std::string friendlyReason(const std::string& status, const std::string& reason) {
     std::string r = lower(reason);
-    if (r.find("not a bot") != std::string::npos) return "YouTube asked to confirm this isn't a bot. Make sure you're signed in to YouTube in this browser, then play the video again.";
+    if (r.find("not a bot") != std::string::npos || r.find("confirm you") != std::string::npos)
+        return "YouTube wants to be sure you aren't a robot. It asks that when one address is shared by many people, which is what a VPN looks like. "
+               "Three things help, in this order: sign in to YouTube in your browser and start the download with DDM's browser button, so DDM uses your own session; "
+               "or turn the VPN off for this download; or move the VPN to another country. DDM can't answer the check for you.";
     if (r.find("age") != std::string::npos) return "This video is age-restricted: YouTube wants you to be signed in.";
     if (r.find("private") != std::string::npos) return "This video is private.";
     if (r.find("members") != std::string::npos || r.find("join this channel") != std::string::npos) return "This video is for the channel's members only.";
@@ -130,7 +133,7 @@ std::string cookieHeader(const std::string& cookies) {
     return cookies.empty() ? "SOCS=CAI" : cookies + "; SOCS=CAI";
 }
 
-bool askPlayer(const std::string& id, const std::string& visitor, Json& pr, std::string& err) {
+bool askPlayer(const std::string& id, const std::string& visitor, const std::string& cookies, Json& pr, std::string& err) {
     Json client = Json::object();
     client["clientName"] = kClientName; client["clientVersion"] = kClientVersion;
     client["deviceMake"] = "Apple"; client["deviceModel"] = "RealityDevice17,1";
@@ -156,8 +159,18 @@ bool askPlayer(const std::string& id, const std::string& visitor, Json& pr, std:
     r.headers["X-YouTube-Client-Version"] = kClientVersion;
     r.headers["Origin"] = "https://www.youtube.com";
     if (!visitor.empty()) r.headers["X-Goog-Visitor-Id"] = visitor;
+    // The person's own YouTube cookies, the same ones their browser sends. Signed in, YouTube serves the video
+    // instead of asking them to prove they aren't a robot — which is what it tends to ask when the address a
+    // request comes from is shared by many people, as a VPN's is.
+    if (!cookies.empty()) r.cookies = cookieHeader(cookies);
     std::string out;
-    long st = http::post(r, body.dump(), "application/json", out, 30);
+    long st = 0;
+    for (int tryN = 0; tryN < 3; tryN++) {   // a stumble (no answer, or YouTube busy) is worth asking again
+        out.clear();
+        st = http::post(r, body.dump(), "application/json", out, 30);
+        if (st == 200 || (st >= 400 && st < 500 && st != 429)) break;
+        Sleep(600 * (tryN + 1));
+    }
     if (st != 200) { err = st == 0 ? "Couldn't reach YouTube. Check your internet connection." : "YouTube answered " + std::to_string(st) + "."; return false; }
     bool ok = false;
     pr = Json::parse(out, &ok);
@@ -225,7 +238,7 @@ bool read(const std::string& url, const std::string& cookies, Video& out, std::f
     }
     // 2) the streams
     Json pr;
-    if (!askPlayer(out.id, visitor, pr, out.error)) return false;
+    if (!askPlayer(out.id, visitor, cookies, pr, out.error)) return false;
     const Json& ps = pr["playabilityStatus"];
     std::string st = ps["status"].str();
     if (st != "OK") {

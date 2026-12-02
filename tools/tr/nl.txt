@@ -1,0 +1,1665 @@
+@code nl
+@name Nederlands
+@english Dutch
+1|!Het bestand kon niet worden verplaatst (staat het open in een ander programma?).
+5|1 dag
+6|1 download
+8|128 kbit/s (muziek)
+15|3 uur
+19|6 uur
+21|64 kbit/s (spraak)
+22|7z-archief
+24|Een recente Chrome op Windows (aanbevolen)
+25|Een lokwachtwoord opent een tweede, aparte kluis die er precies zo uitziet als deze. Dwingt iemand je de kluis te openen, geef hem dan het lokwachtwoord: hij ziet alleen wat je in de lokkluis hebt gelegd, en niets verraadt dat deze kluis bestaat.
+26|Een download mislukt
+27|Een download is klaar
+28|De knop – van een downloadvenster
+29|Een verkorte koppeling verbergt waar het bestand echt vandaan komt.
+30|Een nieuwe DDM
+31|Er is een nieuwe DDM
+32|Er ontbreekt een deel van DDM (ffmpeg.exe). Installeer DDM opnieuw.
+33|Een stuk van de video kon niet worden ontsleuteld.
+34|Er ontbreekt een stuk van de video.
+35|Een programma via een onversleutelde verbinding (http): het kan onderweg zijn veranderd.
+36|Een zelfuitpakkend archief (een programma met een ZIP erin).
+37|Een klein venster met Openen en Map openen.
+38|Een kleinere kopie (langste zijde 1920 px) van een JPEG, PNG, BMP of GIF
+39|Over DDM
+41|Toegang geweigerd — de koppeling is misschien verlopen. Gebruik Downloadkoppeling vernieuwen.
+42|Activeren
+43|.torrent-bestanden uit deze map toevoegen
+44|DDM aan je browser toevoegen
+45|URL toevoegen
+46|URL toevoegen…
+47|Categorie toevoegen
+48|Categorie toevoegen…
+49|Bestanden toevoegen…
+50|Van klembord toevoegen
+51|Nieuwe download toevoegen…
+52|In de kluis leggen
+53|Trackers toevoegen
+54|Toegevoegd
+55|Toegevoegd / klaar
+56|Vanaf je telefoon toegevoegd
+57|Wordt bij het afronden toegevoegd: Windows SmartScreen en Office controleren het bestand voor het openen
+58|Adres
+59|Adres van het bestand dat je wilt downloaden
+60|Adres:
+62|Alle downloads
+63|Alle downloads zijn klaar
+64|Alle downloads zijn klaar
+65|Alle bestandsgereedschappen…
+66|Alle bestanden
+68|Hele periode
+69|Toestaan (aanbevolen)
+70|Al gedownload · Openen
+71|Staat al in de lijst
+72|Nieuwe video's ook vanzelf downloaden (abonneren)
+73|Ook de afbeelding van de video ernaast opslaan (.jpg)
+74|Ook de ondertiteling van de video ernaast opslaan (.srt) — talen bij Opties → Algemeen
+77|Een bewegende GIF uit een paar seconden van een video
+78|Anonieme modus (peers en trackers niet vertellen welk programma dit is)
+79|Een ander antivirusprogramma…
+80|Antivirus
+82|Antivirusprogramma (.exe)
+83|Elk soort bestand
+84|Uiterlijk
+85|Toepassen
+86|April
+87|Archief
+88|Archieven
+89|Archieven, schijfkopieën, torrents en programma's: zie wat erin zit voordat je downloadt
+91|Zoals bij Opties
+92|Elke keer vragen
+93|Audio
+94|Augustus
+95|Automatisch
+96|Beschikbaarheid
+97|Gemiddelde snelheid
+98|BZip2-compressie
+99|Terug
+100|Reservekopie elke
+101|Nu een reservekopie maken en de map openen
+102|De downloadlijst vanzelf back-uppen (versleutelde .ddm — alleen DDM kan die openen)
+103|Reservekopieën
+105|Evenwichtig
+106|Pas op
+107|Pas op met deze download
+108|Gedrag
+109|Beste
+110|Beste beschikbare
+111|Beste kwaliteit
+112|BitTorrent v1 (werkt in elk programma)
+113|Alleen BitTorrent v2
+115|Gloednieuwe sites, namen die op echte lijken (micros0ft…), sites die malware verspreiden, programma's die zich voordoen als afbeelding of document. De uitkomst verschijnt als gekleurde knop bij Downloadbestandsinfo en op het tabblad Beveiliging van het downloadvenster. Er wordt niets over je downloads ergens heen gestuurd: DDM vraagt alleen aan een openbaar register wanneer een site is geregistreerd.
+117|Teruggehaald
+118|Browser
+119|Bereikt je browser DDM niet?
+120|Browserintegratie…
+121|Browsers op deze pc
+122|Bladeren…
+123|Licentie kopen
+124|Op categorie
+126|Cabinet-archief (CAB)
+127|De SHA-256 van het bestand berekenen (om te vergelijken met wat de site vermeldt)
+128|Bezig met berekenen…
+129|Kan worden hervat
+130|Annuleren
+131|Categorieën
+132|Categorie
+133|Map wijzigen…
+134|Wachtwoord wijzigen
+135|Wachtwoord wijzigen…
+136|Lokwachtwoord wijzigen…
+137|De controlesom van elk bestand nakijken (SHA-256, MD5…) als de server die publiceert
+138|Elke koppeling en elk bestand nakijken voor en tijdens het downloaden
+139|Bestanden opnieuw nakijken
+140|Op updates controleren
+141|Nu controleren
+142|De bestanden op wijzigingen nakijken elke
+143|De limiet opnieuw nakijken bij het starten van DDM
+144|Controleer de datum van je pc
+145|Bezig met nakijken
+146|Bestanden nakijken…
+147|Bestand nakijken…
+148|Nakijken waar het vandaan komt…
+149|Bezig met nakijken…
+150|Controlesom
+151|Controlesom klopt niet
+152|Controlesom klopt
+153|Controlesommen
+154|Een .wav-bestand kiezen…
+155|Kies een .wav-geluidsbestand.
+156|Kies een ander wachtwoord.
+157|Een map kiezen
+158|Kies een geluidsbestand op deze pc (niet op een netwerkmap).
+159|Bestand kiezen…
+160|Map kiezen…
+161|Afbeelding kiezen…
+162|Kies het bestand of de map die je wilt delen.
+163|Video kiezen…
+164|Kies het .exe-bestand van je antivirusprogramma, of gebruik de antivirus van Windows.
+165|Kiezen…
+167|Chrome-extensies
+168|Chrome op Android
+170|Schoon
+171|Wissen
+172|Statistieken wissen
+173|Druk op URL toevoegen, plak een koppeling (Ctrl+V) of download iets in je browser.
+174|Sluiten
+175|Opdrachtregelopties (%1 = het bestand)
+176|Opmerking
+177|Vergelijken met wat de site vermeldt…
+178|Klaar
+179|Klaar · controlesom nakijken…
+180|Klaar · beschadigd (controlesom klopt niet)
+181|Klaar · scannen…
+182|Klaar · het bestand is verplaatst of verwijderd
+183|Klaar · antivirus vond een bedreiging
+184|Klaar · gecontroleerd
+185|Een afbeelding verkleinen
+186|Een video verkleinen
+187|In een ZIP inpakken
+188|Afbeelding verkleinen
+189|Video verkleinen…
+190|Ingepakt
+191|Bezig met inpakken…
+192|Verbonden: 
+193|Verbinden met peers…
+194|Verbinden…
+195|Verbinding
+196|Snelheidstest van de verbinding
+197|Verbindingen per download
+198|Verbindingen, alle torrents samen
+199|Contact
+200|Inhoud
+201|Proefperiode voortzetten
+202|Onafgemaakte downloads hervatten bij het starten van DDM
+203|Omzetten naar MP3
+204|Bezig met omzetten naar MP3
+205|Bezig met omzetten naar MP3…
+206|Gekopieerd
+207|Kopiëren
+208|Installatie-ID kopiëren
+209|Adres kopiëren
+210|Naar de kluis kopiëren
+211|Koppeling kopiëren
+212|Magnetkoppeling kopiëren
+213|Kon geen verbinding maken met de server.
+214|Kon de ZIP niet maken.
+215|Kon de kluis niet maken.
+216|Kon het bestand niet ontsleutelen.
+217|Server niet gevonden — controleer het adres of je internetverbinding.
+218|Kon het begin van de video niet ophalen.
+219|Kon niet importeren
+220|Kon niet naar binnen kijken
+221|Kon geen beveiligde verbinding met de server maken.
+222|Kon de lokkluis niet maken.
+223|Kon de afbeelding niet maken (te weinig geheugen?).
+224|Het bestand kon niet worden verplaatst (staat het open in een ander programma?).
+225|Kon deze MEGA-map niet openen
+226|Kon de video niet samenvoegen (is de schijf vol?).
+227|MEGA was niet bereikbaar. Controleer je internetverbinding.
+228|YouTube was niet bereikbaar. Controleer je internetverbinding.
+229|De proxy was niet bereikbaar.
+230|De server van het .torrent-bestand was niet bereikbaar.
+231|De server was niet bereikbaar.
+232|De site was niet bereikbaar.
+233|De site was niet bereikbaar. Controleer je internetverbinding.
+234|De updateserver was niet bereikbaar. Controleer je internetverbinding.
+235|De server van de video was niet bereikbaar.
+236|Kon het bestand niet lezen.
+237|Kon de koppeling niet vernieuwen
+238|Kon het bestand niet opslaan.
+239|Kon de pagina niet als PDF opslaan
+240|Kon de kluis niet opslaan.
+241|Kon niet naar de kluis schrijven.
+242|Kon het bestand niet schrijven — is de schijf vol?
+243|Kon niet naar de schijf schrijven (is die vol?).
+244|Kon niet naar de schijf schrijven.
+245|Alleen op je eigen pc geteld.
+246|Maken
+247|Een ZIP maken
+248|Torrent maken
+249|Torrent maken…
+250|Kluis maken
+251|Gemaakt
+257|Huidig wachtwoord
+258|Een stuk uit een video of nummer knippen (zonder kwaliteitsverlies)
+259|DDM-hulp
+260|DDM kan metadata verwijderen uit afbeeldingen (JPEG, PNG, WebP), video, audio en Office-documenten (Word, Excel, PowerPoint, OpenDocument).
+261|DDM kan metadata verwijderen uit afbeeldingen (JPEG, PNG, WebP), video, audio en Office-documenten.
+262|DDM vangt downloads als eerste op
+263|DDM kijkt om de paar uur en downloadt nieuwe video's vanzelf, in de kwaliteit die je hebt gekozen.
+264|DDM kon dat bestand niet lezen.
+265|DDM kon het bestand niet lezen.
+266|DDM kon dit document niet herschrijven.
+267|DDM kon het opgeschoonde bestand niet opslaan.
+268|DDM kon het geluid niet opslaan.
+269|DDM kon zijn speler niet starten op deze pc.
+270|DDM is geactiveerd
+271|DDM is verlopen
+272|DDM is vergrendeld
+275|DDM moet worden geactiveerd (open DDM).
+279|De gegevensmap van DDM
+280|De bestanden van DDM zijn gewijzigd. Installeer DDM opnieuw om dit te herstellen. Tot dan blijft DDM vergrendeld.
+281|DHT-netwerk (peers vinden zonder trackers; nodig voor de meeste magnetkoppelingen)
+282|klopt NIET
+283|Dagelijks
+284|Daglimiet voor extra verbindingen (MB)
+285|Beschadigd (controlesom)
+286|Beschadigde download
+287|Gevaarlijk
+288|Gevaarlijke download
+289|Donker
+290|Donkere modus
+291|Gegevens
+292|Gedownloade gegevens per dag (laatste 30 dagen)
+293|December
+294|Lokwachtwoord
+295|Lokwachtwoord (anders dan je echte)
+296|Lokkluis
+297|Bezig met ontsleutelen
+299|Deflate64-compressie
+301|Verwijderen
+302|Alle klare verwijderen
+303|Categorie verwijderen
+304|Gegevens verwijderen
+305|Klare verwijderen
+306|Uit de wachtrij verwijderen
+307|Alleen de gegevens verwijderen
+308|Alleen de gedownloade gegevens verwijderen
+309|Wachtrij verwijderen
+310|Het .torrent-bestand verwijderen
+311|Torrent verwijderen
+312|Torrent + gegevens verwijderen
+313|Omschrijving
+314|Omschrijving of een deel ervan
+315|Omschrijving:
+316|Schijf en netwerk
+317|Scherm
+318|Document
+319|Documenten
+320|Komt niet overeen met de SHA-256 van de server: het bestand is beschadigd of veranderd
+321|Bestanden kleiner dan dit niet opvangen (KB)
+322|Niet downloaden
+323|Niet openen
+324|Niet meer herinneren
+325|Klaar
+326|Klaar. Start je browser opnieuw.
+327|Omlaag
+328|Downloaden
+329|Downloaden 
+330|1 video downloaden
+331|Downloadbestandsinfo
+332|Later downloaden
+333|MEGA-map downloaden
+334|Torrent downloaden
+335|Video downloaden
+336|Opnieuw downloaden
+337|Alles downloaden
+338|Downloaden en installeren
+339|Toch downloaden
+340|Download voltooid
+341|Download beschadigd
+342|Downloadmap
+343|Afbeeldingen downloaden
+344|Op volgorde downloaden (een video kijken voordat hij klaar is)
+345|Op volgorde downloaden (een video kijken terwijl hij binnenkomt)
+346|Downloadlimiet bereikt
+347|Downloadlimiet bereikt — wachten
+348|Downloadlimieten
+349|Downloadkoppeling vernieuwd
+350|Downloadkoppelingen
+351|Niet meer downloaden dan
+352|Niets downloaden
+353|Afspeellijst downloaden
+354|Afspeellijst of kanaal downloaden
+355|Afspeellijst of kanaal downloaden…
+356|Geselecteerde downloaden
+357|Downloadstatus
+358|Ze downloaden
+359|Hele bestand downloaden
+360|Downloadvensters
+361|Gedownload
+362|Gedownloade bestanden
+363|Gedownload, maar de bestandsnaam kon niet worden gewijzigd (staat het open in een ander programma?).
+364|Bezig met downloaden
+365|Downloads
+366|Downloads tegelijk
+367|Downloadt bestanden, video's en torrents
+368|Dubbele bestanden
+369|Stofeffect bij het verwijderen van downloads en het sluiten of minimaliseren van downloadvensters
+371|Edge-extensies
+372|Edge of Chrome kon niet worden gestart op deze pc.
+373|Bezig met versleutelen
+374|Versleuteling
+375|Versleutelen is mislukt.
+377|Invoeren
+378|Een andere sleutel invoeren
+379|Licentiesleutel invoeren
+380|Licentiesleutel invoeren…
+381|Voer de licentiesleutel in die je na aankoop van DDM hebt ontvangen.
+382|Voer het adres van de proxy in, of kies een andere proxy-instelling.
+383|Voer je wachtwoord in.
+385|Fout
+386|Fout — mislukt
+388|Elk gedownload bestand
+389|Elke koppeling
+390|Alles gebeurt op je eigen pc: er worden nooit bestanden geüpload.
+391|Afsluiten
+392|DDM afsluiten
+393|DDM afsluiten als alles klaar is
+394|Exporteren
+395|Instellingen exporteren
+396|De lijst exporteren
+397|Exporteren…
+398|Extensies gescheiden door spaties. De map van elke categorie wordt in Downloads gemaakt zodra die nodig is.
+399|Uitpakken
+400|Archieven na het downloaden uitpakken (ZIP, 7z, RAR — in een map naast het archief)
+401|Hier uitpakken
+402|Snelste download
+403|Februari
+404|Bestand
+405|Bestandseigenschappen
+406|Bestand al gedownload
+407|Bestandslijst klaar
+408|Bestandsnaam
+409|Bestandsnaam of een deel ervan
+410|Bestand of map om te delen
+411|Bestandsgereedschap
+412|Bestandsgereedschap…
+413|Bestandstypen
+414|Bestandstypen (bijvoorbeeld: psd ai svg)
+415|Bestandstypen om op te vangen
+416|Bestandstypen…
+417|Bestanden
+418|Bestanden worden daarbinnen in categoriemappen gesorteerd (Ingepakt, Documenten, Muziek, Programma's, Video, Torrents).
+419|Bestanden in de wachtrij
+420|Bestanden in de kluis zijn versleuteld (AES-256) en verborgen. Alleen DDM kan ze openen, en alleen met jouw wachtwoord — geen ander programma en geen andere Windows-gebruiker ziet ze. Vergeet je het wachtwoord, dan is er geen manier om de bestanden terug te krijgen.
+421|Bestanden met namen als crack, keygen en activator zijn een geliefde schuilplaats voor malware.
+422|Bestand…
+423|Zoeken
+424|Dubbele bestanden zoeken
+425|Bestand zoeken
+426|Volgende zoeken
+427|Peers zoeken in mijn lokale netwerk
+428|Zoeken:
+429|Peers zoeken
+430|Het onderwerp zoeken…
+431|Zoekt uit hoeveel verbindingen de beste snelheid geven in jouw netwerk, en gebruikt dat
+432|Zoeken…
+433|Klaar
+434|Klare downloads
+435|Afronden
+437|Firefox-add-ons
+438|Firefox op Windows
+439|Eerst de eerste en laatste stukken van elk bestand
+440|Eerst de eerste en laatste stukken van elk bestand (voorbeelden)
+441|Map waarin het bestand wordt opgeslagen
+442|Mappen per site
+443|Map…
+444|Processen geforceerd beëindigen
+445|Geforceerd starten (limieten negeren)
+446|Vooruit
+448|Vrijdag
+449|Van internet
+450|GPS-positie, camera, auteur, datums en labels uit afbeeldingen, video, audio en Office-bestanden
+451|GZ-ingepakt bestand
+452|Algemeen
+453|De extensie halen
+454|Ophalen
+455|Kwaliteiten ophalen…
+456|De kwaliteiten van de video ophalen…
+457|Torrentinfo ophalen…
+460|Grabber
+461|Grabber…
+462|HTTP-proxy
+463|Modem ophangen als alles klaar is
+464|Heeft
+465|Hulp
+466|Slaapstand
+467|Nu in slaapstand
+468|Verbergen
+469|Categorieën verbergen
+470|Details verbergen
+471|Tabbladen verbergen
+472|Verbergen: "
+473|Verbergt het in het systeemvak
+474|Hoog
+475|Houd Alt ingedrukt bij het klikken op een koppeling om de browser het te laten downloaden.
+476|Start
+477|Hoe
+478|Hoe klein?
+479|Hybride v1 + v2
+480|INTERNETMERK
+481|Bestand met geblokkeerde IP-adressen (.dat / .p2p)
+482|ISO-schijfkopie
+483|ISO-schijfkopie (Joliet)
+484|ISO-schijfkopie (UDF)
+485|DDM aankondigen als
+486|Importeren
+487|Een lijst importeren
+488|Instellingen importeren
+489|Geïmporteerd
+490|Importeren…
+491|Index
+492|Info-hash
+493|Nu installeren
+494|Installatie-ID
+495|Installatie-ID gekopieerd. Stuur hem met je aankoop naar admin@dedseec.com om je sleutel te krijgen.
+497|De bestandstypen ervan, bijvoorbeeld: psd ai svg
+498|De naam verbergt de echte extensie met onzichtbare tekens.
+499|De naam verbergt de echte extensie achter spaties.
+500|De naam is omgedraaid om te verbergen wat het is
+501|De handtekening is beschadigd.
+502|Het venster staat met een eigen pictogram in het systeemvak: dubbelklik om het terug te halen, rechtsklik om te pauzeren, te stoppen of te annuleren.
+503|Januari
+504|Samenvoegen
+505|Beeld en geluid samenvoegen…
+506|Juli
+507|Juni
+509|Alles bewaren
+510|Mappen behouden
+511|Zo laten
+512|Blijven delen (seeden) na afloop
+513|Blijven delen na afloop
+514|De laatste keuze onthouden
+515|Soort
+516|Soort bestand
+517|KOPPELINGSCONTROLE
+518|LZMA-compressie
+519|Taal
+520|Laatste 30 dagen
+521|Laatste 7 dagen
+522|Laatste nieuwe video
+523|Laatste poging
+524|Later
+525|Laat leeg om ze te laten staan waar ze zijn gedownload.
+526|Lengte
+527|Licentiesleutel
+528|Licentie…
+529|Licentiehouder
+530|Levenslange licentie.
+531|De snelheidslimiet opheffen zolang niets anders het internet gebruikt
+532|Licht
+533|Lichte modus
+534|De snelheid van deze download beperken
+535|Beperkt
+536|Koppelings- en sitecontrole
+537|Koppelingscontrole
+538|Koppeling van een YouTube-afspeellijst of -kanaal, of van een pagina met veel video's
+539|Koppeling om in te kijken (een archief, schijfkopie, torrent of programma), of een bestand op deze pc
+540|Koppelingen
+541|Onderwerpen tonen
+542|De bestanden op een rij zetten…
+543|Live DASH-streams kunnen niet worden opgeslagen.
+544|Vergrendelen
+545|Gebruikersnaam:
+546|Logboeken
+547|Zoeken in
+548|Naar binnen kijken
+549|Zoeken naar dubbele
+550|Zoeken naar peers
+551|Lijkt nep
+552|Lijkt nep: de naam doet aan een film of muziek denken, maar het grootste bestand is een programma.
+553|Laag
+554|De bitrate van een nummer of podcast verlagen
+557|MEGA gaf geen downloadadres. Probeer het later opnieuw.
+558|MEGA gaf de bestandsgrootte niet. Probeer het later opnieuw.
+559|MEGA-bestand
+560|MEGA heeft dit bestand verwijderd.
+561|MEGA is tijdelijk niet beschikbaar. DDM probeert het opnieuw.
+562|MEGA blijft de download weigeren. Druk op Hervatten om het later opnieuw te proberen.
+563|MEGA weigerde toegang tot deze koppeling.
+564|Volgens MEGA is deze koppeling ongeldig. Kopieer de hele koppeling opnieuw.
+565|Het gratis overdrachtstegoed van MEGA voor je verbinding is op. Je voortgang is bewaard: druk later op Hervatten (MEGA geeft het binnen een paar uur weer vrij) of wissel van netwerk.
+566|MP3-geluid
+567|Magnetkoppeling
+568|Magnetkoppeling gekopieerd
+569|Hoofdwachtrij voor downloads
+570|Een nieuwe geheime koppeling maken? Telefoons die de oude gebruiken, kunnen niet meer verbinden tot ze de nieuwe QR-code scannen.
+571|Een video veel kleiner maken (H.264), met geluid
+572|Een GIF maken
+573|Kleiner maken
+574|De GIF maken
+575|Het videobestand maken…
+576|Maart
+577|Gedownloade bestanden markeren als afkomstig van internet, zoals je browser doet (SmartScreen, Beveiligde weergave)
+578|Hoofdlettergevoelig
+579|Alleen de hele tekenreeks
+580|Komt overeen met de SHA-256 van de server: het bestand is precies wat er is gepubliceerd
+581|Maximaal aantal peers (0 = zoals bij Opties)
+582|Maximaal aantal peers per torrent
+583|Mei
+587|Microsoft Edge op Windows
+591|Naar het systeemvak minimaliseren
+592|Minimaliseert het naar de taakbalk
+593|Mobiel
+594|Gewijzigd
+595|Maandag
+596|Verplaatsen
+597|Verplaatsen / hernoemen
+598|Verplaatsen / hernoemen…
+599|Omlaag verplaatsen
+600|Extra kopieën naar de Prullenbak verplaatsen
+601|Klare torrents verplaatsen naar
+602|Naar de kluis verplaatsen
+603|Uit de kluis halen…
+604|Eruit halen…
+605|Naar de privékluis verplaatsen
+606|Naar de wachtrij verplaatsen
+607|Naar de kluis verplaatsen
+608|Verplaatsen naar…
+609|Omhoog verplaatsen
+610|Verplaatsen…
+611|Eruit halen
+612|Bezig met verplaatsen…
+622|Muziek
+623|Mijn geluid
+624|Naam
+625|Naam (in Downloads wordt een map met deze naam gemaakt)
+626|Naam van de nieuwe categorie
+627|Naam van de nieuwe wachtrij
+629|Netwerkverbindingen
+630|Netwerkfout: 
+631|Op deze sites nooit opvangen
+632|Nieuwe categorie
+633|Nieuwe koppeling
+634|Nieuwe naam
+635|Nieuw wachtwoord (minstens 4 tekens)
+636|Nieuwe wachtrij
+637|Nee
+639|Op deze pagina is geen video gevonden die kan worden gedownload.
+640|Hier staan nog geen downloads
+641|Geen limiet
+642|Op deze pagina zijn geen koppelingen naar video's gevonden.
+643|Voor deze torrent is er nog geen magnetkoppeling
+644|Geen markering
+645|Geen netwerk
+646|Geen netwerkverbinding gevonden
+647|Geen nieuwe video's.
+648|Er zijn nu geen peers verbonden.
+649|Geen proxy
+650|Geen geluid
+651|Op deze afbeelding is geen onderwerp gevonden.
+652|Geen onderwerpen gevonden.
+653|Geen trackers: peers komen van DHT en peeruitwisseling.
+654|Voor deze download is geen videoadres bekend. Gebruik Downloadkoppeling vernieuwen.
+655|Op deze pagina is geen video gevonden.
+656|Op deze pagina is geen video gevonden. Speel hem af in je browser en gebruik de knop Deze video downloaden.
+657|Geen waarschuwingssignalen
+658|Tot nu toe geen waarschuwingssignalen (het bestand wordt nog bekeken)
+659|Geen waarschuwingssignalen: de site is niet nieuw, staat niet geregistreerd als verspreider van malware en bootst geen bekende naam na.\n
+660|Nog niets. Plak de koppeling van een YouTube-afspeellijst of -kanaal (of Taken → Afspeellijst of kanaal downloaden…) en vink Abonneren aan.
+661|Normaal
+663|Geen mapkoppeling.
+664|Niet geactiveerd
+665|Niet beschikbaar
+666|Nog geen contact gehad
+667|Zit niet in de kluis.
+668|Nu niet
+669|Draait niet (start met de eerste torrent).
+670|Niet ondertekend: niemand staat ervoor in wie dit programma heeft gemaakt.
+671|Niet ondersteund
+672|Let op
+673|Hier staat nog niets.
+674|Niets erin komt overeen.
+675|Zoiets staat niet op de pagina.
+676|Niets verdachts in de bestandslijst. Vink alleen de bestanden aan die je wilt.
+677|Niets om in te pakken.
+678|Er zou niets worden gedownload. Minstens één bestand houden?
+679|Nog niets.
+680|November
+681|Aantal nieuwe pogingen per bestand als het downloaden mislukt:
+683|Oktober
+684|Uit
+685|Uit (Opties → Beveiliging)
+686|Op deze pc
+687|Eén keer om
+689|Eenmalig downloaden
+690|Alleen downloaden als de laptop aan de stroom ligt
+691|Alleen deze download wordt trager; je andere downloads houden hun snelheid.
+692|Alleen webpagina's (http / https) kunnen als PDF worden opgeslagen.
+693|Alleen webpagina's kunnen als PDF worden opgeslagen.
+694|Openen
+695|DDM openen
+696|Toch openen
+697|Map openen
+698|Het openen
+699|De downloadpagina openen
+700|Het bestand openen als het klaar is
+701|De map openen
+702|Open dit bestand als het klaar is:
+703|De pagina opnieuw openen
+704|De poort op mijn router vanzelf openen (UPnP / NAT-PMP)
+705|Open eerst de echte kluis.
+706|Open eerst de kluis.
+707|De kluis openen…
+708|Op afstand geopend
+709|Geopend — klik daar op "Toevoegen"
+710|Bezig met openen
+711|De MEGA-koppeling openen…
+712|Bezig met openen…
+713|Opent het met het gebruikelijke programma.
+714|Openen…
+720|Opties
+721|Opties…
+722|Origineel
+723|Overig
+724|Andere processor
+725|Onvoldoende geheugen.
+726|PDF-bestanden worden niet ondersteund: hun eigenschappen zijn niet te verwijderen zonder een kopie in het bestand achter te laten.
+727|GEPUBLICEERDE CONTROLESOM
+728|Een map inpakken in een ZIP-bestand ernaast
+729|Pagina opgeslagen als PDF
+731|Stukken van het bestand — raken gevuld zodra ze binnenkomen
+732|Wachtwoord
+733|Wachtwoord (optioneel)
+734|MEGA-koppelingen met wachtwoord worden niet ondersteund. Vraag om de gewone koppeling (met de sleutel erbij).
+735|Archieven met wachtwoord in een torrent zijn een bekende truc om je naar een site te lokken.
+736|Wachtwoord:
+737|Plak een adres…
+738|Pauzeren
+739|Alles pauzeren
+740|Downloads pauzeren als de accu lager staat dan
+741|Pauzeer de download eerst en verplaats hem dan.
+742|Gepauzeerd
+743|Bezig met pauzeren
+744|Piek
+745|Peeruitwisseling (peers vertellen elkaar over meer peers)
+746|Peers
+747|Periodieke synchronisatie
+748|Telefoonafstandsbediening
+749|Telefoonafstandsbediening staat aan
+750|Telefoonafstandsbediening…
+751|Afbeelding
+752|Afbeeldingen
+753|Afbeeldingen en privacy
+756|Stukgrootte
+757|Stukken
+758|Afspelen
+759|In DDM afspelen
+760|In je browser afspelen
+761|Het afspelen
+762|Geluiden afspelen
+763|Afspelen tijdens het downloaden
+764|Poort
+765|Poort voor binnenkomende verbindingen
+766|Bezig met voorbereiden
+767|Vorige
+768|Afdrukken
+769|Afdrukken…
+770|Prioriteit
+771|Privacy
+772|Privacyverklaring
+773|Privétorrent (alleen de eigen trackers: geen DHT, geen peeruitwisseling)
+774|Privékluis
+775|Privékluis…
+776|Programma
+777|Programma's
+778|Alleen programma's, archieven en documenten
+779|Voortgang
+780|Eigenschappen
+781|Proxy
+782|Klare downloads meteen in de privékluis zetten (versleuteld, uit de map gehaald)
+783|Kwaliteit
+784|Kwaliteit van het nieuwe bestand
+785|Wachtrij
+786|In de wachtrij
+787|Wachtrijen
+788|RAR 5-archief
+789|RAR-archief
+790|Willekeurig
+792|De MEGA-map lezen…
+793|Het archief lezen…
+794|De bestanden lezen…
+795|De lijst lezen…
+796|De pagina lezen…
+797|De afbeelding lezen…
+798|De stream lezen…
+799|De inhoudsopgave lezen…
+800|De pagina van de video opnieuw lezen…
+801|Bezig met lezen…
+802|Gegevens ontvangen…
+803|Het geluid ontvangen…
+804|De live-uitzending opnemen…
+805|Opnieuw downloaden
+806|Referer:
+807|De randen bijwerken…
+808|Downloadkoppeling vernieuwen
+809|Downloadkoppeling vernieuwen…
+810|DDM registreren
+811|DDM registreren…
+812|Dit pad onthouden
+813|Verwijderen
+814|Alle klare downloads uit de lijst verwijderen? De bestanden blijven op je pc staan.
+815|Verwijderen en wissen
+816|Verwijderen en bestand wissen
+817|Verwijderen en het .torrent-bestand wissen
+818|Verwijderen en torrent + gegevens wissen
+819|Verwijderen en wissen wat er binnen is
+820|Achtergrond verwijderen
+821|Uit de downloadlijst verwijderen
+822|Uit de wachtrij verwijderen
+823|Achtergrond van afbeelding verwijderen
+824|Metadata verwijderen
+825|Metadata verwijderen…
+826|Geselecteerde verwijderen
+827|De lokkluis verwijderen
+828|De lokkluis en alles erin verwijderen?
+829|Torrent verwijderen (bestanden houden)
+830|Met bestand en al verwijderen (naar de Prullenbak)
+831|Verwijderd door antivirus
+832|Verwijderd door de antivirus
+833|De metadata verwijderen
+834|De metadata verwijderen…
+835|Hernoemen
+836|Categorie hernoemen
+837|Hernoemen…
+838|Bezig met hernoemen
+839|Licentie verlengen
+840|Herstellen
+841|Hem vervangen
+842|Vereisen (alleen versleutelde peers)
+843|De volledige grootte op de schijf vastleggen als een torrent start
+844|Opnieuw starten
+845|Vanaf het begin opnieuw
+846|Nu opnieuw starten
+847|Hervatten
+848|Alles hervatten
+849|Hervatten: nee
+850|Hervatten: ja
+851|Vanzelf opnieuw proberen als de verbinding wegvalt
+852|Klik met rechts op een willekeurige pagina in je browser en kies "Alle koppelingen met DDM downloaden" om er bestanden uit te kiezen.
+853|Test uitvoeren
+854|SOCKS5-proxy
+855|Safari op een Mac
+856|Safari op iPhone
+857|Veilige koppeling
+858|Zoals Windows
+859|Zaterdag
+860|Opslaan
+861|Opslaan als
+862|Opslaan in:
+863|Een kopie opslaan…
+864|Alles opslaan in
+865|Opslaan als… (elke map, elke naam)
+866|Bestanden opslaan in
+867|De ondertiteling opslaan
+868|De miniatuur opslaan
+869|De ondertiteling van de video ernaast opslaan (.srt)
+870|De miniatuurafbeelding van de video ernaast opslaan (.jpg)
+871|Opslaan in
+872|Opslaan onder een nieuwe naam
+873|Opgeslagen
+874|Opgeslagen als PDF
+875|Opgeslagen in
+876|Een pagina als PDF opslaan vraagt om Microsoft Edge of Google Chrome op deze pc.
+877|Gedownloade bestanden met de antivirus scannen zodra ze klaar zijn
+878|Op virussen scannen
+879|Wordt door je antivirus gescand zodra het klaar is
+880|Wordt bij het afronden gescand als het schadelijke code kan bevatten
+881|Planning
+882|Gepland
+883|Planner
+884|Planner…
+885|Zoeken
+886|Zoekmarkering aan
+887|Hierin zoeken…
+888|Beveiliging
+889|Beveiliging…
+890|Bekijk en bedien je downloads vanaf je telefoon, op hetzelfde wifi-netwerk als deze pc.
+891|Bezig met seeden
+892|Seeders
+893|Seeders / peers
+894|Alles selecteren
+895|Niets selecteren
+896|September
+898|Een lokwachtwoord instellen…
+899|Richt eerst de privékluis in (Gereedschap → Privékluis).
+900|Richt eerst de privékluis in: kies er een wachtwoord voor.
+901|De kluis inrichten
+902|Richt je privékluis in
+903|Instellingen
+904|Instellingen geïmporteerd.
+905|Instellingen opgeslagen.
+906|Delen (seeden)
+907|Gedeeld
+908|Delen (seeden)
+910|Tonen
+911|"Downloadbestandsinfo" tonen bij nieuwe downloads
+912|"Download voltooid" tonen als een download klaar is
+913|"Download voltooid" tonen als het klaar is
+914|Categorieën tonen
+915|Details tonen
+916|In de map tonen
+917|Het tonen
+918|Weer tonen bij Opties → Algemeen
+919|Voortgang tonen
+920|Voortgangsvenster tonen
+921|Tabbladen tonen
+922|De knop "Deze video downloaden" tonen bij video's in de browser
+923|Het tabblad "Beveiliging" tonen (koppelingscontrole, SHA-256 ter plekke, antivirus)
+924|Het tabblad "Snelheidsbegrenzer" tonen
+925|Het tabblad "Als het klaar is" tonen
+926|Het voortgangsvenster tonen als een download start
+927|Waarschuwen als de limiet is bereikt
+928|Afsluiten
+929|Nu afsluiten
+930|De computer uitzetten als alles klaar is
+931|Sitenaam / Downloadkoppeling / Bovenliggende webpagina / Referer
+932|Grootte
+933|Grootte:
+934|Slaapstand
+935|Nu in slaapstand
+936|Kleinere audio
+937|Kleinere audio…
+938|Kleinste
+939|Sommige internetaanbieders staan maar een bepaalde hoeveelheid data per periode toe. DDM pauzeert downloads als de limiet is bereikt en hervat ze zodra het weer mag.
+940|In categoriemappen sorteren (Video, Muziek, Documenten…)
+941|Geluid
+942|Alleen geluid
+943|Alleen geluid (MP3)
+944|Geluiden
+945|Geluiden mogen hoogstens 10 MB zijn (een paar seconden geluid is ruim voldoende).
+946|Bron
+947|Snelheid
+948|Snelheidslimiet (alle downloads)
+949|Snelheidslimiet voor downloaden: de Snelheidsbegrenzer van het downloadvenster.
+950|Snelheidslimiet: uit
+951|Snelheidsbegrenzer
+952|Snelheid nu
+953|Snelheidstest
+954|Starten
+955|DDM met Windows starten (in het systeemvak)
+956|Download starten
+957|Begin en lengte in seconden (bijvoorbeeld 0:12 4)
+958|Opnieuw bij nul beginnen met tellen?
+959|Download starten om
+960|Download starten bij het starten van DDM
+961|Nu starten
+962|Wachtrij starten
+963|Hem in DDM delen zodra hij klaar is
+964|Start de torrent eerst (of deel hem); DDM controleert dan elk stuk op de schijf.
+965|Start de torrent om de trackers aan het werk te zien.
+966|Start de torrent om te zien met wie hij verbonden is.
+967|Bezig met starten…
+968|Begint zodra er gegevens binnenkomen
+969|Toestand
+970|Statistieken
+971|Statistieken…
+972|Status
+973|Status:
+974|Stoppen
+975|Download stoppen om
+976|Wachtrij stoppen
+977|Stoppen met delen
+978|Stoppen met delen (seeden)
+979|Stoppen met delen na (minuten, 0 = nooit)
+980|Stoppen met delen na zoveel minuten (leeg = zoals bij Opties)
+981|Stoppen met delen bij verhouding (0 = nooit)
+982|Stoppen met delen bij verhouding (leeg = zoals bij Opties)
+983|Gestopt
+984|Bezig met stoppen…
+985|Geabonneerd
+986|Abonnement
+987|Abonnementen
+988|Abonnementen…
+989|Ondertitelingstalen (en, es, … of all)
+990|Zondag
+991|Superseeden (alleen als jij hem als eerste deelt)
+992|Ondersteund
+993|Synchronisatiewachtrij
+994|TAR-archief
+995|Labels (titel, artiest, album, opmerkingen, hoesafbeelding), hoofdstukken en de naam van de encoder zijn verwijderd.
+996|Labels (titel, opmerkingen, aanmaakdatum, locatie, apparaat), hoofdstukken en de naam van de encoder zijn verwijderd.
+997|Downloads van mijn browsers overnemen
+998|Taken
+999|De verbinding testen
+1000|Bezig met testen…
+1001|Dat lijkt geen controlesom. Het zouden 8, 32, 40, 64, 96 of 128 letters en cijfers moeten zijn (0-9, a-f).
+1002|Dat bestand kan niet worden gebruikt.
+1003|Dat bestand zit niet meer in de kluis.
+1004|Dat is geen koppeling of bestand dat DDM kan openen.
+1005|Die lijst is oud: klik nog eens op de knop.
+1006|Het .torrent-bestand kon niet worden gedownload.
+1007|Het .torrent-bestand kon niet worden opgeslagen.
+1008|Het DASH-manifest kon niet worden gelezen.
+1009|Het DASH-manifest heeft geen inhoud.
+1010|In het DASH-manifest staat niets dat DDM kan opslaan (het is misschien beveiligd).
+1011|Het RAR-archief is beschadigd.
+1012|De inhoudsopgave van de ZIP is beschadigd.
+1013|De ZIP64-inhoudsopgave is beschadigd.
+1014|De antivirus die Windows gebruikt
+1015|De antivirus vindt een bedreiging
+1016|De achtergrondverwijderaar kon niet afmaken.
+1017|De achtergrondverwijderaar ontbreekt in deze kopie van DDM. Installeer DDM opnieuw.
+1018|Het bestand van de achtergrondverwijderaar is beschadigd.
+1019|De browser kon deze pagina niet afdrukken.
+1020|De sluitknop (X) laat DDM in het systeemvak doordraaien
+1021|De verbinding sloot te vroeg.
+1022|De verbinding met de server van de video is weggevallen.
+1023|De verbinding is weggevallen.
+1024|Het huidige wachtwoord klopt niet.
+1025|Het lokwachtwoord nog eens
+1026|Het lokwachtwoord is ingesteld. Vergrendel de kluis en open hem met het lokwachtwoord om er onschuldige bestanden in te leggen.
+1027|Het lokwachtwoord moet anders zijn dan het echte.
+1028|De lokkluis is verwijderd.
+1029|De schijf is vol.
+1030|De eigenschappen van het document (auteur, bedrijf, laatst opgeslagen door, datums, titel, labels, eigen velden) zijn verwijderd.
+1031|De download gaat gewoon door
+1032|De downloadlijst is opgeslagen.
+1033|De download is onderbroken.
+1034|De gedownloade gegevens gaan naar de Prullenbak en de download begint weer bij 0%.
+1035|De gedownloade bestanden gaan naar de Prullenbak. De torrent blijft in de lijst, gepauzeerd op 0%: start hem om opnieuw te downloaden.
+1036|Het gedownloade installatiebestand komt niet overeen met de update-informatie. Het is niet uitgevoerd.
+1037|Het gedownloade installatiebestand is niet ondertekend door DedSec. Het is niet uitgevoerd: download DDM van de officiële pagina.
+1038|Het einde moet na het begin liggen.
+1039|Het bestand kwam beschadigd binnen (de integriteitscontrole van MEGA mislukte). Verwijder het en download het opnieuw.
+1040|Het bestand op de server is veranderd — start het opnieuw.
+1041|Het bestand houdt te vroeg op.
+1042|Het bestand is beschadigd.
+1043|Het bestand is te groot voor dit gereedschap (hoogstens 512 MB).
+1044|Het bestand is te groot om hier te tonen.
+1045|Het bestand staat niet meer op de schijf.
+1046|Het bestand is er niet meer.
+1047|De bestandslijst komt samen met de torrentinfo binnen (een magnetkoppeling heeft eerst peers nodig).
+1048|De bestandslijst van dit 7z-archief is met een wachtwoord beveiligd.
+1049|De bestandslijst van dit RAR-archief is met een wachtwoord beveiligd.
+1050|Het bestand op de server veranderde terwijl X-Ray het las. Probeer het opnieuw.
+1051|Het bestand of de map is er niet.
+1052|De map is leeg.
+1053|De sleutel in deze MEGA-mapkoppeling klopt niet, of de map is leeg.
+1054|De sleutel in deze MEGA-koppeling klopt niet. Kopieer de hele koppeling opnieuw.
+1055|De koppeling is verlopen of het bestand is verplaatst. Gebruik Downloadkoppeling vernieuwen.
+1056|De koppeling is een kaal IP-adres, geen site met een naam.
+1057|Het nieuwe wachtwoord nog eens
+1058|De pagina heeft geen afbeelding voor deze video.
+1059|De pagina waar het vandaan komt staat geregistreerd als verspreider van malware (URLhaus).
+1060|De pagina deed er te lang over om te laden. Probeer het opnieuw als hij klaar is met laden.
+1061|Het wachtwoord is gewijzigd.
+1062|De poort moet een getal van 1024 tot 65535 zijn.
+1063|De privékluis is vergrendeld
+1064|Hetzelfde bestand onder verschillende namen: bekijk ze en maak ruimte vrij
+1065|Hetzelfde wachtwoord nog eens
+1066|De scan draait op de achtergrond meteen nadat een bestand is opgeslagen, voordat je het opent. Een bestand met een bedreiging wordt rood gemarkeerd in de lijst en je krijgt een bericht; haalt je antivirus het weg, dan zegt DDM dat.
+1067|Alleen de geselecteerde categorie
+1068|De server publiceerde er geen
+1069|De server blijft andere gegevens sturen voor hetzelfde bestand. Begin opnieuw vanaf het begin.
+1070|De server weigerde dit bestand te hervatten.
+1071|De server stuurde het verkeerde deel van het bestand.
+1072|De server reageert niet meer.
+1073|De server stuurt geen stukken van het bestand meer, dus X-Ray kan niet verder. Download het hele bestand.
+1074|De site weigerde (misschien moet je ingelogd zijn). Speel de video af in je browser en gebruik de knop Deze video downloaden.
+1075|Het beveiligingscertificaat van de site is niet vertrouwd.
+1076|Het geluid van een video, of welke audio dan ook, als MP3
+1077|De stream heeft geen stukken.
+1078|In de stream valt niets te downloaden.
+1079|De stream vermeldt geen kwaliteiten.
+1080|Het onderwerp uitgeknipt op een doorzichtige achtergrond (PNG), uitgerekend op je eigen pc: er wordt niets geüpload
+1081|De testserver was niet bereikbaar. Controleer je internetverbinding.
+1082|De torrentmotor kon niet starten (een ander programma gebruikt misschien de netwerkpoort). Start DDM opnieuw en probeer het nog eens.
+1083|De torrentmotor kon niet starten (zie het logboek).
+1084|De torrentmotor kon niet starten.
+1085|De torrent stopte onverwacht. Druk op Hervatten om door te gaan.
+1086|De torrent is verwijderd.
+1087|De twee nieuwe wachtwoorden verschillen.
+1088|De twee wachtwoorden verschillen.
+1089|De update-informatie is nu niet beschikbaar.
+1090|De update-informatie is niet geldig.
+1091|De updatekoppeling moet https zijn.
+1092|De kluis kan niet worden geopend op dit Windows-account.
+1093|De kluis kan niet worden gelezen.
+1094|De kluis is leeg. Klik op Bestanden toevoegen… of sleep hier bestanden naartoe.
+1095|De kluis is vergrendeld.
+1096|Beeld en geluid konden niet worden samengevoegd.
+1097|De video was niet meer op zijn pagina te vinden.
+1098|De video kon niet worden samengesteld.
+1099|Het onderdeel dat video's samenvoegt ontbreekt. Installeer DDM opnieuw.
+1100|Het adres van de video is verlopen. Open de pagina van de video opnieuw (Downloadkoppeling vernieuwen).
+1101|De webpagina waar dit bestand vandaan komt:
+1102|In die map staan geen bestanden.
+1103|Er is al een categorie met die naam (of de naam kan niet worden gebruikt).
+1104|Dit 7z-archief is onvolledig of beschadigd.
+1105|Dit 7z-archief bewaart zijn lijst op een manier die X-Ray niet kan lezen. Download het hele bestand.
+1106|De lijst van dit 7z-archief is beschadigd.
+1107|Dit CAB-bestand is beschadigd.
+1108|Dit DDM-lijstbestand kon niet worden geopend.
+1109|Dit DDM-lijstbestand is beschadigd, is gewijzigd of komt niet van DDM.
+1110|Deze MEGA-map is leeg.
+1111|Deze MEGA-koppeling heeft geen sleutel (het deel na #). Vraag om de volledige koppeling, met sleutel.
+1112|Deze MEGA-koppeling is niet volledig. Kopieer de hele koppeling opnieuw.
+1113|Deze pc is nu niet met een netwerk verbonden.
+1114|Deze TikTok-video is privé, is verwijderd of vraagt dat je ingelogd bent.
+1115|In dit WAV-bestand zit geen geluid.
+1116|Dit WAV-bestand heeft ongewone instellingen en kan niet worden gebruikt.
+1117|Dit WAV-bestand is ingepakt op een manier die de geluidsspeler van Windows misschien niet afspeelt. Gebruik een niet-ingepakt (PCM) WAV-bestand.
+1118|Dit WAV-bestand is beschadigd (een deel ervan loopt voorbij het einde).
+1119|Dit WAV-bestand is beschadigd.
+1120|Dit YouTube-adres is niet één video.
+1121|Dit document is beschadigd (het is geen geldig Office-bestand).
+1123|Dit bestand is geen DDM-downloadlijst.
+1124|Dit bestand staat niet meer in de gedeelde map.
+1125|Dit bestand staat niet meer op MEGA (verwijderd, of de koppeling klopt niet).
+1126|Dit is een mapkoppeling, geen bestand.
+1127|Dit is een live-uitzending die alleen in de speler van de site werkt.
+1128|Dit is een van de eindeloze mixen van YouTube, geen afspeellijst.
+1129|Dit is geen DASH-manifest.
+1130|Dit is geen DDM-lijstbestand.
+1131|Dit is geen DDM-instellingenbestand.
+1132|Dit is geen GZ-bestand.
+1133|Dit is geen WAV-geluidsbestand.
+1134|Dit is geen Windows-programma.
+1135|Dit is geen volledig ZIP-bestand (de inhoudsopgave ontbreekt).
+1136|Dit is geen schijfkopie die X-Ray kent.
+1137|Dit is geen afspeellijst of kanaal.
+1138|Dit is geen videostream.
+1139|Dit is geen webadres.
+1140|Dit item staat niet meer in de gedeelde map.
+1141|Deze sleutel geldt niet op deze pc. Controleer of je de hele sleutel hebt gekopieerd en of hij voor dit Installatie-ID is gemaakt.
+1142|Dit soort download wordt niet ondersteund.
+1143|Deze koppeling opent een webpagina, geen bestand.
+1144|In deze lijst staan geen video's die DDM kan downloaden (ze zijn misschien privé of alleen voor leden).
+1145|Deze live-uitzending is nog niet begonnen.
+1146|Deze magnetkoppeling is niet geldig.
+1147|Hiervoor is een processor met SSE2 nodig (elke pc van de afgelopen 20 jaar).
+1148|Deze afbeelding kan hier niet worden getoond.
+1149|Deze afbeelding is te groot (meer dan 60 megapixel).
+1150|Deze kwaliteit wordt niet meer aangeboden.
+1151|Deze server staat niet toe dat delen van het bestand worden gelezen, dus X-Ray kan er niet in kijken. Gewoon downloaden kan nog wel.
+1152|Deze site biedt geen ondertiteling bij zijn video's.
+1153|Deze site staat geregistreerd als verspreider van malware (URLhaus).
+1154|Dit torrentbestand is beschadigd.
+1155|Dit torrentbestand is te groot.
+1156|De bestandslijst van deze torrent is nog niet bekend: die komt zodra de torrent start en anderen vindt die hem delen.
+1157|Dit kluisbestand is beschadigd.
+1158|Dit kluisbestand is gewijzigd of beschadigd; het kan niet worden geopend.
+1159|Deze video heeft geen adres dat DDM kan lezen.
+1160|Deze video heeft in geen enkele taal ondertiteling.
+1161|Deze video heeft een leeftijdsgrens: YouTube wil dat je ingelogd bent.
+1162|Deze video is alleen voor leden van het kanaal.
+1163|Deze video is privé.
+1164|Deze video is beveiligd (DRM): hij werkt alleen in de eigen speler van de site.
+1165|Deze video vraagt dat je ingelogd bent. Log in op de site in je browser en gebruik daar de knop Deze video downloaden.
+1166|Bedreiging gevonden
+1167|Bedreiging gevonden!
+1168|Bedreiging verwijderd
+1169|Donderdag
+1170|Alles wat getoond wordt aanvinken
+1171|Vink minstens één plek aan om in te zoeken.
+1172|Vink aan wat je wilt downloaden. Klik op een regel om die aan te vinken; Shift+klik vinkt alles ertussen aan.
+1173|Tijd
+1174|Resterend
+1175|Vandaag
+1177|Duurde
+1178|Gereedschap
+1179|Belangrijkste sites
+1181|Tor-poort (9150 Tor Browser, 9050 service)
+1182|Torrent
+1183|Torrentdetails…
+1185|Torrents
+1186|Torrents tegelijk
+1187|Torrents gebruiken geen downloadkoppeling: DDM vindt zelf anderen die het bestand delen.
+1188|Tracker
+1189|Trackeradressen om toe te voegen, één per regel
+1190|Trackers
+1191|Trackers (één per regel; een lege regel begint een reservegroep)
+1192|Trackers die aan elke nieuwe torrent worden toegevoegd
+1193|Overdrachtssnelheid
+1194|Proefperiode voorbij — voer een licentiesleutel in om verder te downloaden
+1195|Probeert buiten de eigen map te schrijven
+1196|Bijknippen
+1197|Bijknippen…
+1198|Opnieuw proberen
+1199|Bezig met proberen
+1200|Dinsdag
+1201|Zet het aan en scan de code met de camera van je telefoon.\n\nAlleen iemand met de code (of de koppeling ervan) komt binnen: in de koppeling zit een geheime sleutel. Het werkt alleen in je thuisnetwerk; er gaat niets over internet.
+1202|Computer uitzetten als alles klaar is
+1203|Uitgezet in DDM (Opties → Browser).
+1204|Type
+1205|Typ trackeradressen (zoals udp://tracker.example.org:1337/announce), één per regel.
+1206|Type:
+1208|Ongedaan maken
+1209|Onverwacht antwoord van MEGA.
+1210|Onafgemaakt
+1211|Onafgemaakte downloads
+1212|Onbekend
+1213|Grootte onbekend
+1214|Ontgrendelen
+1215|Abonnement opzeggen
+1216|Alles uitvinken
+1217|Omhoog
+1218|Update
+1219|DDM zichzelf laten bijwerken (nieuwe versies installeren stilletjes als er niets wordt gedownload)
+1220|Nu bijwerken
+1221|Update klaar
+1222|Uploadlimiet (KB/s, 0 = geen)
+1223|Uploadlimiet (KB/s, 0 = onbeperkt)
+1224|DDM eerst gebruiken
+1225|De proxy-instellingen van Windows gebruiken
+1226|Alle netwerkverbindingen samen gebruiken (wifi + ethernet + hotspot)
+1227|Gebruik minstens 4 tekens.
+1228|Het gebruiken
+1229|Gebruikt voor koppelingen die je plakt, met URL toevoegen toevoegt of kopieert. Downloads uit je browser houden die van de browser zelf. Sommige sites geven telefoons, andere browsers of downloadprogramma's andere bestanden (of helemaal niets).
+1230|User agent
+1231|User agent (downloads die je zelf toevoegt)
+1232|Gebruikersnaam (optioneel)
+1233|Controlesom nakijken
+1234|Controlesom nakijken…
+1235|Video
+1236|Video en audio
+1238|Videokwaliteit
+1239|Video naar GIF
+1240|Video naar GIF…
+1241|Video's
+1242|Video's op deze pagina
+1244|Beeld
+1247|Wachten
+1248|Wacht op de lader
+1249|Wacht op de nieuwe downloadkoppeling
+1250|Wacht in de wachtrij
+1251|Het klembord in de gaten houden: gekopieerde koppelingen naar bestanden, magnets en MEGA openen het downloadvenster
+1252|Webpagina
+1253|Webpagina's
+1254|Webseeds (optioneel: webadressen met dezelfde bestanden)
+1255|Site
+1256|Woensdag
+1257|Wat DDM over deze koppeling en dit bestand te weten kwam
+1258|Wat DDM tijdens het werk opschreef (handig als er iets misgaat)
+1259|Wat er wordt gescand
+1260|Als er een proxy is ingesteld (Verbinding), gaan peers er ook doorheen
+1261|Als het klaar is
+1262|Welke downloadmanager?
+1263|Tijdens het downloaden
+1264|Wie het heeft ondertekend, wordt gecontroleerd zodra het op je pc staat.
+1266|Windows Installer-pakket (MSI)
+1267|Windows kan dit bestand hier niet afspelen. Gebruik In je browser afspelen.
+1268|Windows kan dit formaat hier niet afspelen. Gebruik In je browser afspelen.
+1269|Windows kan deze afbeelding niet lezen (JPEG, PNG, BMP, GIF of TIFF).
+1270|Windows kan deze afbeelding niet lezen.
+1271|Windows kan geen PNG-afbeeldingen opslaan.
+1272|Windows kan dit soort afbeelding niet opslaan.
+1273|Windows-bibliotheek (DLL)
+1274|De Windows op deze pc heeft geen H.264-video-encoder (Windows N-edities hebben het Media Feature Pack van Microsoft nodig).
+1275|Windows-programma
+1276|Windows-snelkoppeling
+1277|De mediaspeleronderdelen van Windows staan niet op deze pc (Windows N heeft het Media Feature Pack van Microsoft nodig). Gebruik In je browser afspelen.
+1278|Geluid van Windows
+1279|Met de add-on vangt DDM downloads op en toont het "Deze video downloaden" bij video's. Het kost één klik in de winkel van de browser.
+1280|Wordt bij het afronden uitgerekend
+1281|Bezig…
+1282|Schrijf het zo: 0:12 4 (begin, daarna lengte).
+1283|Schrijf het zo: 1:20-2:45 (begin-eind).
+1284|Verkeerd wachtwoord.
+1285|Verkeerd wachtwoord. De kluis blijft even vergrendeld.
+1286|X-Ray (naar binnen kijken)…
+1287|Een koppeling of bestand doorlichten
+1288|X-Ray krijgt het er niet uit
+1289|X-Ray kon geen verbinding maken.
+1290|X-Ray kon dat deel niet downloaden.
+1291|X-Ray kon er niet in kijken.
+1292|X-Ray kon dat deel van het bestand niet lezen.
+1293|X-Ray kon de mappen van deze schijfkopie niet lezen.
+1294|X-Ray weet niet hoe het in dit bestand moet kijken.
+1295|X-Ray: klaar
+1296|X-Ray…
+1300|Ja
+1301|Ja (Windows controleert het voordat het draait)
+1302|Je hebt eerst 60 seconden om te annuleren.
+1303|YouTube antwoordde over een andere video.
+1304|YouTube vroeg te bevestigen dat dit geen bot is. Zorg dat je in deze browser bij YouTube bent ingelogd en speel de video opnieuw af.
+1305|YouTube kon niet worden gelezen.
+1306|YouTube kon niet worden gelezen. Probeer het zo meteen opnieuw.
+1307|YouTube gaf geen gewone streams voor deze video.
+1308|YouTube gaf deze live-uitzending niet aan DDM. Probeer het opnieuw als hij is afgelopen.
+1309|YouTube gaf deze video niet.
+1310|Volgens YouTube bestaat deze lijst niet.
+1311|Het antwoord van YouTube kon niet worden gelezen.
+1312|De pagina van YouTube kon niet worden gelezen (hij is misschien privé).
+1313|De stream van YouTube kon niet worden gelezen.
+1314|Je proefperiode van 30 dagen is voorbij. Voer je licentiesleutel in om alle functies vrij te maken, of koop een licentie op de DDM-website — die werkt meteen. DDM is niet te gebruiken tot het is geactiveerd.
+1315|Je DDM-licentie verloopt vandaag
+1316|Je DDM-licentie is afgelopen. Verleng hem (of koop een nieuwe) op de DDM-website en voer daarna de nieuwe sleutel in. DDM blijft vergrendeld tot er een geldige licentie is ingevoerd.
+1317|De datum en tijd van je pc staan vroeger dan de laatste keer dat DDM is gebruikt. Zet de juiste datum en tijd (of maak verbinding met internet) en klik dan op Opnieuw proberen.
+1318|Je downloadlijst
+1319|Je sleutel hoort bij deze pc: stuur het Installatie-ID mee met je aankoop (admin@dedseec.com).
+1320|Je licentie loopt binnenkort af. Verleng hem om DDM te blijven gebruiken — na afloop blijft DDM vergrendeld tot er een nieuwe licentiesleutel is ingevoerd.
+1321|Je eigen user agent
+1322|Eigen…
+1323|ZIP-archief
+1324|ZIP-archief (ZIP64)
+1325|ZIP, TAR, TAR.GZ, GZ en ISO, in een map naast het archief
+1326|Zstandard-compressie
+1327|een koppeling, geen bestand
+1329|elke taal
+1332|door DedSec Cyber Security Research Institute · admin@dedseec.com
+1333|veranderd op de server
+1334|ingepakt (7z)
+1335|ingepakt (CAB)
+1336|ingepakt (GZ)
+1337|ingepakt (RAR)
+1338|kon niet worden gedownload
+1339|kon niet naar de schijf schrijven
+1340|het bestand maken
+1347|bestand gaat
+1348|bestanden tegelijk
+1349|bestanden gaan
+1351|in slaapstand gaan
+1354|wordt niet ondersteund
+1355|het .torrent-bestand ervan
+1356|de controlesom klopt niet (beschadigd op de server)
+1357|de gegevens houden te vroeg op
+1358|de gegevens zijn beschadigd
+1359|de gedownloade bestanden en het .torrent-bestand ervan
+1360|blijft weigeren
+1363|magnetkoppeling
+1365|mediabestanden
+1367|geen TLS
+1368|geen bestand
+1370|niet geopend op de router
+1371|nog niets gedownload
+1372|afbeeldingen en documenten
+1373|scriptprogramma
+1374|afsluiten
+1376|grootte nog niet bekend
+1377|grootte onbekend
+1378|alleen geluid · omgezet op je eigen pc
+1379|alleen geluid · oorspronkelijke kwaliteit
+1380|over meerdere delen verdeeld
+1381|op een ongewone manier opgeslagen
+1382|stream · geluid
+1383|stream · beeld + geluid
+1385|het archief is hier beschadigd
+1386|de pagina van de video antwoordde niet.
+1387|deze lijst
+1392|te veel pogingen
+1393|torrentbestand
+1394|torrents: de motor kon niet starten: 
+1396|ongewone compressie
+1398|beeld + geluid
+1399|webpagina
+1401|je antivirus
+1403|µTP (vriendelijker voor je internetverbinding terwijl er torrents draaien)
+1404|\n\nAndere netwerken van deze pc: {1}
+1405|\n\nHet gedownloade {1} naar de Prullenbak (daar kun je het terughalen).
+1406|\n\nDe gedownloade {1} naar de Prullenbak (daar kun je ze terughalen).
+1407|\n\nWat is er nieuw:\n{1}
+1408|\n• {1} — {2} kopieën, elk {3}
+1409|\n• …en nog {1}
+1410|\n• …en nog {1}.
+1411| (certificaat van {1})
+1412| (server antwoordde {1})
+1413| en {1} bestanden
+1414| tot {1}
+1415| · DHT {1} knooppunten
+1416| · gemaakt {1}
+1417| · gelezen in {1} ({2})
+1418| · deelt {1}
+1419| · duurde {1}
+1420| · tot {1}
+1421| · hele torrent {1}
+1422| · {1} / {2} in de zwerm
+1423| · nog {1}
+1424| · {1} in de wachtrij
+1425| · {1} bezig, {2} aan het delen
+1426| · {1} fps
+1427|.{1}-sites worden vaak gebruikt voor oplichting en malware.
+1428|Een .tar.gz laat zijn bestanden pas zien als het in zijn geheel is uitgepakt (het is in één stuk ingepakt). Getoonde grootte: de .tar erin{1}
+1429|Een programma tussen {1}
+1430|Een programma vermomd als .{1}
+1431|Over {1}
+1432|Toevoegen aan {1}
+1433|{1} bestanden aan de privékluis toevoegen?
+1434|{1} aan de privékluis toevoegen?
+1435|Eenvoudige {1}
+1436|Accu onder {1}%
+1437|Beste: {1}.
+1438|Gebouwd {1}
+1439|Camera, GPS-positie, datums, software, opmerkingen en andere verborgen details zijn verwijderd ({1} deel).
+1440|Camera, GPS-positie, datums, software, opmerkingen en andere verborgen details zijn verwijderd ({1} delen).
+1441|Categorie toegevoegd: {1}
+1442|Gecontroleerd door {1}: geen bedreigingen gevonden.
+1443|Tot nu toe {1} nagekeken
+1444|Bestanden nakijken… {1}%
+1445|Controlesom ({1}) klopt: het bestand is ongeschonden binnengekomen.
+1446|{1} vergelijken…
+1447|{1} inpakken
+1448|Verbindingen: {1} samen
+1450|{1} omzetten
+1451|Kon het bestand niet maken in {1}.
+1452|Kon {1} niet maken.
+1453|Kon {1} niet versleutelen (is de schijf vol?).
+1454|Kon {1} niet openen (staat het open in een ander programma?).
+1455|Kon {1} niet openen.
+1456|Kon {1} niet inpakken.
+1457|Kon {1} niet opslaan (is de schijf vol?).
+1458|Kon {1} niet opslaan.
+1459|Kon {1} niet starten.
+1460|Kon het bestand niet schrijven (fout {1}).
+1461|Kon niet naar {1} schrijven.
+1462|{1} knippen
+1463|DDM kan de map {1} niet maken.
+1464|DDM kan de map {1} niet gebruiken.
+1465|DDM kijkt om de paar uur naar deze lijst en downloadt de nieuwe video's vanzelf ({1}).\n\nBij Gereedschap → Abonnementen zie je je abonnementen en zeg je ze op.
+1466|DDM kijkt om de paar uur naar {1} en downloadt de nieuwe video's vanzelf ({2}).\n\nBij Gereedschap → Abonnementen zie je je abonnementen en zeg je ze op.
+1467|DDM kon {1} niet lezen.
+1468|DDM kon de PDF niet opslaan in {1}.
+1469|DDM weet niet van welke pagina dit bestand komt. Open die pagina in je browser en klik op de downloadkoppeling van het bestand: DDM herkent het als deze download en gaat verder vanaf {1}.
+1470|DDM heeft in de afgelopen {2} uur {1} MB gedownload. Downloads gaan verder zodra de limiet het toelaat.
+1471|DDM vond aanwijzingen dat dit bestand je pc kan schaden:\n\n{1}\nDownload het alleen als je de herkomst vertrouwt.
+1472|DDM-licentie verloopt over {1} dag
+1473|DDM-licentie verloopt over {1} dagen
+1474|DDM neemt nu downloads over van je browsers en opent magnetkoppelingen.\n\nNog één stap: browsers laten maar één add-on een download overnemen. Zet in elke browser de add-on van {1} uit, zodat die het bestand niet vóór DDM pakt (DDM kan de add-onpagina van de browser voor je openen).
+1475|DDM heeft de pagina waar dit bestand vandaan komt in je browser geopend. Klik daar op de downloadkoppeling van dit bestand (log in of los de controle op als de site daarom vraagt). DDM herkent het als deze download, haalt de nieuwe koppeling op en gaat verder vanaf {1}: er gaat niets van het gedownloade verloren.
+1476|DDM-proefperiode — nog {1} dag
+1477|DDM-proefperiode — nog {1} dagen
+1479|DDM — {1} bezig · {2}
+1480|Beschadigd: de controlesom {1} klopt niet. Download het opnieuw.
+1481|De categorie {1} verwijderen?\n\nDe downloads en bestanden ervan blijven staan; ze komen weer in de ingebouwde categorieën te staan.
+1482|De wachtrij "{1}" verwijderen? De downloads erin blijven in de lijst.
+1483|{1} voorgoed uit de kluis verwijderen? Het kan niet worden teruggehaald.
+1484|Vermomd programma: {1}
+1485|Klaar: {1}
+1486|Omlaag {1} · Omhoog {2}
+1487|{1} downloaden
+1488|{1} bestand downloaden ({2})
+1489|{1} bestanden downloaden ({2})
+1490|{1} items downloaden? DDM draait er een paar tegelijk (Opties → Verbinding → Downloads tegelijk).
+1491|{1} video's downloaden
+1492|Bezig met downloaden {1}%
+1493|Fout — {1}
+1494|Fout: {1}
+1495|{1} uitpakken
+1496|Bestandstypen van {1}
+1497|{1} van {2} gevonden
+1502|Het tabblad "{1}" verbergen
+1504|Installatie-ID: {1}
+1505|Het is een programma dat zich voordoet als .{1} ({2}).
+1506|Het heet .{1}, maar het is in werkelijkheid een Windows-programma.
+1507|Het heet .{1}, maar het is in werkelijkheid een Windows-snelkoppeling.
+1508|Het heet .{1}, maar het is in werkelijkheid een scriptprogramma.
+1509|Het heet .{1}, maar het is in werkelijkheid een Office-document of installatiebestand.
+1510|{1} houden
+1511|Licentie op naam van {1} · levenslang
+1512|Licentie op naam van {1}. {2} Bedankt voor het kopen van DDM.
+1513|MEGA-fout {1}. DDM probeert het opnieuw.
+1514|MEGA heeft het druk (fout {1}).
+1515|{1} gemaakt — DDM deelt hem (Torrents → Bezig met seeden).
+1516|{1} gemaakt.
+1517|{1} kleiner maken
+1518|Verplaatst naar {1}
+1519|{1} verplaatsen…
+1520|Nieuw adres voor {1}
+1521|Nieuwe downloads van {1} gaan naar {2}
+1522|Geen dubbele in {1}.
+1523|Niets komt overeen met "{1}"
+1524|Niets komt overeen met "{1}".
+1525|Niets verdachts erin. Alleen de bestanden die je aanvinkt worden gedownload{1}
+1526|Nu: {1}
+1527|Eén trackeradres per regel. {1}
+1528|Nu online: {1}
+1529|{1} openen
+1530|{1} inpakken
+1531|{1} inpakken…
+1532|Gepauzeerd op {1}%
+1533|Afspelen — {1}
+1534|Poort {1}
+1535|Poort {1} kan niet worden gebruikt ({2})
+1536|Poort {1} is in gebruik bij een ander programma.
+1537|Mappen lezen… {1}
+1538|De bestanden lezen… {1}%
+1539|De lijst lezen… {1}
+1540|De lijst lezen… {1} video's
+1541|De pagina van de video opnieuw lezen voor {1}…
+1542|Gegevens ontvangen · {1} seeder · {2} peer
+1543|Gegevens ontvangen · {1} seeder · {2} peers
+1544|Gegevens ontvangen · {1} seeders · {2} peer
+1545|Gegevens ontvangen · {1} seeders · {2} peers
+1547|Alles verwijderen wat {1} prijsgeeft over waar, wanneer, door wie en waarmee het is gemaakt (camera, GPS-positie, datums, auteur, software, opmerkingen, labels)?\n\nDe afbeelding, het geluid of de tekst blijft precies zoals het is. Het origineel gaat naar de Prullenbak.
+1548|{1} uit de downloadlijst verwijderen?{2}
+1549|{1} uit de lijst verwijderen en het .torrent-bestand naar de Prullenbak sturen?
+1550|{1} uit de lijst verwijderen en de gedownloade bestanden en het .torrent-bestand naar de Prullenbak sturen?
+1551|{1} verwijderd
+1552|{1} en het .torrent-bestand verwijderd
+1553|Metadata uit {1} verwijderen
+1554|De achtergrond van {1} verwijderen
+1555|Zoals Windows ({1})
+1556|{1} (doorzichtige achtergrond) opgeslagen in {2} s.
+1557|{1} opgeslagen ({2}).
+1558|{1} opgeslagen: {2} → {3}.
+1559|Scan de code met de camera van je telefoon (de telefoon moet op hetzelfde wifi-netwerk zitten), of open deze koppeling erop:\n\n{1}\n\nVoeg koppelingen toe, pauzeer, hervat, stop of verwijder downloads en volg hun voortgang.\n\nVraagt Windows of DDM je netwerk mag gebruiken, sta dan privénetwerken toe.
+1560|Gescand door {1}: geen bedreigingen gevonden.
+1561|Scannen met {1}…
+1562|Gepland · {1}%
+1563|Tonen: {1}
+1564|Ondertekend door {1}.
+1565|Ondertekend door {1}. Windows controleert de handtekening volledig zodra het bestand op je pc staat.
+1566|Snelheidslimiet: {1}
+1567|Start over {1} s…
+1568|Stoppen met het downloaden van nieuwe video's van {1}?\n\nAl gedownloade video's blijven staan.
+1569|BEDREIGING: {1}
+1570|Testen met {1} verbindingen…
+1571|Testen met {1} verbinding…
+1572|Het .torrent-bestand kon niet worden gedownload (de server antwoordde {1}).
+1573|Het bestand met de blokkadelijst is er niet: {1}
+1574|De controlesom die de site voor {1} toont (MD5, SHA-1, SHA-256, SHA-512 of CRC-32). Laat leeg om alleen de SHA-256 van het bestand te zien
+1575|De opgeschoonde kopie is opgeslagen als {1} (het origineel is in gebruik, dus DDM liet het staan).
+1576|De opgeschoonde kopie is opgeslagen als {1}.
+1577|Het bestand staat niet meer in {1} (verplaatst of verwijderd).
+1578|De map om in de gaten te houden is er niet: {1}
+1579|Het installatiebestand kon niet worden gestart. Voer het zelf uit: {1}
+1580|De koppeling is verlopen (de server antwoordde {1}). Open de downloadpagina opnieuw.
+1581|Het stuk dat je wilt houden, van-tot (bijvoorbeeld 1:20-2:45). Het bestand duurt {1}
+1582|De speler stopte ({1}). Gebruik In je browser afspelen.
+1583|De server antwoordde {1} (de koppeling is misschien verlopen).
+1584|De server antwoordde {1}.
+1585|De server had een probleem ({1}). DDM probeert het opnieuw.
+1586|De server publiceerde {1} {2}
+1587|De server weigerde de download ({1}).
+1588|De site antwoordde {1}.
+1589|De site bestaat sinds {1}.
+1590|De site bootst {1} na ({2}).
+1591|De site is nieuw ({1} dagen geleden geregistreerd).
+1592|De site gebruikt de naam {1} maar is niet van {2} ({3}).
+1593|De site is pas {1} dag geleden geregistreerd.
+1594|De site is pas {1} dagen geleden geregistreerd.
+1595|De naam van de site scheelt één letter met {1} ({2}).
+1596|De naam van de site gebruikt letters uit andere alfabetten die op de onze kunnen lijken ({1}).
+1597|De torrent kon niet worden gestart ({1}).
+1598|De torrent is klaar:\n{1}
+1599|De torrent is klaar:\n{1}\n\nDe magnetkoppeling kan worden gekopieerd om hem zonder het bestand te delen.
+1600|De update kon niet worden gedownload: {1}
+1601|De updateserver antwoordde {1}.
+1602|De server van de video antwoordde {1}.
+1603|In {1} zat geen metadata.
+1604|Dit archief is ingepakt op een manier die DDM niet kan uitpakken ({1}). Open het met een archiefprogramma.
+1605|Dit bestand kon niet worden omgezet: {1}
+1606|Dit bestand is beschadigd of is eigenlijk geen .{1}-bestand.
+1607|Dit is niet de eigen site van {1}, al staat de naam erin ({2}).
+1608|Deze koppeling staat al bij je downloads ({1}).
+1609|Dit torrentbestand is beschadigd of is geen torrent ({1}).
+1610|Deze video heeft geen ondertiteling in het {1}.
+1611|Te veel verkeerde wachtwoorden. Probeer het over {1} seconden opnieuw.
+1612|Torrent — {1}
+1613|Proefperiode · nog {1} dag
+1614|Proefperiode · nog {1} dagen
+1615|{1} uitpakken…
+1616|Geldig tot {1}.
+1617|Video {1}
+1618|Bezig · {1}
+1619|Bezig… {1}%
+1620|X-Ray kijkt in archieven (ZIP, RAR, 7z, TAR, CAB), schijfkopieën (ISO), torrents en programma's (EXE, MSI). {1} is daar geen van.
+1621|Je bent op dag {1} van 30. Tijdens de proefperiode is alles vrij. Koop wanneer je wilt een licentie om DDM daarna te houden.
+1622|YouTube antwoordde {1}.
+1623|Je computer gaat over {2} seconde {1}.
+1624|Je computer gaat over {2} seconden {1}.
+1627|actief {1}
+1629|kon {1} niet starten (fout {2})
+1631|bezig met downloaden {1}%
+1633|open op de router ({1})
+1634|video {1}
+1635|{1}\n\nHet openen kan je computer schaden.
+1636|{1}\n\nSHA-256: {2}
+1637|{1}\n\nVoortaan {2} verbindingen per download gebruiken?
+1638|{1}\nDe controlesom {2} klopt niet: het bestand is onderweg beschadigd. Download het opnieuw.
+1639|{1}\n{2} Niet openen.
+1641|{1} (de antivirus van Windows)
+1642|{1} / {2}   ·   gedownload
+1643|{1} / {2} verbonden
+1644|{1} / {2} verbonden{3}
+1645|{1} / …   ·   gedownload
+1648|{1}-add-ons
+1649|{1} al gedownload
+1650|{1}-archief
+1651|{1} staan ook op deze pc.\n\nMoet DDM degene zijn die je downloads, video's en magnetkoppelingen als eerste opvangt?
+1652|{1} heeft dit bestand geblokkeerd: het kan een bedreiging bevatten.
+1653|{1} gaat verder waar het gestopt was.
+1654|{1} gaat verder vanaf {2}.
+1655|{1} verbinding · elk {2}
+1656|{1} verbinding: {2}\n
+1657|{1} verbindingen · elk {2}
+1658|{1} verbindingen: {2}\n
+1659|{1} downloads
+1660|{1} afsluitcode {2}
+1661|{1} afsluitcode {2} (tijd verstreken)
+1662|{1} afsluitcode {2} (tijd verstreken){3}
+1663|{1} afsluitcode {2}{3}
+1664|{1} bestand
+1665|{1} bestand is niet los te halen (wachtwoord, compressie of een koppeling): gebruik daarvoor "{2}".
+1666|{1} bestand is niet los te halen (wachtwoord, compressie of een koppeling): gebruik daarvoor "{2}".
+1667|{1} bestand uitgepakt in {2}.
+1668|{1} bestand heeft kopieën ({2} kan worden vrijgemaakt).
+1669|{1} bestand erin ziet er gevaarlijk uit (hieronder gemarkeerd): DDM zag het voordat het je pc bereikte.
+1670|{1} bestand erin ziet er gevaarlijk uit (hieronder gemarkeerd): DDM zag het voordat ze je pc bereikten.
+1671|{1} bestand erin ziet er gevaarlijk uit (hieronder gemarkeerd): DDM zag ze voordat het je pc bereikte.
+1672|{1} bestand erin ziet er gevaarlijk uit (hieronder gemarkeerd): DDM zag ze voordat ze je pc bereikten.
+1673|{1} bestand heeft een archiefprogramma nodig (ingepakt of met wachtwoord).
+1674|{1} bestand opgeslagen in {2}.
+1675|{1} bestand · {2} · versleuteld
+1676|{1} bestand · {2} · opgeslagen in een map met de naam "{3}"
+1677|{1} bestand · {2} · {3}
+1678|{1} bestanden
+1679|{1} bestanden worden versleuteld in de privékluis gezet en uit hun mappen en uit de lijst gehaald.
+1680|{1} bestanden zijn niet los te halen (wachtwoord, compressie of een koppeling): gebruik daarvoor "{2}".
+1681|{1} bestanden zijn niet los te halen (wachtwoord, compressie of een koppeling): gebruik daarvoor "{2}".
+1682|{1} bestanden uitgepakt in {2}.
+1683|{1} bestanden hebben kopieën ({2} kan worden vrijgemaakt).
+1684|{1} bestanden erin zien er gevaarlijk uit (hieronder gemarkeerd): DDM zag het voordat het je pc bereikte.
+1685|{1} bestanden erin zien er gevaarlijk uit (hieronder gemarkeerd): DDM zag het voordat ze je pc bereikten.
+1686|{1} bestanden erin zien er gevaarlijk uit (hieronder gemarkeerd): DDM zag ze voordat het je pc bereikte.
+1687|{1} bestanden erin zien er gevaarlijk uit (hieronder gemarkeerd): DDM zag ze voordat ze je pc bereikten.
+1688|{1} bestanden hebben een archiefprogramma nodig (ingepakt of met wachtwoord).
+1689|{1} bestanden opgeslagen in {2}.
+1690|{1} bestanden · {2} · versleuteld
+1691|{1} bestanden · {2} · opgeslagen in een map met de naam "{3}"
+1692|{1} bestanden · {2} · {3}
+1693|{1} vond een bedreiging in dit bestand. Niet openen.
+1694|{1} is NIET het bestand dat de site beschrijft: het is onderweg beschadigd of veranderd. Download het opnieuw, en open het niet als het een programma is.\n\nVerwacht: {2}\nDit bestand: {3}
+1695|{1} is al gedownload in deze map.
+1696|{1} staat ook op deze pc.\n\nMoet DDM degene zijn die je downloads, video's en magnetkoppelingen als eerste opvangt?
+1697|{1} is gedownload en gecontroleerd (ondertekend door DedSec).\n\nNu installeren? DDM sluit een paar seconden en start vanzelf weer; onafgemaakte downloads gaan verder waar ze waren.{2}
+1698|{1} wordt versleuteld in de privékluis gezet en uit deze map en uit de lijst gehaald.
+1699|{1} is precies het bestand dat de site beschrijft ({2}).
+1700|{1} is klaar
+1702|{1} nieuwe video toegevoegd aan de downloads.
+1703|{1} nieuwe video wordt gedownload.
+1704|{1} nieuwe video's toegevoegd aan de downloads.
+1705|{1} nieuwe video's worden gedownload.
+1706|{1} van de bestanden die je hebt aangevinkt zien er gevaarlijk uit. Toch downloaden?
+1707|{1} van de bestanden die je hebt aangevinkt ziet er gevaarlijk uit. Toch downloaden?
+1708|{1} van de {2} stukken · {3} tracker
+1709|{1} van de {2} stukken · {3} trackers
+1710|{1} heeft dit bestand verwijderd: er zit een bedreiging in.
+1711|{1} meldde een probleem met dit bestand (code {2}). Bekijk het in {3}.
+1712|{1} op dit moment
+1713|{1} verstuurd · verhouding {2}
+1714|{1}-geluid
+1715|{1} torrents
+1716|{1} video
+1717|{1} video's
+1718|{1} video's · koppelingen op deze pagina
+1719|{1} video's{2}
+1720|{1} video's{2} · koppelingen op deze pagina
+1721|{1} video{2}
+1722|{1} · F3 zoekt de volgende
+1723|{1} · beeld + geluid
+1724|{1} · beeld + geluid{2}
+1729|{1}: is niet los te halen ({2}).
+1730|{1}: kon niet worden opgeslagen.
+1731|{1}: kon {2} niet maken.
+1732|{1}: geweigerd (probeert buiten de map te schrijven).
+1733|{1}: de pagina van de video antwoordde niet.
+1734|{1}: {2} items erin, niets verdachts.
+1740|✓ Verbonden ({1} ms)
+1741|✗ Geen verbinding{1}
+E5|Torrentbestanden (*.torrent)
+E6|WAV-geluiden (*.wav)
+E7|DDM-instellingen (*.json)
+E8|DDM-lijst (*.ddm;*.json)
+E9|DDM-lijst, versleuteld (*.ddm)
+E10|DDM-lijst, gewoon (*.json)
+E11|Antivirusprogramma (*.exe)
+E12|Blokkadelijsten (*.dat;*.p2p;*.txt)
+E14|Afbeeldingen, video, audio en Office-documenten
+E15|nog {1}
+E16|{1} geleden
+E17|{1} jan
+E18|{1} feb
+E19|{1} mrt
+E20|{1} apr
+E21|{1} mei
+E22|{1} jun
+E23|{1} jul
+E24|{1} aug
+E25|{1} sep
+E26|{1} okt
+E27|{1} nov
+E28|{1} dec
+E30|Gisteren
+E31|Verbonden: {1}
+E32|{1} bezig
+E33|{1} in de wachtrij
+E34|volle snelheid zolang het internet vrij is
+E35|Bilibili gaf deze video niet aan DDM (misschien moet je ingelogd zijn, of is hij alleen voor leden).
+E36|Deze Bilibili-video is verwijderd, of hij is privé.
+E37|Deze Bilibili-video vraagt dat je ingelogd bent.
+E38|Deze aflevering is alleen voor betalende leden van Bilibili.
+E39|Naar het systeemvak minimaliseren
+E40|URL
+E41|Bestandsgrootte
+E42|Hervatbaarheid
+E43|SNELHEID
+E44|Piek {1}
+E45|Map voor onafgemaakte downloads
+E46|Downloads blijven hier tot ze klaar zijn en gaan dan naar hun eigen map: in jouw mappen staan altijd alleen voltooide bestanden.
+E47|Pauzeer eerst je downloads en wijzig daarna deze map.
+E48|Naar de eigen map verplaatsen…
+E49|Dit TikTok-bericht is een fotoreeks zonder video.
+E50|Minimaliseren
+E51|Maximaliseren
+E52|Downloadvensters in het systeemvak
+E53|Het pictogram van DDM delen (zoals IDM)
+E54|Elk een eigen pictogram
+E55|Het venster zit in het systeemvakpictogram van DDM: klik op het pictogram om al je downloads live te zien, dubbelklik om de vensters terug te halen.
+E56|DDM is bijgewerkt naar {1} (van {2}). De oude versie is vervangen en het installatiebestand ervan verwijderd; je downloads en instellingen zijn gebleven zoals ze waren.
+E57|DDM is bij
+E58|Wat is er nieuw:
+E59|{1} bezig · {2}
+E60|Er wordt niets gedownload
+E61|Er wordt nu niets gedownload
+E62|Je downloads verschijnen hier zolang ze bezig zijn.
+E63|In het systeemvak
+E64|+ nog {1} in DDM
+E65|Vensters tonen
+E66|Broncode op GitHub
+E67|De licentie (GPL-3.0)
+E68|Vrij en opensource
+E69|Gratis voor iedereen, zonder tijdslimiet. Onder de GNU GPL, versie 3.
+E70|Talen kiezen
+E71|{1} talen
+E72|Alle talen
+E73|Geen ondertiteling
+E74|De ondertiteling van de video ernaast opslaan (.srt)
+E75|Alle ondertitelingstalen die deze video heeft: vink aan welke je wilt opslaan
+E76|Sleep het bestand van hier naar een map, naar het bureaublad of naar een ander programma

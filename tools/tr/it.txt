@@ -1,0 +1,1665 @@
+@code it
+@name Italiano
+@english Italian
+1|!Impossibile spostare il file (è aperto in un altro programma?).
+5|1 giorno
+6|1 download
+8|128 kbps (musica)
+15|3 ore
+19|6 ore
+21|64 kbps (parlato)
+22|Archivio 7z
+24|Un Chrome recente su Windows (consigliato)
+25|Una password esca apre una seconda cassaforte, separata, identica a questa. Se qualcuno ti costringe ad aprire la cassaforte, dagli la password esca: vedrà solo ciò che hai messo nella cassaforte esca, e nulla rivelerà che questa esiste.
+26|Un download non riesce
+27|Un download finisce
+28|Il pulsante – di una finestra di download
+29|Un accorciatore di link nasconde da dove arriva davvero il file.
+30|Un nuovo DDM
+31|È disponibile un nuovo DDM
+32|Manca una parte di DDM (ffmpeg.exe). Reinstalla DDM.
+33|Non è stato possibile decifrare un pezzo del video.
+34|Manca un pezzo del video.
+35|Un programma su una connessione non cifrata (http): potrebbe essere stato modificato per strada.
+36|Un archivio autoestraente (un programma con dentro uno ZIP).
+37|Una finestrella con Apri e Apri cartella.
+38|Una copia più piccola (lato lungo 1920 px) di un JPEG, PNG, BMP o GIF
+39|Informazioni su DDM
+41|Accesso negato: il link potrebbe essere scaduto. Usa Aggiorna il link di download.
+42|Attiva
+43|Aggiungi i file .torrent messi in questa cartella
+44|Aggiungi DDM al browser
+45|Aggiungi URL
+46|Aggiungi URL…
+47|Aggiungi categoria
+48|Aggiungi categoria…
+49|Aggiungi file…
+50|Aggiungi dagli appunti
+51|Aggiungi un nuovo download…
+52|Metti nella cassaforte
+53|Aggiungi tracker
+54|Aggiunto
+55|Aggiunto / finito
+56|Aggiunto dal telefono
+57|Aggiunto alla fine: Windows SmartScreen e Office controllano il file prima di aprirlo
+58|Indirizzo
+59|Indirizzo del file da scaricare
+60|Indirizzo:
+62|Tutti i download
+63|Tutti i download sono finiti
+64|Tutti i download sono finiti
+65|Tutti gli strumenti per i file…
+66|Tutti i file
+68|Sempre
+69|Consenti (consigliato)
+70|Già scaricato · Apri
+71|Già nell'elenco
+72|Scarica da solo anche i nuovi video (iscriviti)
+73|Salva accanto anche l'immagine del video (.jpg)
+74|Salva accanto anche i sottotitoli del video (.srt) — le lingue in Opzioni → Generale
+77|Una GIF animata da pochi secondi di un video
+78|Modalità anonima (non dire a peer e tracker che programma è)
+79|Un altro antivirus…
+80|Antivirus
+82|Programma antivirus (.exe)
+83|Qualsiasi tipo di file
+84|Aspetto
+85|Applica
+86|Aprile
+87|Archivio
+88|Archivi
+89|Archivi, immagini disco, torrent e programmi: guarda cosa c'è dentro prima di scaricare
+91|Come nelle Opzioni
+92|Chiedi ogni volta
+93|Audio
+94|Agosto
+95|Automatico
+96|Disponibilità
+97|Velocità media
+98|Compressione BZip2
+99|Indietro
+100|Fai un backup ogni
+101|Fai un backup adesso e apri la cartella
+102|Fai il backup automatico dell'elenco dei download (.ddm cifrato: lo apre solo DDM)
+103|Backup
+105|Equilibrato
+106|Attenzione
+107|Attenzione a questo download
+108|Comportamento
+109|Migliore
+110|La migliore disponibile
+111|Qualità migliore
+112|BitTorrent v1 (funziona in ogni programma)
+113|Solo BitTorrent v2
+115|Siti nuovissimi, nomi che ne imitano altri (micros0ft…), siti che diffondono malware, programmi travestiti da immagini o documenti. Il risultato appare come pulsante colorato in Informazioni sul file e nella scheda Sicurezza della finestra di download. Nulla dei tuoi download viene inviato da nessuna parte: DDM chiede solo a un registro pubblico quando è stato registrato un sito.
+117|Recuperato
+118|Browser
+119|Il browser non raggiunge DDM?
+120|Integrazione col browser…
+121|Browser su questo PC
+122|Sfoglia…
+123|Acquista una licenza
+124|Per categoria
+126|Archivio Cabinet (CAB)
+127|Calcola lo SHA-256 del file (da confrontare con quello indicato dal sito)
+128|Calcolo in corso…
+129|Si può riprendere
+130|Annulla
+131|Categorie
+132|Categoria
+133|Cambia cartella…
+134|Cambia password
+135|Cambia password…
+136|Cambia la password esca…
+137|Controlla la somma di controllo di ogni file (SHA-256, MD5…) quando il server la pubblica
+138|Controlla ogni link e ogni file prima e durante il download
+139|Ricontrolla i file
+140|Controlla gli aggiornamenti
+141|Controlla adesso
+142|Controlla se i file sono cambiati ogni
+143|Ricontrolla il limite all'avvio di DDM
+144|Controlla la data del PC
+145|Controllo
+146|Controllo dei file…
+147|Controllo del file…
+148|Controllo della provenienza…
+149|Controllo…
+150|Somma di controllo
+151|La somma di controllo non corrisponde
+152|La somma di controllo corrisponde
+153|Somme di controllo
+154|Scegli un file .wav…
+155|Scegli un file audio .wav.
+156|Scegli un'altra password.
+157|Scegli una cartella
+158|Scegli un file audio su questo PC (non su una cartella di rete).
+159|Scegli il file…
+160|Scegli la cartella…
+161|Scegli l'immagine…
+162|Scegli il file o la cartella da condividere.
+163|Scegli il video…
+164|Scegli il file .exe del tuo antivirus, oppure usa l'antivirus di Windows.
+165|Scegli…
+167|Estensioni di Chrome
+168|Chrome su Android
+170|Pulito
+171|Svuota
+172|Cancella le statistiche
+173|Premi Aggiungi URL, incolla un link (Ctrl+V) oppure scarica qualcosa dal browser.
+174|Chiudi
+175|Opzioni della riga di comando (%1 = il file)
+176|Commento
+177|Confronta con quello del sito…
+178|Completato
+179|Completato · controllo della somma di controllo…
+180|Completato · danneggiato (la somma di controllo non corrisponde)
+181|Completato · scansione…
+182|Completato · il file è stato spostato o eliminato
+183|Completato · minaccia trovata dall'antivirus
+184|Completato · verificato
+185|Comprimi un'immagine
+186|Comprimi un video
+187|Comprimi in uno ZIP
+188|Comprimi immagine
+189|Comprimi video…
+190|Compressi
+191|Compressione…
+192|Collegati: 
+193|Connessione ai peer…
+194|Connessione…
+195|Connessione
+196|Prova della velocità di connessione
+197|Connessioni per download
+198|Connessioni, tutti i torrent insieme
+199|Contattaci
+200|Contenuto
+201|Continua la prova
+202|Riprendi i download non finiti all'avvio di DDM
+203|Converti in MP3
+204|Conversione in MP3
+205|Conversione in MP3…
+206|Copiato
+207|Copia
+208|Copia l'ID di installazione
+209|Copia l'indirizzo
+210|Copia nella cassaforte
+211|Copia il link
+212|Copia il link magnet
+213|Impossibile connettersi al server.
+214|Impossibile creare lo ZIP.
+215|Impossibile creare la cassaforte.
+216|Impossibile decifrare il file.
+217|Server non trovato: controlla l'indirizzo o la connessione a internet.
+218|Impossibile ottenere l'inizio del video.
+219|Importazione non riuscita
+220|Impossibile guardare dentro
+221|Impossibile stabilire una connessione sicura col server.
+222|Impossibile creare la cassaforte esca.
+223|Impossibile creare l'immagine (memoria insufficiente?).
+224|Impossibile spostare il file (è aperto in un altro programma?).
+225|Impossibile aprire questa cartella MEGA
+226|Impossibile mettere insieme il video (il disco è pieno?).
+227|MEGA non raggiungibile. Controlla la connessione a internet.
+228|YouTube non raggiungibile. Controlla la connessione a internet.
+229|Proxy non raggiungibile.
+230|Server del file .torrent non raggiungibile.
+231|Server non raggiungibile.
+232|Sito non raggiungibile.
+233|Sito non raggiungibile. Controlla la connessione a internet.
+234|Server degli aggiornamenti non raggiungibile. Controlla la connessione a internet.
+235|Server del video non raggiungibile.
+236|Impossibile leggere il file.
+237|Impossibile aggiornare il link
+238|Impossibile salvare il file.
+239|Impossibile salvare la pagina in PDF
+240|Impossibile salvare la cassaforte.
+241|Impossibile scrivere nella cassaforte.
+242|Impossibile scrivere il file: il disco è pieno?
+243|Impossibile scrivere sul disco (è pieno?).
+244|Impossibile scrivere sul disco.
+245|Contato solo sul tuo PC.
+246|Crea
+247|Crea uno ZIP
+248|Crea torrent
+249|Crea torrent…
+250|Crea cassaforte
+251|Creato
+257|Password attuale
+258|Taglia una parte di un video o di una canzone (senza perdita di qualità)
+259|Guida di DDM
+260|DDM può togliere i metadati da immagini (JPEG, PNG, WebP), video, audio e documenti Office (Word, Excel, PowerPoint, OpenDocument).
+261|DDM può togliere i metadati da immagini (JPEG, PNG, WebP), video, audio e documenti Office.
+262|DDM intercetta i download per primo
+263|DDM controlla ogni poche ore e scarica da solo i nuovi video, nella qualità che hai scelto.
+264|DDM non è riuscito a leggere quel file.
+265|DDM non è riuscito a leggere il file.
+266|DDM non è riuscito a riscrivere questo documento.
+267|DDM non è riuscito a salvare il file ripulito.
+268|DDM non è riuscito a salvare l'audio.
+269|DDM non è riuscito ad avviare il suo lettore su questo PC.
+270|DDM è attivato
+271|DDM è scaduto
+272|DDM è bloccato
+275|DDM deve essere attivato (apri DDM).
+279|Cartella dati di DDM
+280|I file di DDM sono stati modificati. Reinstalla DDM per sistemare la cosa. Fino ad allora DDM resta bloccato.
+281|Rete DHT (trova peer senza tracker; serve per la maggior parte dei link magnet)
+282|NON corrisponde
+283|Ogni giorno
+284|Limite giornaliero sulle connessioni extra (MB)
+285|Danneggiato (somma di controllo)
+286|Download danneggiato
+287|Pericoloso
+288|Download pericoloso
+289|Scuro
+290|Modalità scura
+291|Dati
+292|Dati scaricati al giorno (ultimi 30 giorni)
+293|Dicembre
+294|Password esca
+295|Password esca (diversa da quella vera)
+296|Cassaforte esca
+297|Decifratura
+299|Compressione Deflate64
+301|Elimina
+302|Elimina tutti i finiti
+303|Elimina categoria
+304|Elimina i dati
+305|Elimina i finiti
+306|Togli dalla coda
+307|Elimina solo i dati
+308|Elimina solo i dati scaricati
+309|Elimina la coda
+310|Elimina il file .torrent
+311|Elimina il torrent
+312|Elimina torrent + dati
+313|Descrizione
+314|Descrizione o parte della descrizione
+315|Descrizione:
+316|Disco e rete
+317|Schermo
+318|Documento
+319|Documenti
+320|Non corrisponde allo SHA-256 del server: il file è danneggiato o è stato modificato
+321|Non intercettare i file più piccoli di (KB)
+322|Non scaricare
+323|Non aprire
+324|Non ricordarmelo più
+325|Fatto
+326|Fatto. Riavvia il browser.
+327|Giù
+328|Scarica
+329|Scarica 
+330|Scarica 1 video
+331|Informazioni sul file da scaricare
+332|Scarica più tardi
+333|Scarica cartella MEGA
+334|Scarica torrent
+335|Scarica video
+336|Scarica di nuovo
+337|Scarica tutti
+338|Scarica e installa
+339|Scarica lo stesso
+340|Download completato
+341|Download danneggiato
+342|Cartella dei download
+343|Scarica le immagini
+344|Scarica in ordine (guarda un video prima che finisca)
+345|Scarica in ordine (guarda un video mentre si scarica)
+346|Limite di download raggiunto
+347|Limite di download raggiunto — in attesa
+348|Limiti di download
+349|Link di download aggiornato
+350|Link di download
+351|Non scaricare più di
+352|Non scaricare nulla
+353|Scarica la playlist
+354|Scarica playlist o canale
+355|Scarica playlist o canale…
+356|Scarica i selezionati
+357|Stato del download
+358|Scaricali
+359|Scarica tutto il file
+360|Finestre di download
+361|Scaricato
+362|File scaricati
+363|Scaricato, ma non è stato possibile rinominare il file (è aperto in un altro programma?).
+364|In download
+365|Download
+366|Download contemporanei
+367|Scarica file, video e torrent
+368|File doppi
+369|Effetto polvere quando togli i download e chiudi o riduci a icona le finestre di download
+371|Estensioni di Edge
+372|Non è stato possibile avviare Edge o Chrome su questo PC.
+373|Cifratura
+374|Cifratura
+375|Cifratura non riuscita.
+377|Inserisci
+378|Inserisci un'altra chiave
+379|Inserisci la chiave di licenza
+380|Inserisci la chiave di licenza…
+381|Inserisci la chiave di licenza ricevuta dopo l'acquisto di DDM.
+382|Inserisci l'indirizzo del proxy, oppure scegli un'altra impostazione del proxy.
+383|Inserisci la password.
+385|Errore
+386|Errore — non riuscito
+388|Ogni file scaricato
+389|Ogni link
+390|Tutto avviene sul tuo PC: i file non vengono mai caricati.
+391|Esci
+392|Esci da DDM
+393|Esci da DDM alla fine
+394|Esporta
+395|Esporta le impostazioni
+396|Esporta l'elenco
+397|Esporta…
+398|Estensioni separate da spazi. La cartella di ogni categoria viene creata dentro Download la prima volta che serve.
+399|Estrai
+400|Estrai gli archivi dopo il download (ZIP, 7z, RAR — in una cartella accanto all'archivio)
+401|Estrai qui
+402|Download più veloce
+403|Febbraio
+404|File
+405|Proprietà del file
+406|File già scaricato
+407|Elenco dei file pronto
+408|Nome del file
+409|Nome del file o parte del nome
+410|File o cartella da condividere
+411|Strumenti per i file
+412|Strumenti per i file…
+413|Tipi di file
+414|Tipi di file (per esempio: psd ai svg)
+415|Tipi di file da intercettare
+416|Tipi di file…
+417|File
+418|I file vengono smistati al suo interno in cartelle per categoria (Compressi, Documenti, Musica, Programmi, Video, Torrent).
+419|File in coda
+420|I file nella cassaforte sono cifrati (AES-256) e nascosti. Può aprirli solo DDM, e solo con la tua password: nessun altro programma e nessun altro utente di Windows può vederli. Se dimentichi la password, non c'è modo di recuperare i file.
+421|I file con nomi tipo crack, keygen e activator sono il nascondiglio preferito del malware.
+422|File…
+423|Trova
+424|Trova i file doppi
+425|Trova file
+426|Trova successivo
+427|Trova peer sulla mia rete locale
+428|Trova:
+429|Ricerca dei peer
+430|Ricerca del soggetto…
+431|Scopre quante connessioni danno la velocità migliore sulla tua rete, e le usa
+432|Trova…
+433|Finito
+434|Download finiti
+435|Completamento
+437|Componenti aggiuntivi di Firefox
+438|Firefox su Windows
+439|Prima i pezzi iniziali e finali di ogni file
+440|Prima i pezzi iniziali e finali di ogni file (anteprime)
+441|Cartella in cui viene salvato il file
+442|Cartelle per sito
+443|Cartella…
+444|Forza la chiusura dei processi
+445|Avvia comunque (ignora i limiti)
+446|Avanti
+448|Venerdì
+449|Da internet
+450|Posizione GPS, fotocamera, autore, date e tag da immagini, video, audio e file Office
+451|File compresso GZ
+452|Generale
+453|Ottieni l'estensione
+454|Recupero
+455|Recupero delle qualità…
+456|Recupero delle qualità del video…
+457|Recupero delle informazioni sul torrent…
+460|Grabber
+461|Grabber…
+462|Proxy HTTP
+463|Disconnetti il modem alla fine
+464|Ha
+465|Guida
+466|Ibernazione
+467|Iberna adesso
+468|Nascondi
+469|Nascondi le categorie
+470|Nascondi i dettagli
+471|Nascondi le schede
+472|Nascondi "
+473|Lo nasconde nell'area di notifica
+474|Alta
+475|Tieni premuto Alt mentre fai clic su un link per farlo scaricare al browser.
+476|Inizio
+477|Come
+478|Quanto piccolo?
+479|Ibrido v1 + v2
+480|MARCHIO INTERNET
+481|File con elenco di IP bloccati (.dat / .p2p)
+482|Immagine disco ISO
+483|Immagine disco ISO (Joliet)
+484|Immagine disco ISO (UDF)
+485|Presenta DDM come
+486|Importa
+487|Importa un elenco
+488|Importa le impostazioni
+489|Importato
+490|Importa…
+491|Indice
+492|Info hash
+493|Installa adesso
+494|ID di installazione
+495|ID di installazione copiato. Invialo insieme all'acquisto a admin@dedseec.com per ricevere la chiave.
+497|I suoi tipi di file, per esempio: psd ai svg
+498|Il nome nasconde la vera estensione con caratteri invisibili.
+499|Il nome nasconde la vera estensione dietro degli spazi.
+500|Il nome è rovesciato per nascondere cos'è davvero
+501|La sua firma è danneggiata.
+502|La sua finestra è nell'area di notifica con un'icona propria: doppio clic per riportarla, clic destro per mettere in pausa, fermare o annullare.
+503|Gennaio
+504|Unione
+505|Unione di video e audio…
+506|Luglio
+507|Giugno
+509|Tieni tutto
+510|Mantieni le cartelle
+511|Lascia com'è
+512|Continua a condividere (seeding) dopo la fine
+513|Continua a condividere dopo la fine
+514|Ricorda l'ultima scelta
+515|Genere
+516|Tipo di file
+517|CONTROLLO DEL LINK
+518|Compressione LZMA
+519|Lingua
+520|Ultimi 30 giorni
+521|Ultimi 7 giorni
+522|Ultimo video nuovo
+523|Ultimo tentativo
+524|Più tardi
+525|Lascia vuoto per tenerli dove sono stati scaricati.
+526|Durata
+527|Chiave di licenza
+528|Licenza…
+529|Utente con licenza
+530|Licenza a vita.
+531|Togli il limite di velocità quando nient'altro usa internet
+532|Chiaro
+533|Modalità chiara
+534|Limita la velocità di questo download
+535|Limitato
+536|Controllo del link e del sito
+537|Controllo del link
+538|Link di una playlist o di un canale YouTube, o di una pagina con molti video
+539|Link di cui guardare il contenuto (archivio, immagine disco, torrent o programma), oppure un file su questo PC
+540|Link
+541|Elenco degli argomenti
+542|Elenco dei file in corso…
+543|Gli stream DASH in diretta non si possono salvare.
+544|Blocca
+545|Utente:
+546|Registri
+547|Cerca in
+548|Guarda dentro
+549|Ricerca dei doppioni
+550|Ricerca dei peer
+551|Sembra falso
+552|Sembra falso: ha il nome di un film o di un brano musicale, ma il file più grande è un programma.
+553|Bassa
+554|Abbassa il bitrate di una canzone o di un podcast
+557|MEGA non ha dato un indirizzo di download. Riprova più tardi.
+558|MEGA non ha dato la dimensione del file. Riprova più tardi.
+559|File MEGA
+560|MEGA ha rimosso questo file.
+561|MEGA non è momentaneamente disponibile. DDM riproverà.
+562|MEGA continua a rifiutare il download. Premi Riprendi per riprovare più tardi.
+563|MEGA ha negato l'accesso a questo link.
+564|Secondo MEGA questo link non è valido. Copia di nuovo tutto il link.
+565|Il traffico gratuito di MEGA per la tua connessione è esaurito. Il tuo progresso è salvato: premi Riprendi più tardi (MEGA lo libera entro qualche ora) oppure cambia rete.
+566|Audio MP3
+567|Link magnet
+568|Link magnet copiato
+569|Coda principale dei download
+570|Creare un nuovo link segreto? I telefoni che usano il vecchio non potranno più connettersi finché non leggeranno il nuovo codice QR.
+571|Rendi un video molto più piccolo (H.264), con l'audio
+572|Creazione di una GIF
+573|Riduzione in corso
+574|Creazione della GIF
+575|Creazione del file video…
+576|Marzo
+577|Contrassegna i file scaricati come provenienti da internet, come fa il browser (SmartScreen, Visualizzazione protetta)
+578|Maiuscole/minuscole
+579|Solo la stringa intera
+580|Corrisponde allo SHA-256 del server: il file è esattamente quello pubblicato
+581|Peer massimi (0 = come nelle Opzioni)
+582|Peer massimi per torrent
+583|Maggio
+587|Microsoft Edge su Windows
+591|Riduci nell'area di notifica
+592|Lo riduce sulla barra delle applicazioni
+593|Cellulare
+594|Modificato
+595|Lunedì
+596|Sposta
+597|Sposta / rinomina
+598|Sposta / rinomina…
+599|Sposta giù
+600|Sposta le copie in più nel Cestino
+601|Sposta i torrent finiti in
+602|Sposta nella cassaforte
+603|Togli dalla cassaforte…
+604|Tira fuori…
+605|Sposta nella cassaforte privata
+606|Sposta nella coda
+607|Sposta nella cassaforte
+608|Sposta in…
+609|Sposta su
+610|Sposta…
+611|Estrazione in corso
+612|Spostamento…
+622|Musica
+623|Suono mio
+624|Nome
+625|Nome (dentro Download viene creata una cartella con questo nome)
+626|Nome della nuova categoria
+627|Nome della nuova coda
+629|Connessioni di rete
+630|Errore di rete: 
+631|Non intercettare mai su questi siti
+632|Nuova categoria
+633|Nuovo link
+634|Nuovo nome
+635|Nuova password (almeno 4 caratteri)
+636|Nuova coda
+637|No
+639|In questa pagina non è stato trovato nessun video scaricabile.
+640|Qui non ci sono ancora download
+641|Nessun limite
+642|In questa pagina non sono stati trovati link a video.
+643|Per questo torrent non c'è ancora un link magnet
+644|Nessun contrassegno
+645|Nessuna rete
+646|Nessuna connessione di rete trovata
+647|Nessun video nuovo.
+648|Al momento nessun peer è connesso.
+649|Nessun proxy
+650|Nessun suono
+651|In questa immagine non è stato trovato nessun soggetto.
+652|Nessun argomento trovato.
+653|Nessun tracker: i peer arrivano da DHT e scambio tra peer.
+654|Per questo download non si conosce nessun indirizzo video. Usa Aggiorna il link di download.
+655|In questa pagina non è stato trovato nessun video.
+656|In questa pagina non è stato trovato nessun video. Riproducilo nel browser e usa il pulsante Scarica questo video.
+657|Nessun segnale d'allarme
+658|Finora nessun segnale d'allarme (il file è ancora in esame)
+659|Nessun segnale d'allarme: il sito non è nuovo, non è segnalato per la diffusione di malware e non imita un nome conosciuto.\n
+660|Ancora nessuna. Incolla il link di una playlist o di un canale YouTube (oppure Attività → Scarica playlist o canale…) e spunta Iscriviti.
+661|Normale
+663|Non è un link a una cartella.
+664|Non attivato
+665|Non disponibile
+666|Non ancora contattato
+667|Non è nella cassaforte.
+668|Non adesso
+669|Non in esecuzione (parte col primo torrent).
+670|Non firmato: nessuno garantisce chi ha fatto questo programma.
+671|Non supportato
+672|Nota
+673|Qui non c'è ancora niente.
+674|Niente corrisponde là dentro.
+675|Niente del genere nella pagina.
+676|Niente di sospetto nell'elenco dei file. Spunta solo i file che vuoi.
+677|Niente da comprimere.
+678|Non verrebbe scaricato niente. Tenere almeno un file?
+679|Ancora niente.
+680|Novembre
+681|Numero di tentativi per ogni file se il download non riesce:
+683|Ottobre
+684|Spento
+685|Spento (Opzioni → Sicurezza)
+686|Su questo PC
+687|Una volta alle
+689|Download una tantum
+690|Scarica solo quando il portatile è collegato alla corrente
+691|Rallenta solo questo download; gli altri mantengono la loro velocità.
+692|Solo le pagine web (http / https) si possono salvare in PDF.
+693|Solo le pagine web si possono salvare in PDF.
+694|Apri
+695|Apri DDM
+696|Apri lo stesso
+697|Apri cartella
+698|Aprilo
+699|Apri la pagina del download
+700|Apri il file quando finisce
+701|Apri la cartella
+702|Alla fine apri questo file:
+703|Riapri la pagina
+704|Apri la porta sul router automaticamente (UPnP / NAT-PMP)
+705|Apri prima la cassaforte vera.
+706|Apri prima la cassaforte.
+707|Apri la cassaforte…
+708|Aperto da remoto
+709|Aperto — fai clic su "Aggiungi" lì
+710|Apertura
+711|Apertura del link MEGA…
+712|Apertura…
+713|Lo apre col programma di sempre.
+714|Apri…
+720|Opzioni
+721|Opzioni…
+722|Originale
+723|Altro
+724|Altro processore
+725|Memoria esaurita.
+726|I file PDF non sono supportati: le loro proprietà non si possono togliere senza lasciare una copia dentro il file.
+727|SOMMA DI CONTROLLO PUBBLICATA
+728|Comprimi una cartella in un file ZIP accanto a essa
+729|Pagina salvata in PDF
+731|Pezzi del file — si riempiono man mano che arrivano
+732|Password
+733|Password (facoltativa)
+734|I link MEGA protetti da password non sono supportati. Chiedi il link normale (con la sua chiave).
+735|Gli archivi protetti da password dentro un torrent sono un trucco comune per farti visitare un sito.
+736|Password:
+737|Incolla un indirizzo…
+738|Pausa
+739|Metti tutto in pausa
+740|Metti in pausa i download quando la batteria è sotto
+741|Metti prima in pausa il download, poi spostalo.
+742|In pausa
+743|Messa in pausa
+744|Picco
+745|Scambio tra peer (i peer si segnalano a vicenda altri peer)
+746|Peer
+747|Sincronizzazione periodica
+748|Telecomando dal telefono
+749|Il telecomando dal telefono è attivo
+750|Telecomando dal telefono…
+751|Immagine
+752|Immagini
+753|Immagini e privacy
+756|Dimensione dei pezzi
+757|Pezzi
+758|Riproduci
+759|Riproduci in DDM
+760|Riproduci nel browser
+761|Riproducilo
+762|Riproduci i suoni
+763|Riproduci durante il download
+764|Porta
+765|Porta per le connessioni in entrata
+766|Preparazione
+767|Precedente
+768|Stampa
+769|Stampa…
+770|Priorità
+771|Privacy
+772|Informativa sulla privacy
+773|Torrent privato (solo i suoi tracker: niente DHT, niente scambio tra peer)
+774|Cassaforte privata
+775|Cassaforte privata…
+776|Programma
+777|Programmi
+778|Solo programmi, archivi e documenti
+779|Avanzamento
+780|Proprietà
+781|Proxy
+782|Metti i download finiti direttamente nella cassaforte privata (cifrati, tolti dalla cartella)
+783|Qualità
+784|Qualità del nuovo file
+785|Coda
+786|In coda
+787|Code
+788|Archivio RAR 5
+789|Archivio RAR
+790|Casuale
+792|Lettura della cartella MEGA…
+793|Lettura dell'archivio…
+794|Lettura dei file…
+795|Lettura dell'elenco…
+796|Lettura della pagina…
+797|Lettura dell'immagine…
+798|Lettura dello stream…
+799|Lettura dell'indice…
+800|Rilettura della pagina del video…
+801|Lettura…
+802|Ricezione dei dati…
+803|Ricezione dell'audio…
+804|Registrazione della diretta…
+805|Riscarica
+806|Referer:
+807|Rifinitura dei bordi…
+808|Aggiorna il link di download
+809|Aggiorna il link di download…
+810|Registra DDM
+811|Registra DDM…
+812|Ricorda questo percorso
+813|Togli
+814|Togliere dall'elenco tutti i download finiti? I file restano sul PC.
+815|Togli ed elimina
+816|Togli ed elimina il file
+817|Togli ed elimina il file .torrent
+818|Togli ed elimina torrent + dati
+819|Togli ed elimina quello che è arrivato
+820|Togli lo sfondo
+821|Togli dall'elenco dei download
+822|Togli dalla coda
+823|Togli lo sfondo da un'immagine
+824|Togli i metadati
+825|Togli i metadati…
+826|Togli i selezionati
+827|Elimina la cassaforte esca
+828|Eliminare la cassaforte esca e tutto quello che contiene?
+829|Togli il torrent (tieni i file)
+830|Togli insieme al file (nel Cestino)
+831|Rimosso dall'antivirus
+832|Rimosso dall'antivirus
+833|Rimozione dei metadati
+834|Rimozione dei metadati…
+835|Rinomina
+836|Rinomina categoria
+837|Rinomina…
+838|Rinomina in corso
+839|Rinnova la licenza
+840|Ripara
+841|Sostituiscilo
+842|Obbligatoria (solo peer cifrati)
+843|Riserva sul disco tutto lo spazio quando parte un torrent
+844|Riavvia
+845|Ricomincia da capo
+846|Riavvia adesso
+847|Riprendi
+848|Riprendi tutto
+849|Ripresa: no
+850|Ripresa: sì
+851|Riprova da solo quando cade la connessione
+852|Fai clic destro su una pagina qualsiasi nel browser e scegli "Scarica tutti i link con DDM" per sceglierne i file.
+853|Esegui la prova
+854|Proxy SOCKS5
+855|Safari su Mac
+856|Safari su iPhone
+857|Link sicuro
+858|Come Windows
+859|Sabato
+860|Salva
+861|Salva con nome
+862|Salva in:
+863|Salva una copia…
+864|Salva tutto in
+865|Salva con nome… (qualsiasi cartella, qualsiasi nome)
+866|Salva i file in
+867|Salva i sottotitoli
+868|Salva la miniatura
+869|Salva i sottotitoli del video accanto a esso (.srt)
+870|Salva la miniatura del video accanto a esso (.jpg)
+871|Salva in
+872|Salva con un nome nuovo
+873|Salvato
+874|Salvato in PDF
+875|Salvato in
+876|Per salvare una pagina in PDF serve Microsoft Edge o Google Chrome su questo PC.
+877|Analizza i file scaricati con l'antivirus quando finiscono
+878|Cerca virus
+879|Analizzato dal tuo antivirus appena finisce
+880|Analizzato alla fine se può contenere codice dannoso
+881|Pianificazione
+882|Pianificato
+883|Pianificatore
+884|Pianificatore…
+885|Cerca
+886|Evidenziazione della ricerca attiva
+887|Cerca dentro…
+888|Sicurezza
+889|Sicurezza…
+890|Guarda e comanda i tuoi download dal telefono, sulla stessa rete Wi-Fi di questo PC.
+891|In seeding
+892|Seed
+893|Seed / peer
+894|Seleziona tutto
+895|Deseleziona tutto
+896|Settembre
+898|Imposta una password esca…
+899|Prepara prima la cassaforte privata (Strumenti → Cassaforte privata).
+900|Prepara prima la cassaforte privata: scegli una password.
+901|Prepara la cassaforte
+902|Prepara la tua cassaforte privata
+903|Impostazioni
+904|Impostazioni importate.
+905|Impostazioni salvate.
+906|Condividi (seed)
+907|Condiviso
+908|In condivisione (seeding)
+910|Mostra
+911|Mostra "Informazioni sul file" per i nuovi download
+912|Mostra "Download completato" quando un download finisce
+913|Mostra "Download completato" alla fine
+914|Mostra le categorie
+915|Mostra i dettagli
+916|Mostra nella cartella
+917|Mostralo
+918|Puoi rimostrarlo in Opzioni → Generale
+919|Mostra l'avanzamento
+920|Mostra la finestra di avanzamento
+921|Mostra le schede
+922|Mostra il pulsante "Scarica questo video" sui video nel browser
+923|Mostra la scheda "Sicurezza" (controllo del link, SHA-256 dal vivo, antivirus)
+924|Mostra la scheda "Limite di velocità"
+925|Mostra la scheda "Alla fine"
+926|Mostra la finestra di avanzamento quando parte un download
+927|Avvisa quando il limite è raggiunto
+928|Arresta
+929|Arresta adesso
+930|Spegni il computer alla fine
+931|Nome del sito / Link di download / Pagina web di origine / Referer
+932|Dimensione
+933|Dimensione:
+934|Sospendi
+935|Sospendi adesso
+936|Audio più piccolo
+937|Audio più piccolo…
+938|Più piccolo
+939|Alcuni operatori internet consentono solo una certa quantità di dati per periodo. DDM mette in pausa i download quando il limite è raggiunto e li riprende quando torna possibile.
+940|Smista in cartelle per categoria (Video, Musica, Documenti…)
+941|Audio
+942|Solo audio
+943|Solo audio (MP3)
+944|Suoni
+945|I suoni possono arrivare a 10 MB (pochi secondi bastano e avanzano).
+946|Origine
+947|Velocità
+948|Limite di velocità (tutti i download)
+949|Limite di velocità del download: il Limite di velocità della finestra di download.
+950|Limite di velocità: spento
+951|Limite di velocità
+952|Velocità adesso
+953|Prova di velocità
+954|Avvia
+955|Avvia DDM con Windows (nell'area di notifica)
+956|Avvia il download
+957|Inizio e durata in secondi (per esempio 0:12 4)
+958|Ricominciare il conteggio da zero?
+959|Avvia il download alle
+960|Avvia il download all'avvio di DDM
+961|Avvia adesso
+962|Avvia la coda
+963|Inizia a condividerlo in DDM appena è pronto
+964|Avvia prima il torrent (o condividilo); poi DDM controlla ogni pezzo sul disco.
+965|Avvia il torrent per vedere i suoi tracker al lavoro.
+966|Avvia il torrent per vedere a chi è collegato.
+967|Avvio…
+968|Parte quando arrivano i dati
+969|Stato
+970|Statistiche
+971|Statistiche…
+972|Stato
+973|Stato:
+974|Ferma
+975|Ferma il download alle
+976|Ferma la coda
+977|Smetti di condividere
+978|Smetti di condividere (seeding)
+979|Smetti di condividere dopo (minuti, 0 = mai)
+980|Smetti di condividere dopo tot minuti (vuoto = come nelle Opzioni)
+981|Smetti di condividere al rapporto (0 = mai)
+982|Smetti di condividere al rapporto (vuoto = come nelle Opzioni)
+983|Fermato
+984|Arresto…
+985|Iscritto
+986|Iscrizione
+987|Iscrizioni
+988|Iscrizioni…
+989|Lingue dei sottotitoli (en, es, … oppure all)
+990|Domenica
+991|Super-seeding (solo quando sei il primo a condividerlo)
+992|Supportato
+993|Coda di sincronizzazione
+994|Archivio TAR
+995|Tag (titolo, artista, album, commenti, copertina), capitoli e nome del codificatore sono stati tolti.
+996|Tag (titolo, commenti, data di creazione, luogo, dispositivo), capitoli e nome del codificatore sono stati tolti.
+997|Intercetta i download dai miei browser
+998|Attività
+999|Prova la connessione
+1000|Prova in corso…
+1001|Non sembra una somma di controllo. Dovrebbe avere 8, 32, 40, 64, 96 o 128 lettere e cifre (0-9, a-f).
+1002|Quel file non si può usare.
+1003|Quel file non è più nella cassaforte.
+1004|Non è un link né un file che DDM possa aprire.
+1005|Quell'elenco è vecchio: premi di nuovo il pulsante.
+1006|Non è stato possibile scaricare il file .torrent.
+1007|Non è stato possibile salvare il file .torrent.
+1008|Non è stato possibile leggere il manifest DASH.
+1009|Il manifest DASH non ha contenuti.
+1010|Nel manifest DASH non c'è niente che DDM possa salvare (potrebbe essere protetto).
+1011|L'archivio RAR è danneggiato.
+1012|L'indice dello ZIP è danneggiato.
+1013|L'indice ZIP64 è danneggiato.
+1014|L'antivirus che usa Windows
+1015|L'antivirus trova una minaccia
+1016|La rimozione dello sfondo non è andata a termine.
+1017|In questa copia di DDM manca la rimozione dello sfondo. Reinstalla DDM.
+1018|Il file per la rimozione dello sfondo è danneggiato.
+1019|Il browser non è riuscito a stampare questa pagina.
+1020|Il pulsante di chiusura (X) lascia DDM in esecuzione nell'area di notifica
+1021|La connessione si è chiusa troppo presto.
+1022|La connessione col server del video si è persa.
+1023|La connessione si è persa.
+1024|La password attuale è sbagliata.
+1025|Di nuovo la password esca
+1026|La password esca è impostata. Blocca la cassaforte e aprila con la password esca per metterci dentro file innocui.
+1027|La password esca deve essere diversa da quella vera.
+1028|La cassaforte esca è stata eliminata.
+1029|Il disco è pieno.
+1030|Le proprietà del documento (autore, azienda, ultimo salvataggio, date, titolo, tag, campi personalizzati) sono state tolte.
+1031|Il download continua
+1032|L'elenco dei download è stato salvato.
+1033|Il download è stato interrotto.
+1034|I dati scaricati vanno nel Cestino e il download riparte dallo 0%.
+1035|I file scaricati vanno nel Cestino. Il torrent resta nell'elenco, in pausa allo 0%: avvialo per scaricare di nuovo.
+1036|Il programma di installazione scaricato non corrisponde alle informazioni di aggiornamento. Non è stato eseguito.
+1037|Il programma di installazione scaricato non è firmato da DedSec. Non è stato eseguito: scarica DDM dalla sua pagina ufficiale.
+1038|La fine deve venire dopo l'inizio.
+1039|Il file è arrivato danneggiato (controllo di integrità di MEGA fallito). Eliminalo e scaricalo di nuovo.
+1040|Il file sul server è cambiato: avvialo di nuovo.
+1041|Il file finisce troppo presto.
+1042|Il file è danneggiato.
+1043|Il file è troppo grande per questo strumento (al massimo 512 MB).
+1044|Il file è troppo grande per mostrarlo qui.
+1045|Il file non è più sul disco.
+1046|Il file non c'è più.
+1047|L'elenco dei file arriva con le informazioni del torrent (a un link magnet servono prima i peer).
+1048|L'elenco dei file di questo archivio 7z è protetto da password.
+1049|L'elenco dei file di questo archivio RAR è protetto da password.
+1050|Il file sul server è cambiato mentre X-Ray lo leggeva. Riprova.
+1051|Il file o la cartella non ci sono.
+1052|La cartella è vuota.
+1053|La chiave in questo link di cartella MEGA è sbagliata, oppure la cartella è vuota.
+1054|La chiave in questo link MEGA è sbagliata. Copia di nuovo tutto il link.
+1055|Il link è scaduto o il file è stato spostato. Usa Aggiorna il link di download.
+1056|Il link è un semplice indirizzo IP, non un sito con un nome.
+1057|Di nuovo la nuova password
+1058|La pagina non ha un'immagine per questo video.
+1059|La pagina da cui arriva è segnalata per la diffusione di malware (URLhaus).
+1060|La pagina ci ha messo troppo a caricarsi. Riprova quando ha finito di caricare.
+1061|La password è stata cambiata.
+1062|La porta deve essere un numero da 1024 a 65535.
+1063|La cassaforte privata è bloccata
+1064|Lo stesso file con nomi diversi: guardali e libera spazio
+1065|Di nuovo la stessa password
+1066|L'analisi parte in sottofondo appena un file viene salvato, prima che tu lo apra. Un file con una minaccia viene segnato in rosso nell'elenco e ricevi un messaggio; se il tuo antivirus lo rimuove, DDM te lo dice.
+1067|Solo la categoria selezionata
+1068|Il server non l'ha pubblicata
+1069|Il server continua a inviare dati diversi per lo stesso file. Ricomincialo da capo.
+1070|Il server ha rifiutato di riprendere questo file.
+1071|Il server ha inviato la parte sbagliata del file.
+1072|Il server ha smesso di rispondere.
+1073|Il server ha smesso di inviare pezzi del file, così X-Ray non può continuare. Scarica tutto il file.
+1074|Il sito ha rifiutato (forse serve l'accesso). Riproduci il video nel browser e usa il pulsante Scarica questo video.
+1075|Il certificato di sicurezza del sito non è affidabile.
+1076|L'audio di un video, o qualsiasi audio, in MP3
+1077|Lo stream non ha pezzi.
+1078|Nello stream non c'è niente da scaricare.
+1079|Lo stream non elenca nessuna qualità.
+1080|Il soggetto ritagliato su sfondo trasparente (PNG), calcolato sul tuo PC: non viene caricato niente
+1081|Il server di prova non è raggiungibile. Controlla la connessione a internet.
+1082|Il motore torrent non è partito (un altro programma potrebbe usare la sua porta di rete). Riavvia DDM e riprova.
+1083|Il motore torrent non è partito (guarda il registro).
+1084|Il motore torrent non è partito.
+1085|Il torrent si è fermato all'improvviso. Premi Riprendi per continuare.
+1086|Il torrent è stato tolto.
+1087|Le due nuove password sono diverse.
+1088|Le due password sono diverse.
+1089|Le informazioni di aggiornamento non sono disponibili al momento.
+1090|Le informazioni di aggiornamento non sono valide.
+1091|Il link di aggiornamento deve essere https.
+1092|La cassaforte non si può aprire con questo account di Windows.
+1093|La cassaforte non si può leggere.
+1094|La cassaforte è vuota. Premi Aggiungi file… oppure trascina qui dei file.
+1095|La cassaforte è bloccata.
+1096|Non è stato possibile unire video e audio.
+1097|Il video non si trova più nella sua pagina.
+1098|Non è stato possibile mettere insieme il video.
+1099|Manca il componente che unisce i video. Reinstalla DDM.
+1100|L'indirizzo del video è scaduto. Riapri la pagina del video (Aggiorna il link di download).
+1101|La pagina web da cui è stato ottenuto questo file:
+1102|In quella cartella non ci sono file.
+1103|Esiste già una categoria con quel nome (oppure il nome non si può usare).
+1104|Questo archivio 7z è incompleto o danneggiato.
+1105|Questo archivio 7z tiene il suo elenco in un modo che X-Ray non sa leggere. Scarica tutto il file.
+1106|L'elenco di questo archivio 7z è danneggiato.
+1107|Questo file CAB è danneggiato.
+1108|Non è stato possibile aprire questo file di elenco DDM.
+1109|Questo file di elenco DDM è corrotto, è stato modificato o non viene da DDM.
+1110|Questa cartella MEGA è vuota.
+1111|Questo link MEGA non ha la chiave (la parte dopo #). Chiedi il link completo, chiave compresa.
+1112|Questo link MEGA non è completo. Copia di nuovo tutto il link.
+1113|Questo PC al momento non è collegato a una rete.
+1114|Questo video TikTok è privato, è stato rimosso o richiede l'accesso.
+1115|Questo file WAV non contiene audio.
+1116|Questo file WAV ha impostazioni insolite e non si può usare.
+1117|Questo file WAV è compresso in un modo che il lettore audio di Windows potrebbe non riprodurre. Usa un WAV non compresso (PCM).
+1118|Questo file WAV è danneggiato (una sua parte va oltre la fine).
+1119|Questo file WAV è danneggiato.
+1120|Questo indirizzo YouTube non è un singolo video.
+1121|Questo documento è danneggiato (non è un file Office valido).
+1123|Questo file non è un elenco di download DDM.
+1124|Questo file non è più nella cartella condivisa.
+1125|Questo file non è più su MEGA (rimosso, oppure il link è sbagliato).
+1126|Questo è un link a una cartella, non a un file.
+1127|È una diretta che si riproduce solo nel lettore del sito.
+1128|È uno dei mix infiniti di YouTube, non una playlist.
+1129|Questo non è un manifest DASH.
+1130|Questo non è un file di elenco DDM.
+1131|Questo non è un file di impostazioni DDM.
+1132|Questo non è un file GZ.
+1133|Questo non è un file audio WAV.
+1134|Questo non è un programma Windows.
+1135|Questo non è un file ZIP completo (manca il suo indice).
+1136|Questa non è un'immagine disco che X-Ray conosca.
+1137|Questa non è una playlist né un canale.
+1138|Questo non è uno stream video.
+1139|Questo non è un indirizzo web.
+1140|Questo elemento non è più nella cartella condivisa.
+1141|Questa chiave non è valida su questo PC. Controlla di aver copiato tutta la chiave e che sia stata creata per questo ID di installazione.
+1142|Questo tipo di download non è supportato.
+1143|Questo link apre una pagina web, non un file.
+1144|In questo elenco non ci sono video che DDM possa scaricare (potrebbero essere privati o riservati ai membri).
+1145|Questa diretta non è ancora cominciata.
+1146|Questo link magnet non è valido.
+1147|Serve un processore con SSE2 (qualsiasi PC degli ultimi 20 anni).
+1148|Questa immagine non si può mostrare qui.
+1149|Questa immagine è troppo grande (più di 60 megapixel).
+1150|Questa qualità non viene più offerta.
+1151|Questo server non consente di leggere parti del file, così X-Ray non può guardarci dentro. Puoi comunque scaricarlo normalmente.
+1152|Questo sito non offre sottotitoli per i suoi video.
+1153|Questo sito è segnalato per la diffusione di malware (URLhaus).
+1154|Questo file torrent è danneggiato.
+1155|Questo file torrent è troppo grande.
+1156|L'elenco dei file di questo torrent non si conosce ancora: arriva quando il torrent parte e trova altri che lo condividono.
+1157|Questo file di cassaforte è danneggiato.
+1158|Questo file di cassaforte è stato modificato o danneggiato; non si può aprire.
+1159|Questo video non ha un indirizzo che DDM possa leggere.
+1160|Questo video non ha sottotitoli in nessuna lingua.
+1161|Questo video ha limiti di età: YouTube richiede l'accesso.
+1162|Questo video è riservato ai membri del canale.
+1163|Questo video è privato.
+1164|Questo video è protetto (DRM): si può riprodurre solo nel lettore del sito.
+1165|Questo video richiede l'accesso. Accedi al sito dal browser e usa lì il pulsante Scarica questo video.
+1166|Minaccia trovata
+1167|Minaccia trovata!
+1168|Minaccia rimossa
+1169|Giovedì
+1170|Spunta tutti quelli mostrati
+1171|Spunta almeno un posto in cui cercare.
+1172|Spunta cosa scaricare. Fai clic su una riga per spuntarla; Maiusc+clic spunta tutto quello in mezzo.
+1173|Ora
+1174|Tempo rimasto
+1175|Oggi
+1177|Durata
+1178|Strumenti
+1179|Siti principali
+1181|Porta Tor (9150 Tor Browser, 9050 servizio)
+1182|Torrent
+1183|Dettagli del torrent…
+1185|Torrent
+1186|Torrent contemporanei
+1187|I torrent non usano un link di download: DDM trova da solo chi condivide il file.
+1188|Tracker
+1189|Indirizzi di tracker da aggiungere, uno per riga
+1190|Tracker
+1191|Tracker (uno per riga; una riga vuota apre un gruppo di riserva)
+1192|Tracker aggiunti a ogni nuovo torrent
+1193|Velocità di trasferimento
+1194|Prova finita — inserisci una chiave di licenza per continuare a scaricare
+1195|Prova a scrivere fuori dalla sua cartella
+1196|Taglia
+1197|Taglia…
+1198|Riprova
+1199|Tentativo
+1200|Martedì
+1201|Attivalo, poi inquadra il codice con la fotocamera del telefono.\n\nPuò entrare solo chi ha il codice (o il suo link): il link contiene una chiave segreta. Funziona solo sulla tua rete di casa; niente passa per internet.
+1202|Spegni il computer alla fine
+1203|Disattivato in DDM (Opzioni → Browser).
+1204|Tipo
+1205|Scrivi gli indirizzi dei tracker (tipo udp://tracker.example.org:1337/announce), uno per riga.
+1206|Tipo:
+1208|Annulla
+1209|Risposta inattesa da MEGA.
+1210|Non finiti
+1211|Download non finiti
+1212|Sconosciuto
+1213|Dimensione sconosciuta
+1214|Sblocca
+1215|Disiscriviti
+1216|Togli tutte le spunte
+1217|Su
+1218|Aggiornamento
+1219|Aggiorna DDM da solo (le nuove versioni si installano in silenzio quando non si scarica niente)
+1220|Aggiorna adesso
+1221|Aggiornamento pronto
+1222|Limite di invio (KB/s, 0 = nessuno)
+1223|Limite di invio (KB/s, 0 = illimitato)
+1224|Usa prima DDM
+1225|Usa le impostazioni proxy di Windows
+1226|Usa insieme tutte le connessioni di rete (Wi-Fi + Ethernet + hotspot)
+1227|Usa almeno 4 caratteri.
+1228|Usalo
+1229|Usato per i link che incolli, che aggiungi con Aggiungi URL o che copi. I download che arrivano dal browser mantengono quello del browser. Alcuni siti danno file diversi (o nessun file) a telefoni, altri browser o programmi di download.
+1230|User agent
+1231|User agent (download che aggiungi tu)
+1232|Nome utente (facoltativo)
+1233|Verifica la somma di controllo
+1234|Verifica la somma di controllo…
+1235|Video
+1236|Video e audio
+1238|Qualità del video
+1239|Da video a GIF
+1240|Da video a GIF…
+1241|Video
+1242|Video in questa pagina
+1244|Visualizza
+1247|In attesa
+1248|In attesa del caricabatterie
+1249|In attesa del nuovo link di download
+1250|In attesa in coda
+1251|Tieni d'occhio gli appunti: i link a file, magnet e MEGA copiati aprono la finestra di download
+1252|Pagina web
+1253|Pagine web
+1254|Web seed (facoltativo: indirizzi web che hanno gli stessi file)
+1255|Sito
+1256|Mercoledì
+1257|Cosa ha scoperto DDM su questo link e su questo file
+1258|Cosa ha annotato DDM lavorando (utile se qualcosa va storto)
+1259|Cosa analizzare
+1260|Quando è impostato un proxy (Connessione), anche i peer ci passano attraverso
+1261|Alla fine
+1262|Quale gestore di download?
+1263|Durante il download
+1264|Chi l'ha firmato viene controllato quando è sul tuo PC.
+1266|Pacchetto Windows Installer (MSI)
+1267|Windows non può riprodurre questo file qui. Usa Riproduci nel browser.
+1268|Windows non può riprodurre questo formato qui. Usa Riproduci nel browser.
+1269|Windows non riesce a leggere questa immagine (JPEG, PNG, BMP, GIF o TIFF).
+1270|Windows non riesce a leggere questa immagine.
+1271|Windows non può salvare immagini PNG.
+1272|Windows non può salvare questo tipo di immagine.
+1273|Libreria di Windows (DLL)
+1274|Il Windows di questo PC non ha un codificatore video H.264 (le edizioni Windows N richiedono il Media Feature Pack di Microsoft).
+1275|Programma Windows
+1276|Collegamento di Windows
+1277|Su questo PC mancano i componenti multimediali di Windows (Windows N richiede il Media Feature Pack di Microsoft). Usa Riproduci nel browser.
+1278|Suono di Windows
+1279|Con il componente aggiuntivo, DDM intercetta i download e mostra "Scarica questo video" sui video. Basta un clic nello store del browser.
+1280|Calcolato alla fine
+1281|Lavoro in corso…
+1282|Scrivilo così: 0:12 4 (inizio, poi durata).
+1283|Scrivilo così: 1:20-2:45 (inizio-fine).
+1284|Password sbagliata.
+1285|Password sbagliata. La cassaforte resta bloccata per un po'.
+1286|X-Ray (guarda dentro)…
+1287|Esamina un link o un file con X-Ray
+1288|X-Ray non riesce a estrarlo
+1289|X-Ray non è riuscito a connettersi.
+1290|X-Ray non è riuscito a scaricare quella parte.
+1291|X-Ray non è riuscito a guardare dentro.
+1292|X-Ray non è riuscito a leggere quella parte del file.
+1293|X-Ray non è riuscito a leggere le cartelle di questa immagine disco.
+1294|X-Ray non sa come guardare dentro questo file.
+1295|X-Ray: fatto
+1296|X-Ray…
+1300|Sì
+1301|Sì (Windows la controlla prima di eseguirla)
+1302|Hai prima 60 secondi per annullare.
+1303|YouTube ha risposto riguardo a un altro video.
+1304|YouTube ha chiesto di confermare che non sei un bot. Assicurati di aver effettuato l'accesso a YouTube in questo browser, poi riproduci di nuovo il video.
+1305|Non è stato possibile leggere YouTube.
+1306|Non è stato possibile leggere YouTube. Riprova tra un momento.
+1307|YouTube non ha fornito stream semplici per questo video.
+1308|YouTube non ha dato questa diretta a DDM. Riprova quando sarà finita.
+1309|YouTube non ha fornito questo video.
+1310|Secondo YouTube questo elenco non esiste.
+1311|Non è stato possibile leggere la risposta di YouTube.
+1312|Non è stato possibile leggere la pagina di YouTube (potrebbe essere privata).
+1313|Non è stato possibile leggere lo stream di YouTube.
+1314|La tua prova di 30 giorni è finita. Inserisci la chiave di licenza per sbloccare tutte le funzioni, oppure acquista una licenza sul sito di DDM: si sblocca subito. DDM non si può usare finché non viene attivato.
+1315|La tua licenza DDM scade oggi
+1316|La tua licenza DDM è finita. Rinnovala (o acquistane una nuova) sul sito di DDM, poi inserisci la nuova chiave. DDM resta bloccato finché non viene inserita una licenza valida.
+1317|La data e l'ora del PC sono precedenti all'ultima volta che hai usato DDM. Imposta data e ora corrette (oppure collegati a internet), poi premi Riprova.
+1318|Il tuo elenco dei download
+1319|La chiave è legata a questo PC: invia l'ID di installazione insieme all'acquisto (admin@dedseec.com).
+1320|La licenza sta per scadere. Rinnovala per continuare a usare DDM: una volta scaduta, DDM resta bloccato finché non inserisci una nuova chiave.
+1321|User agent personalizzato
+1322|Personalizzato…
+1323|Archivio ZIP
+1324|Archivio ZIP (ZIP64)
+1325|ZIP, TAR, TAR.GZ, GZ e ISO, in una cartella accanto all'archivio
+1326|Compressione Zstandard
+1327|un link, non un file
+1329|qualsiasi lingua
+1332|a cura di DedSec Cyber Security Research Institute · admin@dedseec.com
+1333|cambiato sul server
+1334|compresso (7z)
+1335|compresso (CAB)
+1336|compresso (GZ)
+1337|compresso (RAR)
+1338|non è stato possibile scaricarlo
+1339|non è stato possibile scrivere sul disco
+1340|creare il file
+1347|il file va
+1348|file alla volta
+1349|i file vanno
+1351|andare in sospensione
+1354|non è supportato
+1355|il suo file .torrent
+1356|la sua somma di controllo non corrisponde (danneggiato sul server)
+1357|i suoi dati finiscono troppo presto
+1358|i suoi dati sono danneggiati
+1359|i suoi file scaricati e il suo file .torrent
+1360|continua a rifiutare
+1363|link magnet
+1365|file multimediali
+1367|senza TLS
+1368|non è un file
+1370|non aperta sul router
+1371|ancora niente scaricato
+1372|immagini e documenti
+1373|programma di script
+1374|spegnersi
+1376|dimensione non ancora nota
+1377|dimensione sconosciuta
+1378|solo audio · convertito sul tuo PC
+1379|solo audio · qualità originale
+1380|diviso in più parti
+1381|salvato in modo insolito
+1382|stream · audio
+1383|stream · video + audio
+1385|qui l'archivio è danneggiato
+1386|la pagina del video non ha risposto.
+1387|questo elenco
+1392|troppi tentativi
+1393|file torrent
+1394|torrent: il motore non è partito: 
+1396|compressione insolita
+1398|video + audio
+1399|pagina web
+1401|il tuo antivirus
+1403|µTP (più gentile con la tua connessione mentre girano i torrent)
+1404|\n\nAltre reti di questo PC: {1}
+1405|\n\n{1} scaricato nel Cestino (da lì puoi recuperarlo).
+1406|\n\n{1} scaricati nel Cestino (da lì puoi recuperarli).
+1407|\n\nNovità:\n{1}
+1408|\n• {1} — {2} copie, {3} ciascuna
+1409|\n• …e altri {1}
+1410|\n• …e altri {1}.
+1411| (certificato di {1})
+1412| (il server ha risposto {1})
+1413| e altri {1} file
+1414| fino alle {1}
+1415| · DHT {1} nodi
+1416| · creato {1}
+1417| · letto in {1} ({2})
+1418| · condivide {1}
+1419| · ci ha messo {1}
+1420| · fino alle {1}
+1421| · torrent intero {1}
+1422| · {1} / {2} nello sciame
+1423| · {1} rimasti
+1424| · {1} in coda
+1425| · {1} in corso, {2} in condivisione
+1426| · {1} fps
+1427|I siti .{1} vengono spesso usati per truffe e malware.
+1428|Un .tar.gz mostra i suoi file solo una volta spacchettato per intero (è compresso in un pezzo unico). Dimensione mostrata: il .tar interno{1}
+1429|Un programma tra {1}
+1430|Un programma travestito da .{1}
+1431|Informazioni su {1}
+1432|Aggiungi a {1}
+1433|Aggiungere {1} file alla cassaforte privata?
+1434|Aggiungere {1} alla cassaforte privata?
+1435|{1} di base
+1436|Batteria sotto il {1}%
+1437|Migliore: {1}.
+1438|Build {1}
+1439|Fotocamera, posizione GPS, date, software, commenti e altri dettagli nascosti sono stati tolti ({1} parte).
+1440|Fotocamera, posizione GPS, date, software, commenti e altri dettagli nascosti sono stati tolti ({1} parti).
+1441|Categoria aggiunta: {1}
+1442|Controllato da {1}: nessuna minaccia trovata.
+1443|Finora controllati {1}
+1444|Controllo dei file… {1}%
+1445|La somma di controllo ({1}) corrisponde: il file è arrivato integro.
+1446|Confronto con {1}…
+1447|Compressione di {1}
+1448|Connessioni: {1} in tutto
+1450|Conversione di {1}
+1451|Non è stato possibile creare il file in {1}.
+1452|Non è stato possibile creare {1}.
+1453|Non è stato possibile cifrare {1} (il disco è pieno?).
+1454|Non è stato possibile aprire {1} (è aperto in un altro programma?).
+1455|Non è stato possibile aprire {1}.
+1456|Non è stato possibile comprimere {1}.
+1457|Non è stato possibile salvare {1} (il disco è pieno?).
+1458|Non è stato possibile salvare {1}.
+1459|Non è stato possibile avviare {1}.
+1460|Non è stato possibile scrivere il file (errore {1}).
+1461|Non è stato possibile scrivere in {1}.
+1462|Taglio di {1}
+1463|DDM non può creare la cartella {1}.
+1464|DDM non può usare la cartella {1}.
+1465|DDM controlla questo elenco ogni poche ore e scarica da solo i suoi nuovi video ({1}).\n\nStrumenti → Iscrizioni mostra e annulla le tue iscrizioni.
+1466|DDM controlla {1} ogni poche ore e scarica da solo i nuovi video ({2}).\n\nStrumenti → Iscrizioni mostra e annulla le tue iscrizioni.
+1467|DDM non è riuscito a leggere {1}.
+1468|DDM non è riuscito a salvare il PDF in {1}.
+1469|DDM non sa da quale pagina arrivi questo file. Apri quella pagina nel browser e fai clic sul link di download del file: DDM lo riconosce come questo download e riprende da {1}.
+1470|DDM ha scaricato {1} MB nelle ultime {2} ore. I download riprendono quando il limite lo consente.
+1471|DDM ha trovato segnali che questo file potrebbe danneggiare il tuo PC:\n\n{1}\nScaricalo solo se ti fidi della provenienza.
+1472|La licenza DDM scade tra {1} giorno
+1473|La licenza DDM scade tra {1} giorni
+1474|Adesso DDM prende i download dai tuoi browser e apre i link magnet.\n\nManca un passaggio: i browser lasciano prendere un download a un solo componente aggiuntivo. In ogni browser, disattiva il componente di {1} perché non prenda il file prima di DDM (DDM può aprirti la pagina dei componenti del browser).
+1475|DDM ha aperto nel browser la pagina da cui arriva questo file. Fai clic lì sul link di download del file (accedi o risolvi il controllo se il sito lo chiede). DDM lo riconosce come questo download, prende il nuovo link e riprende da {1}: non si perde niente di già scaricato.
+1476|Prova di DDM — {1} giorno rimasto
+1477|Prova di DDM — {1} giorni rimasti
+1479|DDM — {1} in download · {2}
+1480|Danneggiato: la sua somma di controllo {1} non corrisponde. Riscaricalo.
+1481|Eliminare la categoria {1}?\n\nI suoi download e i suoi file restano dove sono; tornano a comparire nelle categorie predefinite.
+1482|Eliminare la coda "{1}"? I suoi download restano nell'elenco.
+1483|Eliminare {1} dalla cassaforte per sempre? Non si potrà recuperare.
+1484|Programma travestito: {1}
+1485|Fatto: {1}
+1486|Giù {1} · Su {2}
+1487|Scarica {1}
+1488|Scarica {1} file ({2})
+1489|Scarica {1} file ({2})
+1490|Scaricare {1} elementi? DDM ne esegue alcuni alla volta (Opzioni → Connessione → Download contemporanei).
+1491|Scarica {1} video
+1492|Download {1}%
+1493|Errore — {1}
+1494|Errore: {1}
+1495|Estrazione di {1}
+1496|Tipi di file di {1}
+1497|Trovati {1} di {2}
+1502|Nascondi la scheda "{1}"
+1504|ID di installazione: {1}
+1505|È un programma che finge di essere .{1} ({2}).
+1506|Si chiama .{1} ma in realtà è un programma Windows.
+1507|Si chiama .{1} ma in realtà è un collegamento di Windows.
+1508|Si chiama .{1} ma in realtà è un programma di script.
+1509|Si chiama .{1} ma in realtà è un documento Office o un programma di installazione.
+1510|Tieni {1}
+1511|Licenza a {1} · a vita
+1512|Licenza a {1}. {2} Grazie per aver acquistato DDM.
+1513|Errore MEGA {1}. DDM riproverà.
+1514|MEGA è occupato (errore {1}).
+1515|{1} creato — DDM lo sta condividendo (Torrent → In seeding).
+1516|{1} creato.
+1517|Riduzione di {1}
+1518|Spostato in {1}
+1519|Spostamento di {1}…
+1520|Nuovo indirizzo per {1}
+1521|I nuovi download di {1} vanno in {2}
+1522|Nessun doppione in {1}.
+1523|Niente corrisponde a "{1}"
+1524|Niente corrisponde a "{1}".
+1525|Niente di sospetto dentro. Vengono scaricati solo i file che spunti{1}
+1526|Adesso: {1}
+1527|Un indirizzo di tracker per riga. {1}
+1528|Online adesso: {1}
+1529|Apertura di {1}
+1530|Compressione di {1}
+1531|Compressione di {1}…
+1532|In pausa al {1}%
+1533|Riproduci — {1}
+1534|Porta {1}
+1535|La porta {1} non si può usare ({2})
+1536|La porta {1} è usata da un altro programma.
+1537|Lettura delle cartelle… {1}
+1538|Lettura dei file… {1}%
+1539|Lettura dell'elenco… {1}
+1540|Lettura dell'elenco… {1} video
+1541|Rilettura della pagina del video per {1}…
+1542|Ricezione dei dati · {1} seed · {2} peer
+1543|Ricezione dei dati · {1} seed · {2} peer
+1544|Ricezione dei dati · {1} seed · {2} peer
+1545|Ricezione dei dati · {1} seed · {2} peer
+1547|Togliere da {1} tutto ciò che dice dove, quando, da chi e con cosa è stato fatto (fotocamera, posizione GPS, date, autore, software, commenti, tag)?\n\nL'immagine, l'audio o il testo restano esattamente come sono. L'originale va nel Cestino.
+1548|Togliere {1} dall'elenco dei download?{2}
+1549|Togliere {1} dall'elenco e mandare il suo file .torrent nel Cestino?
+1550|Togliere {1} dall'elenco e mandare nel Cestino i suoi file scaricati e il suo file .torrent?
+1551|Tolto {1}
+1552|Tolti {1} e il file .torrent
+1553|Rimozione dei metadati da {1}
+1554|Rimozione dello sfondo di {1}
+1555|Come Windows ({1})
+1556|{1} (sfondo trasparente) salvato in {2} s.
+1557|Salvato {1} ({2}).
+1558|Salvato {1}: {2} → {3}.
+1559|Inquadra il codice con la fotocamera del telefono (il telefono deve essere sulla stessa rete Wi-Fi), oppure aprici sopra questo link:\n\n{1}\n\nAggiungi link, metti in pausa, riprendi, ferma o togli i download e segui il loro avanzamento.\n\nSe Windows chiede se DDM può usare la tua rete, consenti le reti private.
+1560|Analizzato da {1}: nessuna minaccia trovata.
+1561|Analisi con {1}…
+1562|Pianificato · {1}%
+1563|Mostra: {1}
+1564|Firmato da {1}.
+1565|Firmato da {1}. Windows controlla la firma per intero quando il file è sul tuo PC.
+1566|Limite di velocità: {1}
+1567|Si parte tra {1} s…
+1568|Smettere di scaricare i nuovi video di {1}?\n\nI video già scaricati restano.
+1569|MINACCIA: {1}
+1570|Prova con {1} connessioni…
+1571|Prova con {1} connessione…
+1572|Non è stato possibile scaricare il file .torrent (il server ha risposto {1}).
+1573|Il file con l'elenco dei bloccati non c'è: {1}
+1574|La somma di controllo che il sito indica per {1} (MD5, SHA-1, SHA-256, SHA-512 o CRC-32). Lascia vuoto per vedere soltanto lo SHA-256 del file
+1575|La copia ripulita è salvata come {1} (l'originale è in uso, quindi DDM l'ha lasciato).
+1576|La copia ripulita è salvata come {1}.
+1577|Il file non è più in {1} (spostato o eliminato).
+1578|La cartella da sorvegliare non c'è: {1}
+1579|Non è stato possibile avviare il programma di installazione. Eseguilo tu: {1}
+1580|Il link è scaduto (il server ha risposto {1}). Riapri la pagina del download.
+1581|La parte da tenere, da-a (per esempio 1:20-2:45). Il file dura {1}
+1582|Il lettore si è fermato ({1}). Usa Riproduci nel browser.
+1583|Il server ha risposto {1} (il link potrebbe essere scaduto).
+1584|Il server ha risposto {1}.
+1585|Il server ha avuto un problema ({1}). DDM riproverà.
+1586|Il server ha pubblicato {1} {2}
+1587|Il server ha rifiutato il download ({1}).
+1588|Il sito ha risposto {1}.
+1589|Il sito esiste dal {1}.
+1590|Il sito imita {1} ({2}).
+1591|Il sito è nuovo (registrato {1} giorni fa).
+1592|Il sito usa il nome {1} ma non è di {2} ({3}).
+1593|Il sito è stato registrato solo {1} giorno fa.
+1594|Il sito è stato registrato solo {1} giorni fa.
+1595|Il nome del sito differisce da {1} per una sola lettera ({2}).
+1596|Il nome del sito usa lettere di altri alfabeti che possono somigliare alle nostre ({1}).
+1597|Non è stato possibile avviare il torrent ({1}).
+1598|Il torrent è pronto:\n{1}
+1599|Il torrent è pronto:\n{1}\n\nIl suo link magnet si può copiare per condividerlo senza il file.
+1600|Non è stato possibile scaricare l'aggiornamento: {1}
+1601|Il server degli aggiornamenti ha risposto {1}.
+1602|Il server del video ha risposto {1}.
+1603|In {1} non c'erano metadati.
+1604|Questo archivio è compresso in un modo che DDM non sa decomprimere ({1}). Aprilo con un programma per archivi.
+1605|Non è stato possibile convertire questo file: {1}
+1606|Questo file è danneggiato o non è davvero un file .{1}.
+1607|Non è il sito di {1}, anche se ne porta il nome ({2}).
+1608|Questo link è già nei tuoi download ({1}).
+1609|Questo file torrent è danneggiato o non è un torrent ({1}).
+1610|Questo video non ha sottotitoli in {1}.
+1611|Troppe password sbagliate. Riprova tra {1} secondi.
+1612|Torrent — {1}
+1613|Prova · {1} giorno rimasto
+1614|Prova · {1} giorni rimasti
+1615|Decompressione di {1}…
+1616|Valida fino al {1}.
+1617|Video {1}
+1618|In lavorazione · {1}
+1619|In lavorazione… {1}%
+1620|X-Ray guarda dentro archivi (ZIP, RAR, 7z, TAR, CAB), immagini disco (ISO), torrent e programmi (EXE, MSI). {1} non è nessuno di questi.
+1621|Sei al giorno {1} di 30. Durante la prova è tutto sbloccato. Acquista una licenza quando vuoi per tenere DDM dopo la fine.
+1622|YouTube ha risposto {1}.
+1623|Il computer andrà in {1} tra {2} secondo.
+1624|Il computer andrà in {1} tra {2} secondi.
+1627|attivo {1}
+1629|non è stato possibile avviare {1} (errore {2})
+1631|download {1}%
+1633|aperta sul router ({1})
+1634|video {1}
+1635|{1}\n\nAprirlo potrebbe danneggiare il computer.
+1636|{1}\n\nSHA-256: {2}
+1637|{1}\n\nUsare {2} connessioni per download d'ora in poi?
+1638|{1}\nLa sua somma di controllo {2} non corrisponde: il file si è danneggiato per strada. Riscaricalo.
+1639|{1}\n{2} Non aprirlo.
+1641|{1} (l'antivirus di Windows)
+1642|{1} / {2}   ·   scaricati
+1643|{1} / {2} connessi
+1644|{1} / {2} connessi{3}
+1645|{1} / …   ·   scaricati
+1648|Componenti aggiuntivi di {1}
+1649|{1} già scaricato
+1650|Archivio {1}
+1651|Su questo PC ci sono anche {1}.\n\nVuoi che sia DDM a intercettare per primo i tuoi download, i video e i link magnet?
+1652|{1} ha bloccato questo file: potrebbe contenere una minaccia.
+1653|{1} riprende da dove si era fermato.
+1654|{1} riprende da {2}.
+1655|{1} connessione · {2} ciascuna
+1656|{1} connessione: {2}\n
+1657|{1} connessioni · {2} ciascuna
+1658|{1} connessioni: {2}\n
+1659|{1} download
+1660|{1} uscita {2}
+1661|{1} uscita {2} (tempo scaduto)
+1662|{1} uscita {2} (tempo scaduto){3}
+1663|{1} uscita {2}{3}
+1664|{1} file
+1665|{1} file non si può estrarre da solo (password, compressione o un link): per quello usa "{2}".
+1666|{1} file non si può estrarre da solo (password, compressione o un link): per quelli usa "{2}".
+1667|{1} file estratto in {2}.
+1668|{1} file ha delle copie (si potrebbero liberare {2}).
+1669|{1} file dentro sembra pericoloso (segnato sotto): DDM l'ha visto prima che arrivasse sul tuo PC.
+1670|{1} file dentro sembra pericoloso (segnato sotto): DDM l'ha visto prima che arrivassero sul tuo PC.
+1671|{1} file dentro sembra pericoloso (segnato sotto): DDM li ha visti prima che arrivasse sul tuo PC.
+1672|{1} file dentro sembra pericoloso (segnato sotto): DDM li ha visti prima che arrivassero sul tuo PC.
+1673|{1} file richiede un programma per archivi (compresso o protetto da password).
+1674|{1} file salvato in {2}.
+1675|{1} file · {2} · cifrato
+1676|{1} file · {2} · salvato in una cartella chiamata "{3}"
+1677|{1} file · {2} · {3}
+1678|{1} file
+1679|{1} file vengono cifrati nella cassaforte privata e tolti dalle loro cartelle e dall'elenco.
+1680|{1} file non si possono estrarre da soli (password, compressione o un link): per quello usa "{2}".
+1681|{1} file non si possono estrarre da soli (password, compressione o un link): per quelli usa "{2}".
+1682|{1} file estratti in {2}.
+1683|{1} file hanno delle copie (si potrebbero liberare {2}).
+1684|{1} file dentro sembrano pericolosi (segnati sotto): DDM l'ha visto prima che arrivasse sul tuo PC.
+1685|{1} file dentro sembrano pericolosi (segnati sotto): DDM l'ha visto prima che arrivassero sul tuo PC.
+1686|{1} file dentro sembrano pericolosi (segnati sotto): DDM li ha visti prima che arrivasse sul tuo PC.
+1687|{1} file dentro sembrano pericolosi (segnati sotto): DDM li ha visti prima che arrivassero sul tuo PC.
+1688|{1} file richiedono un programma per archivi (compressi o protetti da password).
+1689|{1} file salvati in {2}.
+1690|{1} file · {2} · cifrati
+1691|{1} file · {2} · salvati in una cartella chiamata "{3}"
+1692|{1} file · {2} · {3}
+1693|{1} ha trovato una minaccia in questo file. Non aprirlo.
+1694|{1} NON è il file descritto dal sito: si è danneggiato per strada o è stato modificato. Riscaricalo, e non aprirlo se è un programma.\n\nAtteso: {2}\nQuesto file: {3}
+1695|{1} è già scaricato in questa cartella.
+1696|Su questo PC c'è anche {1}.\n\nVuoi che sia DDM a intercettare per primo i tuoi download, i video e i link magnet?
+1697|{1} è scaricato e controllato (firmato da DedSec).\n\nInstallarlo adesso? DDM si chiude per qualche secondo e riparte da solo; i download non finiti riprendono da dov'erano.{2}
+1698|{1} viene cifrato nella cassaforte privata e tolto da questa cartella e dall'elenco.
+1699|{1} è esattamente il file descritto dal sito ({2}).
+1700|{1} è finito
+1702|{1} nuovo video aggiunto ai download.
+1703|{1} nuovo video in download.
+1704|{1} nuovi video aggiunti ai download.
+1705|{1} nuovi video in download.
+1706|{1} dei file che hai spuntato sembrano pericolosi. Scaricare lo stesso?
+1707|{1} dei file che hai spuntato sembra pericoloso. Scaricare lo stesso?
+1708|{1} pezzi su {2} · {3} tracker
+1709|{1} pezzi su {2} · {3} tracker
+1710|{1} ha rimosso questo file: contiene una minaccia.
+1711|{1} ha segnalato un problema con questo file (codice {2}). Controllalo in {3}.
+1712|{1} adesso
+1713|{1} inviati · rapporto {2}
+1714|Audio {1}
+1715|{1} torrent
+1716|{1} video
+1717|{1} video
+1718|{1} video · link in questa pagina
+1719|{1} video{2}
+1720|{1} video{2} · link in questa pagina
+1721|{1} video{2}
+1722|{1} · F3 trova il successivo
+1723|{1} · video + audio
+1724|{1} · video + audio{2}
+1729|{1}: non si può estrarre ({2}).
+1730|{1}: non è stato possibile salvarlo.
+1731|{1}: non è stato possibile creare {2}.
+1732|{1}: rifiutato (prova a scrivere fuori dalla cartella).
+1733|{1}: la pagina del video non ha risposto.
+1734|{1}: {2} elementi dentro, niente di sospetto.
+1740|✓ Connesso ({1} ms)
+1741|✗ Nessuna connessione{1}
+E5|File torrent (*.torrent)
+E6|Suoni WAV (*.wav)
+E7|Impostazioni DDM (*.json)
+E8|Elenco DDM (*.ddm;*.json)
+E9|Elenco DDM, cifrato (*.ddm)
+E10|Elenco DDM, in chiaro (*.json)
+E11|Programma antivirus (*.exe)
+E12|Elenchi di blocco (*.dat;*.p2p;*.txt)
+E14|Immagini, video, audio e documenti Office
+E15|{1} rimasti
+E16|{1} fa
+E17|{1} gen
+E18|{1} feb
+E19|{1} mar
+E20|{1} apr
+E21|{1} mag
+E22|{1} giu
+E23|{1} lug
+E24|{1} ago
+E25|{1} set
+E26|{1} ott
+E27|{1} nov
+E28|{1} dic
+E30|Ieri
+E31|Collegati: {1}
+E32|{1} in download
+E33|{1} in coda
+E34|a tutta velocità quando internet è libero
+E35|Bilibili non ha dato questo video a DDM (forse serve l'accesso, oppure è riservato ai membri).
+E36|Questo video Bilibili è stato rimosso, oppure è privato.
+E37|Questo video Bilibili richiede l'accesso.
+E38|Questo episodio è riservato ai membri paganti di Bilibili.
+E39|Riduci nell'area di notifica
+E40|URL
+E41|Dimensione del file
+E42|Possibilità di ripresa
+E43|VELOCITÀ
+E44|Picco {1}
+E45|Cartella dei download non finiti
+E46|I download restano qui finché non finiscono, poi vanno nella loro cartella: nelle tue cartelle ci sono sempre e solo file completi.
+E47|Metti prima in pausa i download, poi cambia questa cartella.
+E48|Spostamento nella sua cartella…
+E49|Questo post TikTok è una sequenza di foto senza video.
+E50|Riduci a icona
+E51|Ingrandisci
+E52|Finestre di download nell'area di notifica
+E53|Condividi l'icona di DDM (come IDM)
+E54|Un'icona ciascuna
+E55|La sua finestra è nell'icona di DDM nell'area di notifica: fai clic sull'icona per vedere tutti i download dal vivo, doppio clic per riportare indietro le finestre.
+E56|DDM è stato aggiornato a {1} (da {2}). La vecchia versione è stata sostituita e il suo programma di installazione rimosso; download e impostazioni sono rimasti come erano.
+E57|DDM è aggiornato
+E58|Novità:
+E59|{1} in download · {2}
+E60|Non si sta scaricando niente
+E61|Al momento non si sta scaricando niente
+E62|I tuoi download compaiono qui mentre sono in corso.
+E63|Nell'area di notifica
+E64|+ altri {1} in DDM
+E65|Mostra le finestre
+E66|Codice sorgente su GitHub
+E67|La licenza (GPL-3.0)
+E68|Libero e open source
+E69|Gratuito per tutti, senza limiti di tempo. Distribuito con licenza GNU GPL, versione 3.
+E70|Scegli le lingue
+E71|{1} lingue
+E72|Tutte le lingue
+E73|Nessun sottotitolo
+E74|Salva i sottotitoli del video accanto a esso (.srt)
+E75|Tutte le lingue dei sottotitoli di questo video: spunta quelle da salvare
+E76|Trascina il file da qui in una cartella, sul desktop o in un altro programma

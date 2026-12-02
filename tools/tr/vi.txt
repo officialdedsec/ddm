@@ -1,0 +1,1665 @@
+@code vi
+@name Tiếng Việt
+@english Vietnamese
+1|!Không di chuyển được tệp (tệp có đang mở trong chương trình khác không?).
+5|1 ngày
+6|1 lượt tải
+8|128 kbps (nhạc)
+15|3 giờ
+19|6 giờ
+21|64 kbps (lời nói)
+22|Kho nén 7z
+24|Chrome đời mới trên Windows (nên dùng)
+25|Mật khẩu mồi mở một két thứ hai, tách biệt, trông y hệt két này. Nếu ai đó ép bạn mở két, hãy đưa họ mật khẩu mồi: họ chỉ thấy những gì bạn để trong két mồi, và không có gì lộ ra rằng két này tồn tại.
+26|Một lượt tải thất bại
+27|Một lượt tải xong
+28|Nút – của cửa sổ tải
+29|Liên kết rút gọn giấu đi nơi tệp thực sự đến từ đó.
+30|DDM mới
+31|Đã có DDM mới
+32|Thiếu một phần của DDM (ffmpeg.exe). Hãy cài lại DDM.
+33|Không giải mã được một đoạn của video.
+34|Thiếu một đoạn của video.
+35|Một chương trình qua kết nối không mã hoá (http): nó có thể đã bị thay đổi dọc đường.
+36|Kho nén tự bung (một chương trình có ZIP bên trong).
+37|Một cửa sổ nhỏ với Mở và Mở thư mục.
+38|Bản nhỏ hơn (cạnh dài 1920 px) của tệp JPEG, PNG, BMP hoặc GIF
+39|Giới thiệu DDM
+41|Bị từ chối truy cập — liên kết có thể đã hết hạn. Hãy dùng Làm mới liên kết tải.
+42|Kích hoạt
+43|Thêm các tệp .torrent đặt vào thư mục này
+44|Thêm DDM vào trình duyệt
+45|Thêm URL
+46|Thêm URL…
+47|Thêm danh mục
+48|Thêm danh mục…
+49|Thêm tệp…
+50|Thêm từ bộ nhớ tạm
+51|Thêm lượt tải mới…
+52|Cất vào két
+53|Thêm tracker
+54|Đã thêm
+55|Đã thêm / đã xong
+56|Thêm từ điện thoại
+57|Được gắn khi tải xong: Windows SmartScreen và Office kiểm tra tệp trước khi mở
+58|Địa chỉ
+59|Địa chỉ của tệp cần tải
+60|Địa chỉ:
+62|Tất cả lượt tải
+63|Tất cả lượt tải đã xong
+64|Tất cả lượt tải đã hoàn tất
+65|Tất cả công cụ tệp…
+66|Tất cả tệp
+68|Toàn bộ thời gian
+69|Cho phép (nên dùng)
+70|Đã tải rồi · Mở
+71|Đã có trong danh sách
+72|Tự tải cả video mới (đăng ký theo dõi)
+73|Lưu kèm cả ảnh của video (.jpg)
+74|Lưu kèm cả phụ đề của video (.srt) — ngôn ngữ ở Tuỳ chọn → Chung
+77|Ảnh GIF động từ vài giây của video
+78|Chế độ ẩn danh (không cho peer và tracker biết đây là chương trình nào)
+79|Chương trình diệt vi-rút khác…
+80|Diệt vi-rút
+82|Chương trình diệt vi-rút (.exe)
+83|Mọi loại tệp
+84|Giao diện
+85|Áp dụng
+86|Tháng Tư
+87|Kho nén
+88|Kho nén
+89|Kho nén, ảnh đĩa, torrent và chương trình: xem bên trong có gì trước khi tải
+91|Như trong Tuỳ chọn
+92|Hỏi mỗi lần
+93|Âm thanh
+94|Tháng Tám
+95|Tự động
+96|Mức sẵn có
+97|Tốc độ trung bình
+98|Nén BZip2
+99|Quay lại
+100|Sao lưu mỗi
+101|Sao lưu ngay và mở thư mục
+102|Tự sao lưu danh sách tải (tệp .ddm đã mã hoá — chỉ DDM mở được)
+103|Bản sao lưu
+105|Cân bằng
+106|Thận trọng
+107|Hãy thận trọng với lượt tải này
+108|Hành vi
+109|Tốt nhất
+110|Tốt nhất hiện có
+111|Chất lượng tốt nhất
+112|BitTorrent v1 (chạy được trong mọi chương trình)
+113|Chỉ BitTorrent v2
+115|Trang mới tinh, tên nhái tên thật (micros0ft…), trang phát tán mã độc, chương trình giả làm ảnh hay tài liệu. Kết quả hiện thành nút màu trong Thông tin tệp tải và ở thẻ Bảo mật của cửa sổ tải. Không có gì về lượt tải của bạn được gửi đi đâu cả: DDM chỉ hỏi một sổ đăng ký công khai xem trang đó được đăng ký khi nào.
+117|Đã lấy lại
+118|Trình duyệt
+119|Trình duyệt không thấy DDM?
+120|Tích hợp trình duyệt…
+121|Trình duyệt trên máy này
+122|Duyệt…
+123|Mua giấy phép
+124|Theo danh mục
+126|Kho nén Cabinet (CAB)
+127|Tính SHA-256 của tệp (để so với giá trị trang web công bố)
+128|Đang tính…
+129|Tiếp tục được
+130|Huỷ
+131|Danh mục
+132|Danh mục
+133|Đổi thư mục…
+134|Đổi mật khẩu
+135|Đổi mật khẩu…
+136|Đổi mật khẩu mồi…
+137|Kiểm tra giá trị kiểm (SHA-256, MD5…) của mỗi tệp khi máy chủ công bố
+138|Kiểm tra mọi liên kết và mọi tệp trước và trong khi tải
+139|Kiểm tra lại các tệp
+140|Kiểm tra cập nhật
+141|Kiểm tra ngay
+142|Kiểm tra thay đổi của các tệp mỗi
+143|Kiểm tra lại hạn mức khi khởi động DDM
+144|Hãy kiểm tra ngày trên máy của bạn
+145|Đang kiểm tra
+146|Đang kiểm tra các tệp…
+147|Đang kiểm tra tệp…
+148|Đang kiểm tra nguồn gốc…
+149|Đang kiểm tra…
+150|Giá trị kiểm
+151|Giá trị kiểm KHÔNG khớp
+152|Giá trị kiểm khớp
+153|Giá trị kiểm
+154|Chọn tệp .wav…
+155|Hãy chọn một tệp âm thanh .wav.
+156|Hãy chọn mật khẩu khác.
+157|Chọn thư mục
+158|Hãy chọn tệp âm thanh trên máy này (không phải trên thư mục mạng).
+159|Chọn tệp…
+160|Chọn thư mục…
+161|Chọn ảnh…
+162|Hãy chọn tệp hoặc thư mục cần chia sẻ.
+163|Chọn video…
+164|Hãy chọn tệp .exe của chương trình diệt vi-rút, hoặc dùng chương trình diệt vi-rút của Windows.
+165|Chọn…
+167|Tiện ích Chrome
+168|Chrome trên Android
+170|Sạch
+171|Xoá
+172|Xoá thống kê
+173|Hãy bấm Thêm URL, dán một liên kết (Ctrl+V), hoặc tải thứ gì đó trong trình duyệt.
+174|Đóng
+175|Tuỳ chọn dòng lệnh (%1 = tệp)
+176|Chú thích
+177|So với giá trị trang web công bố…
+178|Xong
+179|Xong · đang kiểm tra giá trị kiểm…
+180|Xong · hỏng (giá trị kiểm không khớp)
+181|Xong · đang quét…
+182|Xong · tệp đã bị di chuyển hoặc xoá
+183|Xong · chương trình diệt vi-rút phát hiện mối đe doạ
+184|Xong · đã xác minh
+185|Thu nhỏ một ảnh
+186|Thu nhỏ một video
+187|Nén vào tệp ZIP
+188|Thu nhỏ ảnh
+189|Thu nhỏ video…
+190|Nén
+191|Đang nén…
+192|Đã kết nối: 
+193|Đang kết nối tới các peer…
+194|Đang kết nối…
+195|Kết nối
+196|Thử tốc độ kết nối
+197|Số kết nối mỗi lượt tải
+198|Số kết nối, tất cả torrent cộng lại
+199|Liên hệ
+200|Nội dung
+201|Dùng tiếp bản thử
+202|Tiếp tục các lượt tải dở khi khởi động DDM
+203|Chuyển sang MP3
+204|Đang chuyển sang MP3
+205|Đang chuyển sang MP3…
+206|Đã chép
+207|Chép
+208|Chép mã cài đặt
+209|Chép địa chỉ
+210|Chép vào két
+211|Chép liên kết
+212|Chép liên kết magnet
+213|Không kết nối được tới máy chủ.
+214|Không tạo được tệp ZIP.
+215|Không tạo được két.
+216|Không giải mã được tệp.
+217|Không tìm thấy máy chủ — hãy kiểm tra địa chỉ hoặc kết nối internet.
+218|Không lấy được phần đầu của video.
+219|Không nhập được
+220|Không xem được bên trong
+221|Không thiết lập được kết nối an toàn tới máy chủ.
+222|Không tạo được két mồi.
+223|Không tạo được ảnh (thiếu bộ nhớ?).
+224|Không di chuyển được tệp (tệp có đang mở trong chương trình khác không?).
+225|Không mở được thư mục MEGA này
+226|Không ghép được video (đĩa đầy?).
+227|Không liên lạc được với MEGA. Hãy kiểm tra kết nối internet.
+228|Không liên lạc được với YouTube. Hãy kiểm tra kết nối internet.
+229|Không liên lạc được với máy chủ proxy.
+230|Không liên lạc được với máy chủ chứa tệp .torrent.
+231|Không liên lạc được với máy chủ.
+232|Không liên lạc được với trang web.
+233|Không liên lạc được với trang web. Hãy kiểm tra kết nối internet.
+234|Không liên lạc được với máy chủ cập nhật. Hãy kiểm tra kết nối internet.
+235|Không liên lạc được với máy chủ của video.
+236|Không đọc được tệp.
+237|Không làm mới được liên kết
+238|Không lưu được tệp.
+239|Không lưu được trang thành PDF
+240|Không lưu được két.
+241|Không ghi được vào két.
+242|Không ghi được tệp — đĩa đầy chăng?
+243|Không ghi được xuống đĩa (đĩa đầy?).
+244|Không ghi được xuống đĩa.
+245|Chỉ đếm trên máy của bạn.
+246|Tạo
+247|Tạo tệp ZIP
+248|Tạo torrent
+249|Tạo torrent…
+250|Tạo két
+251|Đã tạo
+257|Mật khẩu hiện tại
+258|Cắt một đoạn từ video hoặc bài hát (không giảm chất lượng)
+259|Trợ giúp DDM
+260|DDM có thể gỡ siêu dữ liệu khỏi ảnh (JPEG, PNG, WebP), video, âm thanh và tài liệu Office (Word, Excel, PowerPoint, OpenDocument).
+261|DDM có thể gỡ siêu dữ liệu khỏi ảnh (JPEG, PNG, WebP), video, âm thanh và tài liệu Office.
+262|DDM bắt lượt tải trước
+263|DDM xem lại sau mỗi vài giờ và tự tải video mới, ở chất lượng bạn đã chọn.
+264|DDM không đọc được tệp đó.
+265|DDM không đọc được tệp.
+266|DDM không ghi lại được tài liệu này.
+267|DDM không lưu được tệp đã dọn sạch.
+268|DDM không lưu được âm thanh.
+269|DDM không khởi động được trình phát của mình trên máy này.
+270|DDM đã kích hoạt
+271|DDM đã hết hạn
+272|DDM đang bị khoá
+275|DDM cần được kích hoạt (hãy mở DDM).
+279|Thư mục dữ liệu của DDM
+280|Các tệp của DDM đã bị thay đổi. Hãy cài lại DDM để khắc phục. Đến lúc đó DDM vẫn bị khoá.
+281|Mạng DHT (tìm peer mà không cần tracker; cần cho phần lớn liên kết magnet)
+282|KHÔNG khớp
+283|Hằng ngày
+284|Hạn mức mỗi ngày cho kết nối phụ (MB)
+285|Hỏng (giá trị kiểm)
+286|Lượt tải hỏng
+287|Nguy hiểm
+288|Lượt tải nguy hiểm
+289|Tối
+290|Chế độ tối
+291|Dữ liệu
+292|Dữ liệu tải mỗi ngày (30 ngày gần nhất)
+293|Tháng Mười Hai
+294|Mật khẩu mồi
+295|Mật khẩu mồi (khác mật khẩu thật)
+296|Két mồi
+297|Đang giải mã
+299|Nén Deflate64
+301|Xoá
+302|Xoá tất cả mục đã xong
+303|Xoá danh mục
+304|Xoá dữ liệu
+305|Xoá các mục đã xong
+306|Xoá khỏi hàng đợi
+307|Chỉ xoá dữ liệu
+308|Chỉ xoá dữ liệu đã tải
+309|Xoá hàng đợi
+310|Xoá tệp .torrent
+311|Xoá torrent
+312|Xoá torrent và dữ liệu
+313|Mô tả
+314|Mô tả hoặc một phần mô tả
+315|Mô tả:
+316|Đĩa và mạng
+317|Màn hình
+318|Tài liệu
+319|Tài liệu
+320|Không khớp SHA-256 của máy chủ: tệp bị hỏng hoặc đã bị thay đổi
+321|Không bắt tệp nhỏ hơn (KB)
+322|Không tải
+323|Không mở
+324|Đừng nhắc nữa
+325|Xong
+326|Xong. Hãy khởi động lại trình duyệt.
+327|Xuống
+328|Tải
+329|Tải 
+330|Tải 1 video
+331|Thông tin tệp tải
+332|Tải sau
+333|Tải thư mục MEGA
+334|Tải torrent
+335|Tải video
+336|Tải lại
+337|Tải tất cả
+338|Tải và cài
+339|Vẫn tải
+340|Tải xong
+341|Lượt tải bị hỏng
+342|Thư mục tải về
+343|Tải ảnh
+344|Tải theo thứ tự (xem video trước khi tải xong)
+345|Tải theo thứ tự (vừa tải vừa xem video)
+346|Đã chạm hạn mức tải
+347|Đã chạm hạn mức tải — đang chờ
+348|Hạn mức tải
+349|Đã làm mới liên kết tải
+350|Liên kết tải
+351|Tải không quá
+352|Không tải mục nào
+353|Tải danh sách phát
+354|Tải danh sách phát hoặc kênh
+355|Tải danh sách phát hoặc kênh…
+356|Tải mục đã chọn
+357|Trạng thái tải
+358|Tải chúng
+359|Tải toàn bộ tệp
+360|Cửa sổ tải
+361|Đã tải
+362|Tệp đã tải
+363|Đã tải xong, nhưng không đổi được tên tệp (tệp có đang mở trong chương trình khác không?).
+364|Đang tải
+365|Lượt tải
+366|Số lượt tải cùng lúc
+367|Tải tệp, video và torrent
+368|Tệp trùng nhau
+369|Hiệu ứng bụi khi xoá lượt tải và khi đóng hoặc thu nhỏ cửa sổ tải
+371|Tiện ích Edge
+372|Không khởi động được Edge hay Chrome trên máy này.
+373|Đang mã hoá
+374|Mã hoá
+375|Mã hoá thất bại.
+377|Nhập
+378|Nhập khoá khác
+379|Nhập khoá giấy phép
+380|Nhập khoá giấy phép…
+381|Hãy nhập khoá giấy phép bạn nhận được sau khi mua DDM.
+382|Hãy nhập địa chỉ proxy, hoặc chọn thiết lập proxy khác.
+383|Hãy nhập mật khẩu.
+385|Lỗi
+386|Lỗi — thất bại
+388|Mọi tệp đã tải
+389|Mọi liên kết
+390|Mọi việc đều chạy trên máy của bạn: tệp không bao giờ được tải lên đâu cả.
+391|Thoát
+392|Thoát DDM
+393|Thoát DDM khi xong
+394|Xuất
+395|Xuất thiết lập
+396|Xuất danh sách
+397|Xuất…
+398|Các phần mở rộng cách nhau bằng dấu cách. Thư mục của mỗi danh mục được tạo trong Tải về khi cần đến lần đầu.
+399|Giải nén
+400|Giải nén kho nén sau khi tải (ZIP, 7z, RAR — vào thư mục cạnh kho nén)
+401|Giải nén vào đây
+402|Lượt tải nhanh nhất
+403|Tháng Hai
+404|Tệp
+405|Thuộc tính tệp
+406|Tệp đã tải rồi
+407|Danh sách tệp đã sẵn sàng
+408|Tên tệp
+409|Tên tệp hoặc một phần của tên
+410|Tệp hoặc thư mục cần chia sẻ
+411|Công cụ tệp
+412|Công cụ tệp…
+413|Loại tệp
+414|Loại tệp (ví dụ: psd ai svg)
+415|Loại tệp cần bắt
+416|Loại tệp…
+417|Tệp
+418|Các tệp được xếp vào thư mục danh mục bên trong (Nén, Tài liệu, Nhạc, Chương trình, Video, Torrent).
+419|Tệp trong hàng đợi
+420|Tệp trong két được mã hoá (AES-256) và ẩn đi. Chỉ DDM mở được, và chỉ với mật khẩu của bạn — không chương trình nào khác và không người dùng Windows nào khác thấy được. Nếu bạn quên mật khẩu thì không có cách nào lấy lại tệp.
+421|Tệp mang tên kiểu crack, keygen hay activator là chỗ nấp ưa thích của mã độc.
+422|Tệp…
+423|Tìm
+424|Tìm tệp trùng nhau
+425|Tìm tệp
+426|Tìm tiếp
+427|Tìm peer trong mạng nội bộ của tôi
+428|Tìm:
+429|Đang tìm peer
+430|Đang tìm chủ thể…
+431|Tìm xem bao nhiêu kết nối cho tốc độ tốt nhất trên mạng của bạn, rồi dùng số đó
+432|Tìm…
+433|Đã xong
+434|Lượt tải đã xong
+435|Đang hoàn tất
+437|Tiện ích Firefox
+438|Firefox trên Windows
+439|Đoạn đầu và đoạn cuối của mỗi tệp trước
+440|Đoạn đầu và đoạn cuối của mỗi tệp trước (để xem thử)
+441|Thư mục lưu tệp
+442|Thư mục theo trang web
+443|Thư mục…
+444|Buộc kết thúc tiến trình
+445|Khởi chạy cưỡng bức (bỏ qua hạn mức)
+446|Tiếp
+448|Thứ Sáu
+449|Từ internet
+450|Vị trí GPS, máy ảnh, tác giả, ngày tháng và thẻ khỏi ảnh, video, âm thanh và tệp Office
+451|Tệp nén GZ
+452|Chung
+453|Lấy tiện ích
+454|Đang lấy
+455|Đang lấy danh sách chất lượng…
+456|Đang lấy chất lượng của video…
+457|Đang lấy thông tin torrent…
+460|Bộ bắt
+461|Bộ bắt…
+462|Proxy HTTP
+463|Ngắt modem khi xong
+464|Có
+465|Trợ giúp
+466|Ngủ đông
+467|Ngủ đông ngay
+468|Ẩn
+469|Ẩn danh mục
+470|Ẩn chi tiết
+471|Ẩn thẻ
+472|Ẩn "
+473|Ẩn nó vào khay hệ thống
+474|Cao
+475|Giữ Alt khi bấm vào liên kết để trình duyệt tự tải.
+476|Trang chủ
+477|Cách
+478|Nhỏ cỡ nào?
+479|Lai v1 + v2
+480|DẤU INTERNET
+481|Tệp danh sách chặn IP (.dat / .p2p)
+482|Ảnh đĩa ISO
+483|Ảnh đĩa ISO (Joliet)
+484|Ảnh đĩa ISO (UDF)
+485|Giới thiệu DDM là
+486|Nhập
+487|Nhập một danh sách
+488|Nhập thiết lập
+489|Đã nhập
+490|Nhập…
+491|Mục lục
+492|Mã băm thông tin
+493|Cài ngay
+494|Mã cài đặt
+495|Đã chép mã cài đặt. Hãy gửi kèm thông tin mua hàng tới admin@dedseec.com để nhận khoá.
+497|Loại tệp của nó, ví dụ: psd ai svg
+498|Tên của nó giấu phần mở rộng thật bằng ký tự vô hình.
+499|Tên của nó giấu phần mở rộng thật sau những dấu cách.
+500|Tên bị viết ngược để giấu nó thật sự là gì
+501|Chữ ký của nó đã hỏng.
+502|Cửa sổ của nó nằm trong khay hệ thống với biểu tượng riêng: bấm đúp để gọi cửa sổ về, bấm chuột phải để tạm dừng, dừng hẳn hoặc huỷ.
+503|Tháng Một
+504|Đang ghép
+505|Đang ghép hình và tiếng…
+506|Tháng Bảy
+507|Tháng Sáu
+509|Giữ tất cả
+510|Giữ nguyên thư mục
+511|Để nguyên
+512|Tiếp tục chia sẻ (seed) sau khi xong
+513|Tiếp tục chia sẻ sau khi xong
+514|Nhớ lựa chọn lần trước
+515|Loại
+516|Loại tệp
+517|KIỂM TRA LIÊN KẾT
+518|Nén LZMA
+519|Ngôn ngữ
+520|30 ngày gần nhất
+521|7 ngày gần nhất
+522|Video mới gần nhất
+523|Lần thử cuối
+524|Để sau
+525|Để trống nếu muốn giữ chúng ở nơi đã tải về.
+526|Thời lượng
+527|Khoá giấy phép
+528|Giấy phép…
+529|Người dùng có giấy phép
+530|Giấy phép trọn đời.
+531|Bỏ giới hạn tốc độ khi không có gì khác dùng internet
+532|Sáng
+533|Chế độ sáng
+534|Giới hạn tốc độ của lượt tải này
+535|Có giới hạn
+536|Kiểm tra liên kết và trang web
+537|Kiểm tra liên kết
+538|Liên kết của một danh sách phát hoặc kênh YouTube, hoặc của một trang có nhiều video
+539|Liên kết cần xem bên trong (kho nén, ảnh đĩa, torrent hoặc chương trình), hoặc một tệp trên máy này
+540|Liên kết
+541|Liệt kê chủ đề
+542|Đang liệt kê các tệp…
+543|Không lưu được luồng DASH đang phát trực tiếp.
+544|Khoá
+545|Tên đăng nhập:
+546|Nhật ký
+547|Tìm trong
+548|Xem bên trong
+549|Đang tìm bản trùng
+550|Đang tìm peer
+551|Trông giả
+552|Trông giả: tên đặt như phim hay nhạc, nhưng tệp lớn nhất bên trong lại là một chương trình.
+553|Thấp
+554|Hạ bitrate của một bài hát hoặc podcast
+557|MEGA không đưa địa chỉ tải. Hãy thử lại sau.
+558|MEGA không cho biết kích thước tệp. Hãy thử lại sau.
+559|Tệp MEGA
+560|MEGA đã gỡ tệp này.
+561|MEGA tạm thời không dùng được. DDM sẽ thử lại.
+562|MEGA cứ từ chối lượt tải. Hãy bấm Tiếp tục để thử lại sau.
+563|MEGA từ chối truy cập liên kết này.
+564|MEGA báo liên kết này không hợp lệ. Hãy chép lại toàn bộ liên kết.
+565|Dung lượng truyền miễn phí của MEGA cho kết nối của bạn đã hết. Tiến độ vẫn được lưu: hãy bấm Tiếp tục sau (MEGA mở lại sau vài giờ) hoặc đổi mạng.
+566|Âm thanh MP3
+567|Liên kết magnet
+568|Đã chép liên kết magnet
+569|Hàng đợi tải chính
+570|Tạo liên kết bí mật mới? Điện thoại dùng liên kết cũ sẽ không kết nối được nữa cho đến khi quét mã QR mới.
+571|Làm video nhỏ hơn nhiều (H.264), có tiếng
+572|Đang tạo GIF
+573|Đang thu nhỏ
+574|Đang tạo GIF
+575|Đang tạo tệp video…
+576|Tháng Ba
+577|Đánh dấu tệp đã tải là đến từ internet, như trình duyệt vẫn làm (SmartScreen, Chế độ xem được bảo vệ)
+578|Phân biệt hoa thường
+579|Chỉ khớp toàn bộ chuỗi
+580|Khớp SHA-256 của máy chủ: tệp đúng y như bản đã công bố
+581|Số peer tối đa (0 = như trong Tuỳ chọn)
+582|Số peer tối đa mỗi torrent
+583|Tháng Năm
+587|Microsoft Edge trên Windows
+591|Thu nhỏ vào khay hệ thống
+592|Thu nhỏ xuống thanh tác vụ
+593|Di động
+594|Sửa đổi
+595|Thứ Hai
+596|Di chuyển
+597|Di chuyển / đổi tên
+598|Di chuyển / đổi tên…
+599|Chuyển xuống
+600|Chuyển bản sao thừa vào Thùng rác
+601|Chuyển torrent đã xong vào
+602|Chuyển vào két
+603|Lấy ra khỏi két…
+604|Lấy ra…
+605|Chuyển vào két riêng
+606|Chuyển vào hàng đợi
+607|Chuyển vào két
+608|Chuyển tới…
+609|Chuyển lên
+610|Di chuyển…
+611|Đang lấy ra
+612|Đang di chuyển…
+622|Nhạc
+623|Âm thanh của tôi
+624|Tên
+625|Tên (một thư mục mang tên này sẽ được tạo trong Tải về)
+626|Tên của danh mục mới
+627|Tên của hàng đợi mới
+629|Kết nối mạng
+630|Lỗi mạng: 
+631|Không bao giờ bắt trên các trang này
+632|Danh mục mới
+633|Liên kết mới
+634|Tên mới
+635|Mật khẩu mới (ít nhất 4 ký tự)
+636|Hàng đợi mới
+637|Không
+639|Không tìm thấy video nào có thể tải trên trang này.
+640|Chưa có lượt tải nào ở đây
+641|Không giới hạn
+642|Không tìm thấy liên kết tới video nào trên trang này.
+643|Torrent này chưa có liên kết magnet
+644|Không đánh dấu
+645|Không có mạng
+646|Không tìm thấy kết nối mạng
+647|Không có video mới.
+648|Hiện không có peer nào đang kết nối.
+649|Không dùng proxy
+650|Không có âm thanh
+651|Không tìm thấy chủ thể nào trong ảnh này.
+652|Không tìm thấy chủ đề nào.
+653|Không có tracker: peer đến từ DHT và trao đổi peer.
+654|Lượt tải này không có địa chỉ video nào được biết. Hãy dùng Làm mới liên kết tải.
+655|Không tìm thấy video nào trên trang này.
+656|Không tìm thấy video nào trên trang này. Hãy phát nó trong trình duyệt và dùng nút Tải video này.
+657|Không có dấu hiệu đáng ngại
+658|Đến giờ chưa có dấu hiệu đáng ngại (vẫn đang xem xét tệp)
+659|Không có dấu hiệu đáng ngại: trang này không mới, không bị liệt kê là phát tán mã độc và không nhái tên quen thuộc nào.\n
+660|Chưa có gì. Hãy dán liên kết danh sách phát hoặc kênh YouTube (hoặc Tác vụ → Tải danh sách phát hoặc kênh…) rồi đánh dấu Đăng ký theo dõi.
+661|Thường
+663|Không phải liên kết thư mục.
+664|Chưa kích hoạt
+665|Không có
+666|Chưa liên lạc
+667|Không có trong két.
+668|Để sau
+669|Không chạy (khởi động cùng torrent đầu tiên).
+670|Không có chữ ký: không ai bảo đảm ai đã làm ra chương trình này.
+671|Không hỗ trợ
+672|Lưu ý
+673|Ở đây chưa có gì.
+674|Không có gì bên trong khớp cả.
+675|Trang này không có thứ nào như vậy.
+676|Danh sách tệp không có gì đáng ngờ. Hãy chỉ đánh dấu những tệp bạn muốn.
+677|Không có gì để nén.
+678|Sẽ không tải gì cả. Giữ lại ít nhất một tệp chứ?
+679|Chưa có gì.
+680|Tháng Mười Một
+681|Số lần thử lại cho mỗi tệp nếu tải thất bại:
+683|Tháng Mười
+684|Tắt
+685|Tắt (Tuỳ chọn → Bảo mật)
+686|Trên máy này
+687|Một lần vào lúc
+689|Tải một lần
+690|Chỉ tải khi máy tính xách tay đang cắm điện
+691|Chỉ lượt tải này chậm lại; các lượt tải khác vẫn giữ nguyên tốc độ.
+692|Chỉ trang web (http / https) mới lưu được thành PDF.
+693|Chỉ trang web mới lưu được thành PDF.
+694|Mở
+695|Mở DDM
+696|Vẫn mở
+697|Mở thư mục
+698|Mở nó
+699|Mở trang tải
+700|Mở tệp khi tải xong
+701|Mở thư mục
+702|Khi xong thì mở tệp sau:
+703|Mở lại trang
+704|Tự mở cổng trên bộ định tuyến (UPnP / NAT-PMP)
+705|Hãy mở két thật trước.
+706|Hãy mở két trước.
+707|Mở két…
+708|Mở từ xa
+709|Đã mở — hãy bấm "Thêm" ở đó
+710|Đang mở
+711|Đang mở liên kết MEGA…
+712|Đang mở…
+713|Mở nó bằng chương trình quen dùng.
+714|Mở…
+720|Tuỳ chọn
+721|Tuỳ chọn…
+722|Bản gốc
+723|Khác
+724|Bộ xử lý khác
+725|Hết bộ nhớ.
+726|Không hỗ trợ tệp PDF: không thể gỡ thuộc tính của chúng mà không để lại một bản sao bên trong tệp.
+727|GIÁ TRỊ KIỂM ĐÃ CÔNG BỐ
+728|Nén một thư mục thành tệp ZIP đặt cạnh nó
+729|Đã lưu trang thành PDF
+731|Các phần của tệp — được lấp dần khi về tới
+732|Mật khẩu
+733|Mật khẩu (tuỳ chọn)
+734|Không hỗ trợ liên kết MEGA có mật khẩu. Hãy xin liên kết thường (kèm khoá của nó).
+735|Kho nén có mật khẩu trong torrent là mẹo quen thuộc để dụ bạn vào một trang web.
+736|Mật khẩu:
+737|Dán một địa chỉ…
+738|Tạm dừng
+739|Tạm dừng tất cả
+740|Tạm dừng các lượt tải khi pin thấp hơn
+741|Hãy tạm dừng lượt tải trước, rồi mới di chuyển.
+742|Đã tạm dừng
+743|Đang tạm dừng
+744|Đỉnh
+745|Trao đổi peer (các peer mách nhau thêm peer khác)
+746|Peer
+747|Đồng bộ định kỳ
+748|Điều khiển từ điện thoại
+749|Điều khiển từ điện thoại đang bật
+750|Điều khiển từ điện thoại…
+751|Ảnh
+752|Ảnh
+753|Ảnh và quyền riêng tư
+756|Cỡ mảnh
+757|Mảnh
+758|Phát
+759|Phát trong DDM
+760|Phát trong trình duyệt
+761|Phát nó
+762|Phát âm báo
+763|Phát trong khi tải
+764|Cổng
+765|Cổng cho kết nối đến
+766|Đang chuẩn bị
+767|Trước
+768|In
+769|In…
+770|Mức ưu tiên
+771|Quyền riêng tư
+772|Chính sách quyền riêng tư
+773|Torrent riêng (chỉ tracker của nó: không DHT, không trao đổi peer)
+774|Két riêng
+775|Két riêng…
+776|Chương trình
+777|Chương trình
+778|Chỉ chương trình, kho nén và tài liệu
+779|Tiến độ
+780|Thuộc tính
+781|Proxy
+782|Đưa thẳng lượt tải đã xong vào két riêng (mã hoá, gỡ khỏi thư mục)
+783|Chất lượng
+784|Chất lượng của tệp mới
+785|Hàng đợi
+786|Trong hàng đợi
+787|Hàng đợi
+788|Kho nén RAR 5
+789|Kho nén RAR
+790|Ngẫu nhiên
+792|Đang đọc thư mục MEGA…
+793|Đang đọc kho nén…
+794|Đang đọc các tệp…
+795|Đang đọc danh sách…
+796|Đang đọc trang…
+797|Đang đọc ảnh…
+798|Đang đọc luồng…
+799|Đang đọc mục lục…
+800|Đang đọc lại trang của video…
+801|Đang đọc…
+802|Đang nhận dữ liệu…
+803|Đang nhận âm thanh…
+804|Đang ghi buổi phát trực tiếp…
+805|Tải lại
+806|Referer:
+807|Đang chuốt lại viền…
+808|Làm mới liên kết tải
+809|Làm mới liên kết tải…
+810|Đăng ký DDM
+811|Đăng ký DDM…
+812|Nhớ đường dẫn này
+813|Gỡ
+814|Gỡ tất cả lượt tải đã xong khỏi danh sách? Các tệp vẫn ở lại trên máy bạn.
+815|Gỡ và xoá
+816|Gỡ và xoá tệp
+817|Gỡ và xoá tệp .torrent
+818|Gỡ và xoá torrent cùng dữ liệu
+819|Gỡ và xoá phần đã về
+820|Xoá nền
+821|Gỡ khỏi danh sách tải
+822|Gỡ khỏi hàng đợi
+823|Xoá nền ảnh
+824|Gỡ siêu dữ liệu
+825|Gỡ siêu dữ liệu…
+826|Gỡ các mục đã chọn
+827|Gỡ két mồi
+828|Gỡ két mồi và mọi thứ bên trong?
+829|Gỡ torrent (giữ lại tệp)
+830|Gỡ kèm tệp (vào Thùng rác)
+831|Bị chương trình diệt vi-rút xoá
+832|Bị chương trình diệt vi-rút xoá
+833|Đang gỡ siêu dữ liệu
+834|Đang gỡ siêu dữ liệu…
+835|Đổi tên
+836|Đổi tên danh mục
+837|Đổi tên…
+838|Đang đổi tên
+839|Gia hạn giấy phép
+840|Sửa chữa
+841|Thay nó
+842|Bắt buộc (chỉ peer đã mã hoá)
+843|Giữ sẵn toàn bộ dung lượng trên đĩa khi torrent bắt đầu
+844|Khởi động lại
+845|Bắt đầu lại từ đầu
+846|Khởi động lại ngay
+847|Tiếp tục
+848|Tiếp tục tất cả
+849|Tiếp tục được: không
+850|Tiếp tục được: có
+851|Tự thử lại khi mất kết nối
+852|Bấm chuột phải vào trang bất kỳ trong trình duyệt và chọn "Tải mọi liên kết bằng DDM" để chọn tệp từ đó.
+853|Chạy thử
+854|Proxy SOCKS5
+855|Safari trên máy Mac
+856|Safari trên iPhone
+857|Liên kết an toàn
+858|Giống Windows
+859|Thứ Bảy
+860|Lưu
+861|Lưu thành
+862|Lưu vào:
+863|Lưu một bản sao…
+864|Lưu tất cả vào
+865|Lưu thành… (thư mục nào cũng được, tên nào cũng được)
+866|Lưu tệp vào
+867|Lưu phụ đề
+868|Lưu ảnh thu nhỏ
+869|Lưu phụ đề của video ngay cạnh nó (.srt)
+870|Lưu ảnh thu nhỏ của video ngay cạnh nó (.jpg)
+871|Lưu vào
+872|Lưu với tên mới
+873|Đã lưu
+874|Đã lưu thành PDF
+875|Đã lưu vào
+876|Để lưu trang thành PDF cần có Microsoft Edge hoặc Google Chrome trên máy này.
+877|Quét tệp đã tải bằng chương trình diệt vi-rút khi xong
+878|Quét vi-rút
+879|Được chương trình diệt vi-rút quét ngay khi tải xong
+880|Được quét khi xong nếu có thể chứa mã độc
+881|Lịch
+882|Đã lên lịch
+883|Bộ lập lịch
+884|Bộ lập lịch…
+885|Tìm kiếm
+886|Bật tô sáng kết quả tìm
+887|Tìm bên trong…
+888|Bảo mật
+889|Bảo mật…
+890|Xem và điều khiển lượt tải từ điện thoại, trên cùng mạng Wi-Fi với máy này.
+891|Đang seed
+892|Seed
+893|Seed / peer
+894|Chọn tất cả
+895|Bỏ chọn tất cả
+896|Tháng Chín
+898|Đặt mật khẩu mồi…
+899|Hãy lập két riêng trước (Công cụ → Két riêng).
+900|Hãy lập két riêng trước: chọn một mật khẩu cho nó.
+901|Lập két
+902|Hãy lập két riêng của bạn
+903|Thiết lập
+904|Đã nhập thiết lập.
+905|Đã lưu thiết lập.
+906|Chia sẻ (seed)
+907|Đã chia sẻ
+908|Đang chia sẻ (seed)
+910|Hiện
+911|Hiện "Thông tin tệp tải" cho lượt tải mới
+912|Hiện "Tải xong" khi một lượt tải kết thúc
+913|Hiện "Tải xong" khi kết thúc
+914|Hiện danh mục
+915|Hiện chi tiết
+916|Hiện trong thư mục
+917|Hiện nó
+918|Hiện lại ở Tuỳ chọn → Chung
+919|Hiện tiến độ
+920|Hiện cửa sổ tiến độ
+921|Hiện thẻ
+922|Hiện nút "Tải video này" trên video trong trình duyệt
+923|Hiện thẻ "Bảo mật" (kiểm tra liên kết, SHA-256 tại chỗ, diệt vi-rút)
+924|Hiện thẻ "Giới hạn tốc độ"
+925|Hiện thẻ "Khi xong"
+926|Hiện cửa sổ tiến độ khi một lượt tải bắt đầu
+927|Cảnh báo khi chạm hạn mức
+928|Tắt máy
+929|Tắt máy ngay
+930|Tắt máy tính khi xong
+931|Tên trang / Liên kết tải / Trang web gốc / Referer
+932|Kích thước
+933|Kích thước:
+934|Ngủ
+935|Ngủ ngay
+936|Âm thanh nhỏ hơn
+937|Âm thanh nhỏ hơn…
+938|Nhỏ nhất
+939|Một số nhà mạng chỉ cho dùng một lượng dữ liệu nhất định mỗi kỳ. DDM tạm dừng các lượt tải khi chạm hạn mức và tiếp tục khi được phép.
+940|Xếp vào thư mục danh mục (Video, Nhạc, Tài liệu…)
+941|Âm thanh
+942|Chỉ âm thanh
+943|Chỉ âm thanh (MP3)
+944|Âm báo
+945|Tệp âm thanh tối đa 10 MB (vài giây là quá đủ).
+946|Nguồn
+947|Tốc độ
+948|Giới hạn tốc độ (tất cả lượt tải)
+949|Giới hạn tốc độ tải: mục Giới hạn tốc độ của cửa sổ tải.
+950|Giới hạn tốc độ: tắt
+951|Giới hạn tốc độ
+952|Tốc độ hiện tại
+953|Thử tốc độ
+954|Bắt đầu
+955|Khởi động DDM cùng Windows (trong khay hệ thống)
+956|Bắt đầu tải
+957|Điểm bắt đầu và độ dài tính bằng giây (ví dụ 0:12 4)
+958|Đếm lại từ không?
+959|Bắt đầu tải lúc
+960|Bắt đầu tải khi khởi động DDM
+961|Bắt đầu ngay
+962|Chạy hàng đợi
+963|Bắt đầu chia sẻ trong DDM ngay khi tạo xong
+964|Hãy chạy torrent trước (hoặc chia sẻ nó); DDM sẽ kiểm tra từng mảnh trên đĩa.
+965|Hãy chạy torrent để xem các tracker của nó hoạt động.
+966|Hãy chạy torrent để xem nó đang kết nối với ai.
+967|Đang bắt đầu…
+968|Bắt đầu khi dữ liệu về tới
+969|Tình trạng
+970|Thống kê
+971|Thống kê…
+972|Trạng thái
+973|Trạng thái:
+974|Dừng
+975|Dừng tải lúc
+976|Dừng hàng đợi
+977|Ngừng chia sẻ
+978|Ngừng chia sẻ (seed)
+979|Ngừng chia sẻ sau (phút, 0 = không bao giờ)
+980|Ngừng chia sẻ sau số phút (để trống = như trong Tuỳ chọn)
+981|Ngừng chia sẻ ở tỷ lệ (0 = không bao giờ)
+982|Ngừng chia sẻ ở tỷ lệ (để trống = như trong Tuỳ chọn)
+983|Đã dừng
+984|Đang dừng…
+985|Đã đăng ký theo dõi
+986|Đăng ký theo dõi
+987|Đăng ký theo dõi
+988|Đăng ký theo dõi…
+989|Ngôn ngữ phụ đề (en, es, … hoặc all)
+990|Chủ Nhật
+991|Super-seeding (chỉ khi bạn là người chia sẻ đầu tiên)
+992|Có hỗ trợ
+993|Hàng đợi đồng bộ
+994|Kho nén TAR
+995|Đã gỡ các thẻ (tên bài, nghệ sĩ, album, chú thích, ảnh bìa), chương và tên bộ mã hoá.
+996|Đã gỡ các thẻ (tiêu đề, chú thích, ngày tạo, vị trí, thiết bị), chương và tên bộ mã hoá.
+997|Nhận lượt tải từ trình duyệt của tôi
+998|Tác vụ
+999|Thử kết nối
+1000|Đang thử…
+1001|Cái này không giống một giá trị kiểm. Nó phải gồm 8, 32, 40, 64, 96 hoặc 128 chữ và số (0-9, a-f).
+1002|Không dùng được tệp đó.
+1003|Tệp đó không còn trong két nữa.
+1004|Đó không phải liên kết hay tệp mà DDM mở được.
+1005|Danh sách đó đã cũ: hãy bấm nút lần nữa.
+1006|Không tải được tệp .torrent.
+1007|Không lưu được tệp .torrent.
+1008|Không đọc được bản kê DASH.
+1009|Bản kê DASH không có nội dung.
+1010|Bản kê DASH không có gì để DDM lưu (có thể nó được bảo vệ).
+1011|Kho nén RAR bị hỏng.
+1012|Mục lục của tệp ZIP bị hỏng.
+1013|Mục lục ZIP64 bị hỏng.
+1014|Chương trình diệt vi-rút mà Windows dùng
+1015|Chương trình diệt vi-rút tìm thấy mối đe doạ
+1016|Bộ xoá nền không hoàn thành được.
+1017|Bản DDM này thiếu bộ xoá nền. Hãy cài lại DDM.
+1018|Tệp của bộ xoá nền bị hỏng.
+1019|Trình duyệt không in được trang này.
+1020|Nút đóng (X) để DDM chạy tiếp trong khay hệ thống
+1021|Kết nối đóng quá sớm.
+1022|Mất kết nối tới máy chủ của video.
+1023|Mất kết nối.
+1024|Mật khẩu hiện tại không đúng.
+1025|Nhập lại mật khẩu mồi
+1026|Đã đặt mật khẩu mồi. Hãy khoá két rồi mở bằng mật khẩu mồi để cất vào đó những tệp vô hại.
+1027|Mật khẩu mồi phải khác mật khẩu thật.
+1028|Đã gỡ két mồi.
+1029|Đĩa đã đầy.
+1030|Đã gỡ thuộc tính của tài liệu (tác giả, công ty, người lưu cuối, ngày tháng, tiêu đề, thẻ, trường tự đặt).
+1031|Lượt tải vẫn tiếp tục
+1032|Đã lưu danh sách tải.
+1033|Lượt tải bị gián đoạn.
+1034|Dữ liệu đã tải sẽ vào Thùng rác và lượt tải bắt đầu lại từ 0%.
+1035|Các tệp đã tải sẽ vào Thùng rác. Torrent vẫn ở trong danh sách, tạm dừng ở 0%: hãy chạy nó để tải lại.
+1036|Bộ cài đã tải không khớp với thông tin cập nhật. Nó chưa được chạy.
+1037|Bộ cài đã tải không có chữ ký của DedSec. Nó chưa được chạy: hãy tải DDM từ trang chính thức.
+1038|Điểm kết thúc phải sau điểm bắt đầu.
+1039|Tệp về tới trong tình trạng hỏng (kiểm tra toàn vẹn của MEGA thất bại). Hãy xoá và tải lại.
+1040|Tệp trên máy chủ đã đổi — hãy chạy lại từ đầu.
+1041|Tệp kết thúc quá sớm.
+1042|Tệp bị hỏng.
+1043|Tệp quá lớn đối với công cụ này (tối đa 512 MB).
+1044|Tệp quá lớn để hiện ở đây.
+1045|Tệp không còn trên đĩa nữa.
+1046|Tệp không còn ở đó nữa.
+1047|Danh sách tệp sẽ về cùng thông tin torrent (liên kết magnet cần có peer trước đã).
+1048|Danh sách tệp của kho nén 7z này được bảo vệ bằng mật khẩu.
+1049|Danh sách tệp của kho nén RAR này được bảo vệ bằng mật khẩu.
+1050|Tệp trên máy chủ đã đổi trong lúc X-Ray đang đọc. Hãy thử lại.
+1051|Không có tệp hay thư mục đó.
+1052|Thư mục rỗng.
+1053|Khoá trong liên kết thư mục MEGA này sai, hoặc thư mục rỗng.
+1054|Khoá trong liên kết MEGA này sai. Hãy chép lại toàn bộ liên kết.
+1055|Liên kết đã hết hạn hoặc tệp đã bị dời đi. Hãy dùng Làm mới liên kết tải.
+1056|Liên kết là một địa chỉ IP trần, không phải một trang có tên.
+1057|Nhập lại mật khẩu mới
+1058|Trang này không có ảnh cho video đó.
+1059|Trang mà nó đến từ đó bị liệt kê là phát tán mã độc (URLhaus).
+1060|Trang tải quá lâu. Hãy thử lại khi trang tải xong.
+1061|Đã đổi mật khẩu.
+1062|Cổng phải là một số từ 1024 đến 65535.
+1063|Két riêng đang khoá
+1064|Cùng một tệp dưới nhiều tên: xem chúng và lấy lại chỗ trống
+1065|Nhập lại mật khẩu đó
+1066|Việc quét chạy ngầm ngay sau khi tệp được lưu, trước khi bạn mở. Tệp có mối đe doạ sẽ được đánh dấu đỏ trong danh sách và bạn nhận được thông báo; nếu chương trình diệt vi-rút gỡ nó đi, DDM sẽ báo cho bạn.
+1067|Chỉ danh mục đã chọn
+1068|Máy chủ không công bố giá trị nào
+1069|Máy chủ cứ gửi dữ liệu khác nhau cho cùng một tệp. Hãy chạy lại từ đầu.
+1070|Máy chủ từ chối tiếp tục tệp này.
+1071|Máy chủ gửi nhầm phần của tệp.
+1072|Máy chủ ngừng trả lời.
+1073|Máy chủ ngừng gửi các phần của tệp nên X-Ray không tiếp tục được. Hãy tải toàn bộ tệp.
+1074|Trang web từ chối (có thể cần bạn đăng nhập). Hãy phát video trong trình duyệt rồi dùng nút Tải video này.
+1075|Chứng chỉ bảo mật của trang không đáng tin.
+1076|Phần tiếng của video, hoặc bất kỳ âm thanh nào, dưới dạng MP3
+1077|Luồng không có mảnh nào.
+1078|Luồng không có gì để tải.
+1079|Luồng không liệt kê chất lượng nào.
+1080|Chủ thể được cắt ra trên nền trong suốt (PNG), tính ngay trên máy bạn: không gửi gì lên mạng
+1081|Không liên lạc được với máy chủ thử. Hãy kiểm tra kết nối internet.
+1082|Bộ máy torrent không khởi động được (có thể chương trình khác đang dùng cổng mạng của nó). Hãy khởi động lại DDM rồi thử lại.
+1083|Bộ máy torrent không khởi động được (xem nhật ký).
+1084|Bộ máy torrent không khởi động được.
+1085|Torrent dừng bất ngờ. Hãy bấm Tiếp tục để chạy tiếp.
+1086|Đã gỡ torrent.
+1087|Hai mật khẩu mới không giống nhau.
+1088|Hai mật khẩu không giống nhau.
+1089|Hiện chưa lấy được thông tin cập nhật.
+1090|Thông tin cập nhật không hợp lệ.
+1091|Liên kết cập nhật phải là https.
+1092|Không mở được két trên tài khoản Windows này.
+1093|Không đọc được két.
+1094|Két đang rỗng. Hãy bấm Thêm tệp… hoặc thả tệp vào đây.
+1095|Két đang khoá.
+1096|Không ghép được hình và tiếng.
+1097|Không còn tìm thấy video trên trang của nó nữa.
+1098|Không ghép được video.
+1099|Thiếu bộ ghép video. Hãy cài lại DDM.
+1100|Địa chỉ của video đã hết hạn. Hãy mở lại trang của video (Làm mới liên kết tải).
+1101|Trang web đã lấy tệp này về:
+1102|Thư mục đó không có tệp nào.
+1103|Đã có danh mục trùng tên (hoặc tên đó không dùng được).
+1104|Kho nén 7z này thiếu phần hoặc bị hỏng.
+1105|Kho nén 7z này giữ danh sách theo cách mà X-Ray không đọc được. Hãy tải toàn bộ tệp.
+1106|Danh sách của kho nén 7z này bị hỏng.
+1107|Tệp CAB này bị hỏng.
+1108|Không mở được tệp danh sách DDM này.
+1109|Tệp danh sách DDM này bị hỏng, đã bị thay đổi, hoặc không phải của DDM.
+1110|Thư mục MEGA này rỗng.
+1111|Liên kết MEGA này không có khoá (phần sau dấu #). Hãy xin liên kết đầy đủ kèm khoá.
+1112|Liên kết MEGA này chưa đầy đủ. Hãy chép lại toàn bộ liên kết.
+1113|Máy này hiện không nối mạng.
+1114|Video TikTok này ở chế độ riêng tư, đã bị gỡ, hoặc cần bạn đăng nhập.
+1115|Tệp WAV này không có âm thanh.
+1116|Tệp WAV này có thiết lập lạ và không dùng được.
+1117|Tệp WAV này được nén theo cách mà trình phát âm thanh của Windows có thể không phát được. Hãy dùng tệp WAV không nén (PCM).
+1118|Tệp WAV này bị hỏng (một phần của nó vượt quá phần cuối).
+1119|Tệp WAV này bị hỏng.
+1120|Địa chỉ YouTube này không phải một video đơn lẻ.
+1121|Tài liệu này bị hỏng (không phải tệp Office hợp lệ).
+1123|Tệp này không phải danh sách tải của DDM.
+1124|Tệp này không còn trong thư mục chia sẻ.
+1125|Tệp này không còn trên MEGA (đã gỡ, hoặc liên kết sai).
+1126|Đây là liên kết thư mục, không phải tệp.
+1127|Đây là buổi phát trực tiếp chỉ chạy trong trình phát của trang web.
+1128|Đây là một trong những bản phối bất tận của YouTube, không phải danh sách phát.
+1129|Đây không phải bản kê DASH.
+1130|Đây không phải tệp danh sách DDM.
+1131|Đây không phải tệp thiết lập DDM.
+1132|Đây không phải tệp GZ.
+1133|Đây không phải tệp âm thanh WAV.
+1134|Đây không phải chương trình Windows.
+1135|Đây không phải tệp ZIP hoàn chỉnh (thiếu mục lục).
+1136|Đây không phải ảnh đĩa mà X-Ray biết.
+1137|Đây không phải danh sách phát hay kênh.
+1138|Đây không phải luồng video.
+1139|Đây không phải địa chỉ web.
+1140|Mục này không còn trong thư mục chia sẻ.
+1141|Khoá này không dùng được trên máy này. Hãy kiểm tra xem bạn đã chép đủ khoá chưa và khoá có được tạo cho Mã cài đặt này không.
+1142|Không hỗ trợ kiểu tải này.
+1143|Liên kết này mở một trang web, không phải một tệp.
+1144|Danh sách này không có video nào DDM tải được (có thể chúng ở chế độ riêng tư hoặc chỉ dành cho thành viên).
+1145|Buổi phát trực tiếp này chưa bắt đầu.
+1146|Liên kết magnet này không hợp lệ.
+1147|Việc này cần bộ xử lý có SSE2 (bất kỳ máy nào trong 20 năm gần đây).
+1148|Không hiện được ảnh này ở đây.
+1149|Ảnh này quá lớn (hơn 60 megapixel).
+1150|Chất lượng này không còn được cung cấp.
+1151|Máy chủ này không cho đọc từng phần của tệp nên X-Ray không xem bên trong được. Bạn vẫn tải bình thường được.
+1152|Trang này không có phụ đề cho video của mình.
+1153|Trang này bị liệt kê là phát tán mã độc (URLhaus).
+1154|Tệp torrent này bị hỏng.
+1155|Tệp torrent này quá lớn.
+1156|Chưa biết danh sách tệp của torrent này: nó sẽ về khi torrent chạy và tìm được người đang chia sẻ.
+1157|Tệp két này bị hỏng.
+1158|Tệp két này đã bị thay đổi hoặc hỏng; không mở được.
+1159|Video này không có địa chỉ nào DDM đọc được.
+1160|Video này không có phụ đề ở bất kỳ ngôn ngữ nào.
+1161|Video này giới hạn độ tuổi: YouTube yêu cầu bạn đăng nhập.
+1162|Video này chỉ dành cho thành viên của kênh.
+1163|Video này ở chế độ riêng tư.
+1164|Video này được bảo vệ (DRM): chỉ phát được trong trình phát riêng của trang web.
+1165|Video này yêu cầu bạn đăng nhập. Hãy đăng nhập vào trang web trong trình duyệt rồi dùng nút Tải video này ở đó.
+1166|Phát hiện mối đe doạ
+1167|Phát hiện mối đe doạ!
+1168|Đã gỡ mối đe doạ
+1169|Thứ Năm
+1170|Đánh dấu tất cả mục đang hiện
+1171|Hãy đánh dấu ít nhất một nơi để tìm.
+1172|Hãy đánh dấu những gì cần tải. Bấm vào một dòng để đánh dấu; Shift+bấm sẽ đánh dấu tất cả ở giữa.
+1173|Thời gian
+1174|Còn lại
+1175|Hôm nay
+1177|Mất
+1178|Công cụ
+1179|Trang hay dùng
+1181|Cổng Tor (9150 Tor Browser, 9050 dịch vụ)
+1182|Torrent
+1183|Chi tiết torrent…
+1185|Torrent
+1186|Số torrent cùng lúc
+1187|Torrent không dùng liên kết tải: DDM tự tìm những người đang chia sẻ tệp.
+1188|Tracker
+1189|Địa chỉ tracker cần thêm, mỗi dòng một địa chỉ
+1190|Tracker
+1191|Tracker (mỗi dòng một cái; một dòng trống mở nhóm dự phòng)
+1192|Tracker thêm vào mọi torrent mới
+1193|Tốc độ truyền
+1194|Bản thử đã hết — hãy nhập khoá giấy phép để tải tiếp
+1195|Cố ghi ra ngoài thư mục của nó
+1196|Cắt
+1197|Cắt…
+1198|Thử lại
+1199|Đang thử
+1200|Thứ Ba
+1201|Hãy bật nó lên rồi quét mã bằng máy ảnh điện thoại.\n\nChỉ người có mã (hoặc liên kết của mã) mới vào được: liên kết chứa một khoá bí mật. Nó chỉ chạy trong mạng nhà bạn; không có gì đi qua internet.
+1202|Tắt máy tính khi xong
+1203|Đã tắt trong DDM (Tuỳ chọn → Trình duyệt).
+1204|Kiểu
+1205|Hãy gõ địa chỉ tracker (như udp://tracker.example.org:1337/announce), mỗi dòng một cái.
+1206|Kiểu:
+1208|Hoàn tác
+1209|MEGA trả lời bất thường.
+1210|Chưa xong
+1211|Lượt tải chưa xong
+1212|Không rõ
+1213|Không rõ kích thước
+1214|Mở khoá
+1215|Bỏ đăng ký theo dõi
+1216|Bỏ đánh dấu tất cả
+1217|Lên
+1218|Cập nhật
+1219|Để DDM tự cập nhật (phiên bản mới cài lặng lẽ khi không có gì đang tải)
+1220|Cập nhật ngay
+1221|Bản cập nhật đã sẵn sàng
+1222|Giới hạn tải lên (KB/s, 0 = không)
+1223|Giới hạn tải lên (KB/s, 0 = không giới hạn)
+1224|Dùng DDM trước
+1225|Dùng thiết lập proxy của Windows
+1226|Dùng tất cả kết nối mạng cùng lúc (Wi-Fi + Ethernet + điểm phát sóng)
+1227|Hãy dùng ít nhất 4 ký tự.
+1228|Dùng nó
+1229|Dùng cho các liên kết bạn dán, thêm bằng Thêm URL hoặc chép. Lượt tải đến từ trình duyệt vẫn giữ giá trị của chính trình duyệt. Một số trang đưa tệp khác (hoặc không đưa gì) cho điện thoại, trình duyệt khác hay chương trình tải.
+1230|User agent
+1231|User agent (lượt tải bạn tự thêm)
+1232|Tên người dùng (tuỳ chọn)
+1233|Xác minh giá trị kiểm
+1234|Xác minh giá trị kiểm…
+1235|Video
+1236|Hình và tiếng
+1238|Chất lượng video
+1239|Video thành GIF
+1240|Video thành GIF…
+1241|Video
+1242|Video trên trang này
+1244|Xem
+1247|Đang chờ
+1248|Đang chờ cắm sạc
+1249|Đang chờ liên kết tải mới
+1250|Đang chờ trong hàng đợi
+1251|Theo dõi bộ nhớ tạm: liên kết tệp, magnet và MEGA được chép sẽ mở cửa sổ tải
+1252|Trang web
+1253|Trang web
+1254|Web seed (tuỳ chọn: địa chỉ web có cùng những tệp đó)
+1255|Trang
+1256|Thứ Tư
+1257|Những gì DDM tìm hiểu được về liên kết và tệp này
+1258|Những gì DDM ghi lại trong lúc làm việc (hữu ích khi có trục trặc)
+1259|Quét những gì
+1260|Khi đã đặt proxy (Kết nối), các peer cũng đi qua đó
+1261|Khi xong
+1262|Trình quản lý tải nào?
+1263|Trong lúc tải
+1264|Ai ký vào nó sẽ được kiểm tra khi nó về tới máy bạn.
+1266|Gói cài đặt Windows (MSI)
+1267|Windows không phát được tệp này ở đây. Hãy dùng Phát trong trình duyệt.
+1268|Windows không phát được định dạng này ở đây. Hãy dùng Phát trong trình duyệt.
+1269|Windows không đọc được ảnh này (JPEG, PNG, BMP, GIF hoặc TIFF).
+1270|Windows không đọc được ảnh này.
+1271|Windows không lưu được ảnh PNG.
+1272|Windows không lưu được loại ảnh này.
+1273|Thư viện Windows (DLL)
+1274|Windows trên máy này không có bộ mã hoá video H.264 (bản Windows N cần Media Feature Pack của Microsoft).
+1275|Chương trình Windows
+1276|Lối tắt Windows
+1277|Máy này không có các thành phần trình phát đa phương tiện của Windows (bản Windows N cần Media Feature Pack của Microsoft). Hãy dùng Phát trong trình duyệt.
+1278|Âm thanh của Windows
+1279|Có tiện ích, DDM sẽ bắt lượt tải và hiện "Tải video này" trên các video. Chỉ cần một cú bấm trong cửa hàng của trình duyệt.
+1280|Được tính khi tải xong
+1281|Đang làm việc…
+1282|Hãy viết như thế này: 0:12 4 (điểm bắt đầu, rồi độ dài).
+1283|Hãy viết như thế này: 1:20-2:45 (bắt đầu-kết thúc).
+1284|Sai mật khẩu.
+1285|Sai mật khẩu. Két bị khoá một lúc.
+1286|X-Ray (xem bên trong)…
+1287|Soi một liên kết hoặc một tệp
+1288|X-Ray không tách riêng được
+1289|X-Ray không kết nối được.
+1290|X-Ray không tải được phần đó.
+1291|X-Ray không xem được bên trong.
+1292|X-Ray không đọc được phần đó của tệp.
+1293|X-Ray không đọc được các thư mục của ảnh đĩa này.
+1294|X-Ray không biết cách xem bên trong tệp này.
+1295|X-Ray: xong
+1296|X-Ray…
+1300|Có
+1301|Có (Windows kiểm tra trước khi chạy)
+1302|Bạn có 60 giây để huỷ trước đã.
+1303|YouTube trả lời về một video khác.
+1304|YouTube yêu cầu xác nhận đây không phải bot. Hãy chắc rằng bạn đã đăng nhập YouTube trong trình duyệt này, rồi phát lại video.
+1305|Không đọc được YouTube.
+1306|Không đọc được YouTube. Hãy thử lại sau giây lát.
+1307|YouTube không đưa luồng thường cho video này.
+1308|YouTube không đưa buổi phát trực tiếp này cho DDM. Hãy thử lại khi nó kết thúc.
+1309|YouTube không đưa video này.
+1310|YouTube báo danh sách này không tồn tại.
+1311|Không đọc được câu trả lời của YouTube.
+1312|Không đọc được trang của YouTube (có thể nó ở chế độ riêng tư).
+1313|Không đọc được luồng của YouTube.
+1314|Bản thử 30 ngày của bạn đã hết. Hãy nhập khoá giấy phép để mở mọi tính năng, hoặc mua giấy phép trên trang DDM — mở khoá ngay lập tức. Chưa kích hoạt thì không dùng được DDM.
+1315|Giấy phép DDM của bạn hết hạn hôm nay
+1316|Giấy phép DDM của bạn đã hết hạn. Hãy gia hạn (hoặc mua mới) trên trang DDM rồi nhập khoá mới. DDM bị khoá cho đến khi nhập một giấy phép hợp lệ.
+1317|Ngày giờ trên máy bạn sớm hơn lần cuối dùng DDM. Hãy đặt lại ngày giờ cho đúng (hoặc nối mạng), rồi bấm Thử lại.
+1318|Danh sách tải của bạn
+1319|Khoá của bạn gắn với máy này: hãy gửi Mã cài đặt kèm thông tin mua hàng (admin@dedseec.com).
+1320|Giấy phép của bạn sắp hết hạn. Hãy gia hạn để DDM chạy tiếp — hết hạn rồi thì DDM bị khoá cho đến khi nhập khoá giấy phép mới.
+1321|User agent của riêng bạn
+1322|Tự đặt…
+1323|Kho nén ZIP
+1324|Kho nén ZIP (ZIP64)
+1325|ZIP, TAR, TAR.GZ, GZ và ISO, vào thư mục cạnh kho nén
+1326|Nén Zstandard
+1327|một liên kết, không phải tệp
+1329|mọi ngôn ngữ
+1332|do DedSec Cyber Security Research Institute · admin@dedseec.com
+1333|đã đổi trên máy chủ
+1334|đã nén (7z)
+1335|đã nén (CAB)
+1336|đã nén (GZ)
+1337|đã nén (RAR)
+1338|không tải được
+1339|không ghi được xuống đĩa
+1340|tạo tệp
+1347|tệp sẽ vào
+1348|tệp cùng lúc
+1349|các tệp sẽ vào
+1351|chuyển sang ngủ
+1354|không được hỗ trợ
+1355|tệp .torrent của nó
+1356|giá trị kiểm không khớp (hỏng ngay trên máy chủ)
+1357|dữ liệu của nó kết thúc quá sớm
+1358|dữ liệu của nó bị hỏng
+1359|các tệp đã tải và tệp .torrent của nó
+1360|cứ từ chối
+1363|liên kết magnet
+1365|tệp đa phương tiện
+1367|không có TLS
+1368|không phải tệp
+1370|chưa mở trên bộ định tuyến
+1371|chưa tải gì cả
+1372|ảnh và tài liệu
+1373|chương trình kịch bản
+1374|tắt máy
+1376|chưa rõ kích thước
+1377|không rõ kích thước
+1378|chỉ tiếng · chuyển đổi trên máy bạn
+1379|chỉ tiếng · chất lượng gốc
+1380|chia thành nhiều phần
+1381|lưu theo cách bất thường
+1382|luồng · tiếng
+1383|luồng · hình + tiếng
+1385|kho nén hỏng ở chỗ này
+1386|trang của video không trả lời.
+1387|danh sách này
+1392|thử quá nhiều lần
+1393|tệp torrent
+1394|torrent: bộ máy không khởi động được: 
+1396|kiểu nén bất thường
+1398|hình + tiếng
+1399|trang web
+1401|chương trình diệt vi-rút của bạn
+1403|µTP (nhẹ nhàng hơn với kết nối internet khi torrent đang chạy)
+1404|\n\nCác mạng khác của máy này: {1}
+1405|\n\n{1} đã tải sẽ vào Thùng rác (bạn khôi phục lại được từ đó).
+1406|\n\n{1} đã tải sẽ vào Thùng rác (bạn khôi phục lại được từ đó).
+1407|\n\nCó gì mới:\n{1}
+1408|\n• {1} — {2} bản sao, mỗi bản {3}
+1409|\n• …và {1} mục nữa
+1410|\n• …và {1} mục nữa.
+1411| (chứng chỉ từ {1})
+1412| (máy chủ trả lời {1})
+1413| và {1} tệp nữa
+1414| đến {1}
+1415| · DHT {1} nút
+1416| · tạo {1}
+1417| · đọc trong {1} ({2})
+1418| · đang chia sẻ {1}
+1419| · mất {1}
+1420| · đến {1}
+1421| · cả torrent {1}
+1422| · {1} / {2} trong bầy
+1423| · còn {1}
+1424| · {1} trong hàng đợi
+1425| · {1} đang chạy, {2} đang chia sẻ
+1426| · {1} fps
+1427|Trang .{1} thường bị dùng cho lừa đảo và mã độc.
+1428|Tệp .tar.gz chỉ cho thấy các tệp bên trong khi được bung hết (nó được gói thành một khối). Kích thước đang hiện: tệp .tar bên trong{1}
+1429|Một chương trình giữa {1}
+1430|Một chương trình giả làm .{1}
+1431|Giới thiệu {1}
+1432|Thêm vào {1}
+1433|Thêm {1} tệp vào két riêng?
+1434|Thêm {1} vào két riêng?
+1435|{1} cơ bản
+1436|Pin dưới {1}%
+1437|Tốt nhất: {1}.
+1438|Dựng {1}
+1439|Đã gỡ máy ảnh, vị trí GPS, ngày tháng, phần mềm, chú thích và các chi tiết ẩn khác ({1} phần).
+1440|Đã gỡ máy ảnh, vị trí GPS, ngày tháng, phần mềm, chú thích và các chi tiết ẩn khác ({1} phần).
+1441|Đã thêm danh mục: {1}
+1442|{1} đã kiểm tra: không thấy mối đe doạ nào.
+1443|Đến giờ đã kiểm tra {1}
+1444|Đang kiểm tra các tệp… {1}%
+1445|Giá trị kiểm ({1}) khớp: tệp về nguyên vẹn.
+1446|Đang so với {1}…
+1447|Đang nén {1}
+1448|Kết nối: {1} cộng lại
+1450|Đang chuyển đổi {1}
+1451|Không tạo được tệp trong {1}.
+1452|Không tạo được {1}.
+1453|Không mã hoá được {1} (đĩa đầy?).
+1454|Không mở được {1} (có đang mở trong chương trình khác không?).
+1455|Không mở được {1}.
+1456|Không nén được {1}.
+1457|Không lưu được {1} (đĩa đầy?).
+1458|Không lưu được {1}.
+1459|Không khởi động được {1}.
+1460|Không ghi được tệp (lỗi {1}).
+1461|Không ghi được vào {1}.
+1462|Đang cắt {1}
+1463|DDM không tạo được thư mục {1}.
+1464|DDM không dùng được thư mục {1}.
+1465|DDM xem lại danh sách này sau mỗi vài giờ và tự tải các video mới của nó ({1}).\n\nCông cụ → Đăng ký theo dõi cho bạn xem và dừng các đăng ký.
+1466|DDM xem lại {1} sau mỗi vài giờ và tự tải các video mới ({2}).\n\nCông cụ → Đăng ký theo dõi cho bạn xem và dừng các đăng ký.
+1467|DDM không đọc được {1}.
+1468|DDM không lưu được tệp PDF vào {1}.
+1469|DDM không biết tệp này đến từ trang nào. Hãy mở trang đó trong trình duyệt rồi bấm vào liên kết tải của tệp: DDM sẽ nhận ra đó là lượt tải này và chạy tiếp từ {1}.
+1470|DDM đã tải {1} MB trong {2} giờ qua. Các lượt tải sẽ chạy tiếp khi hạn mức cho phép.
+1471|DDM tìm thấy dấu hiệu cho thấy tệp này có thể gây hại cho máy bạn:\n\n{1}\nChỉ tải nếu bạn tin nguồn gốc của nó.
+1472|Giấy phép DDM hết hạn sau {1} ngày
+1473|Giấy phép DDM hết hạn sau {1} ngày
+1474|Giờ thì DDM nhận lượt tải từ trình duyệt của bạn và mở liên kết magnet.\n\nCòn một bước nữa: trình duyệt chỉ cho một tiện ích nhận lượt tải. Ở từng trình duyệt, hãy tắt tiện ích của {1} để nó không lấy tệp trước DDM (DDM có thể mở trang tiện ích của trình duyệt giúp bạn).
+1475|DDM đã mở trang mà tệp này đến từ đó trong trình duyệt của bạn. Hãy bấm vào liên kết tải của tệp ở đó (đăng nhập hoặc vượt bước xác minh nếu trang yêu cầu). DDM sẽ nhận ra đó là lượt tải này, lấy liên kết mới và chạy tiếp từ {1}: không mất phần nào đã tải.
+1476|Bản thử DDM — còn {1} ngày
+1477|Bản thử DDM — còn {1} ngày
+1479|DDM — {1} đang tải · {2}
+1480|Hỏng: giá trị kiểm {1} không khớp. Hãy tải lại.
+1481|Xoá danh mục {1}?\n\nCác lượt tải và tệp của nó vẫn ở nguyên chỗ cũ; chúng lại được liệt kê trong các danh mục có sẵn.
+1482|Xoá hàng đợi "{1}"? Các lượt tải trong đó vẫn ở lại danh sách.
+1483|Xoá hẳn {1} khỏi két? Không lấy lại được.
+1484|Chương trình nguỵ trang: {1}
+1485|Xong: {1}
+1486|Xuống {1} · Lên {2}
+1487|Tải {1}
+1488|Tải {1} tệp ({2})
+1489|Tải {1} tệp ({2})
+1490|Tải {1} mục? DDM chạy vài mục một lúc (Tuỳ chọn → Kết nối → Số lượt tải cùng lúc).
+1491|Tải {1} video
+1492|Đang tải {1}%
+1493|Lỗi — {1}
+1494|Lỗi: {1}
+1495|Đang giải nén {1}
+1496|Loại tệp của {1}
+1497|Thấy {1} trên {2}
+1502|Ẩn thẻ "{1}"
+1504|Mã cài đặt: {1}
+1505|Đây là chương trình giả làm .{1} ({2}).
+1506|Nó tên là .{1} nhưng thật ra là một chương trình Windows.
+1507|Nó tên là .{1} nhưng thật ra là một lối tắt Windows.
+1508|Nó tên là .{1} nhưng thật ra là một chương trình kịch bản.
+1509|Nó tên là .{1} nhưng thật ra là một tài liệu Office hoặc bộ cài.
+1510|Giữ {1}
+1511|Cấp cho {1} · trọn đời
+1512|Cấp cho {1}. {2} Cảm ơn bạn đã mua DDM.
+1513|Lỗi MEGA {1}. DDM sẽ thử lại.
+1514|MEGA đang bận (lỗi {1}).
+1515|Đã tạo {1} — DDM đang chia sẻ nó (Torrent → Đang seed).
+1516|Đã tạo {1}.
+1517|Đang thu nhỏ {1}
+1518|Đã chuyển tới {1}
+1519|Đang chuyển {1}…
+1520|Địa chỉ mới cho {1}
+1521|Lượt tải {1} mới sẽ vào {2}
+1522|Không có bản trùng trong {1}.
+1523|Không có gì khớp với "{1}"
+1524|Không có gì khớp với "{1}".
+1525|Bên trong không có gì đáng ngờ. Chỉ tải những tệp bạn đánh dấu{1}
+1526|Hiện tại: {1}
+1527|Mỗi dòng một địa chỉ tracker. {1}
+1528|Đang trực tuyến: {1}
+1529|Đang mở {1}
+1530|Đang nén {1}
+1531|Đang nén {1}…
+1532|Tạm dừng ở {1}%
+1533|Phát — {1}
+1534|Cổng {1}
+1535|Không dùng được cổng {1} ({2})
+1536|Cổng {1} đang bị chương trình khác dùng.
+1537|Đang đọc thư mục… {1}
+1538|Đang đọc các tệp… {1}%
+1539|Đang đọc danh sách… {1}
+1540|Đang đọc danh sách… {1} video
+1541|Đang đọc lại trang của video cho {1}…
+1542|Đang nhận dữ liệu · {1} seed · {2} peer
+1543|Đang nhận dữ liệu · {1} seed · {2} peer
+1544|Đang nhận dữ liệu · {1} seed · {2} peer
+1545|Đang nhận dữ liệu · {1} seed · {2} peer
+1547|Gỡ mọi thông tin mà {1} cho biết về nơi, lúc, người và thứ đã tạo ra nó (máy ảnh, vị trí GPS, ngày tháng, tác giả, phần mềm, chú thích, thẻ)?\n\nẢnh, âm thanh hay chữ vẫn y nguyên. Bản gốc sẽ vào Thùng rác.
+1548|Gỡ {1} khỏi danh sách tải?{2}
+1549|Gỡ {1} khỏi danh sách và đưa tệp .torrent của nó vào Thùng rác?
+1550|Gỡ {1} khỏi danh sách và đưa các tệp đã tải cùng tệp .torrent của nó vào Thùng rác?
+1551|Đã gỡ {1}
+1552|Đã gỡ {1} và tệp .torrent
+1553|Đang gỡ siêu dữ liệu khỏi {1}
+1554|Đang xoá nền của {1}
+1555|Giống Windows ({1})
+1556|Đã lưu {1} (nền trong suốt) trong {2} giây.
+1557|Đã lưu {1} ({2}).
+1558|Đã lưu {1}: {2} → {3}.
+1559|Hãy quét mã bằng máy ảnh điện thoại (điện thoại phải ở cùng mạng Wi-Fi), hoặc mở liên kết này trên điện thoại:\n\n{1}\n\nBạn có thể thêm liên kết, tạm dừng, tiếp tục, dừng hoặc gỡ lượt tải và theo dõi tiến độ.\n\nNếu Windows hỏi DDM có được dùng mạng không, hãy cho phép mạng riêng.
+1560|{1} đã quét: không thấy mối đe doạ nào.
+1561|Đang quét bằng {1}…
+1562|Đã lên lịch · {1}%
+1563|Hiện: {1}
+1564|Do {1} ký.
+1565|Do {1} ký. Windows sẽ kiểm tra đầy đủ chữ ký khi tệp về tới máy bạn.
+1566|Giới hạn tốc độ: {1}
+1567|Bắt đầu sau {1} giây…
+1568|Ngừng tải video mới của {1}?\n\nCác video đã tải vẫn còn.
+1569|MỐI ĐE DOẠ: {1}
+1570|Đang thử với {1} kết nối…
+1571|Đang thử với {1} kết nối…
+1572|Không tải được tệp .torrent (máy chủ trả lời {1}).
+1573|Không có tệp danh sách chặn: {1}
+1574|Giá trị kiểm mà trang web công bố cho {1} (MD5, SHA-1, SHA-256, SHA-512 hoặc CRC-32). Để trống nếu chỉ muốn xem SHA-256 của tệp
+1575|Bản sạch đã lưu thành {1} (bản gốc đang được dùng nên DDM giữ nguyên).
+1576|Bản sạch đã lưu thành {1}.
+1577|Tệp không còn trong {1} nữa (đã dời đi hoặc đã xoá).
+1578|Không có thư mục cần theo dõi: {1}
+1579|Không khởi động được bộ cài. Hãy tự chạy nó: {1}
+1580|Liên kết đã hết hạn (máy chủ trả lời {1}). Hãy mở lại trang tải.
+1581|Đoạn muốn giữ, từ-đến (ví dụ 1:20-2:45). Tệp dài {1}
+1582|Trình phát dừng lại ({1}). Hãy dùng Phát trong trình duyệt.
+1583|Máy chủ trả lời {1} (liên kết có thể đã hết hạn).
+1584|Máy chủ trả lời {1}.
+1585|Máy chủ gặp trục trặc ({1}). DDM sẽ thử lại.
+1586|Máy chủ công bố {1} {2}
+1587|Máy chủ từ chối lượt tải ({1}).
+1588|Trang web trả lời {1}.
+1589|Trang này có từ {1}.
+1590|Trang này nhái {1} ({2}).
+1591|Trang này mới (đăng ký cách đây {1} ngày).
+1592|Trang này dùng tên {1} nhưng không thuộc về {2} ({3}).
+1593|Trang này mới đăng ký cách đây {1} ngày.
+1594|Trang này mới đăng ký cách đây {1} ngày.
+1595|Tên trang chỉ khác {1} một chữ cái ({2}).
+1596|Tên trang dùng chữ cái của bảng chữ khác mà trông giống chữ của ta ({1}).
+1597|Không khởi động được torrent ({1}).
+1598|Torrent đã sẵn sàng:\n{1}
+1599|Torrent đã sẵn sàng:\n{1}\n\nCó thể chép liên kết magnet của nó để chia sẻ mà không cần tệp.
+1600|Không tải được bản cập nhật: {1}
+1601|Máy chủ cập nhật trả lời {1}.
+1602|Máy chủ của video trả lời {1}.
+1603|{1} không có siêu dữ liệu nào.
+1604|Kho nén này được nén theo cách mà DDM không bung được ({1}). Hãy mở nó bằng một chương trình nén.
+1605|Không chuyển đổi được tệp này: {1}
+1606|Tệp này bị hỏng hoặc thật ra không phải tệp .{1}.
+1607|Đây không phải trang riêng của {1}, dù mang tên đó ({2}).
+1608|Liên kết này đã có trong danh sách tải của bạn ({1}).
+1609|Tệp torrent này bị hỏng hoặc không phải torrent ({1}).
+1610|Video này không có phụ đề tiếng {1}.
+1611|Sai mật khẩu quá nhiều lần. Hãy thử lại sau {1} giây.
+1612|Torrent — {1}
+1613|Bản thử · còn {1} ngày
+1614|Bản thử · còn {1} ngày
+1615|Đang bung {1}…
+1616|Có hiệu lực đến {1}.
+1617|Video {1}
+1618|Đang làm · {1}
+1619|Đang làm… {1}%
+1620|X-Ray xem bên trong kho nén (ZIP, RAR, 7z, TAR, CAB), ảnh đĩa (ISO), torrent và chương trình (EXE, MSI). {1} không thuộc nhóm nào trong số đó.
+1621|Bạn đang ở ngày {1} trên 30. Trong thời gian dùng thử mọi thứ đều mở. Hãy mua giấy phép bất cứ lúc nào để giữ DDM sau khi hết hạn.
+1622|YouTube trả lời {1}.
+1623|Máy tính sẽ {1} sau {2} giây.
+1624|Máy tính sẽ {1} sau {2} giây.
+1627|hoạt động {1}
+1629|không khởi động được {1} (lỗi {2})
+1631|đang tải {1}%
+1633|đã mở trên bộ định tuyến ({1})
+1634|video {1}
+1635|{1}\n\nMở nó có thể gây hại cho máy tính.
+1636|{1}\n\nSHA-256: {2}
+1637|{1}\n\nTừ giờ dùng {2} kết nối cho mỗi lượt tải chứ?
+1638|{1}\nGiá trị kiểm {2} không khớp: tệp bị hỏng dọc đường. Hãy tải lại.
+1639|{1}\n{2} Đừng mở nó.
+1641|{1} (chương trình diệt vi-rút của Windows)
+1642|{1} / {2}   ·   đã tải
+1643|{1} / {2} đã kết nối
+1644|{1} / {2} đã kết nối{3}
+1645|{1} / …   ·   đã tải
+1648|Tiện ích {1}
+1649|{1} đã tải rồi
+1650|Kho nén {1}
+1651|Máy này cũng có {1}.\n\nBạn muốn DDM là nơi bắt lượt tải, video và liên kết magnet trước chứ?
+1652|{1} đã chặn tệp này: nó có thể chứa mối đe doạ.
+1653|{1} sẽ chạy tiếp từ chỗ đã dừng.
+1654|{1} sẽ chạy tiếp từ {2}.
+1655|{1} kết nối · mỗi kết nối {2}
+1656|{1} kết nối: {2}\n
+1657|{1} kết nối · mỗi kết nối {2}
+1658|{1} kết nối: {2}\n
+1659|{1} lượt tải
+1660|{1} thoát {2}
+1661|{1} thoát {2} (quá giờ)
+1662|{1} thoát {2} (quá giờ){3}
+1663|{1} thoát {2}{3}
+1664|{1} tệp
+1665|{1} tệp không tách riêng ra được (mật khẩu, nén hoặc một liên kết): hãy dùng "{2}" cho nó.
+1666|{1} tệp không tách riêng ra được (mật khẩu, nén hoặc một liên kết): hãy dùng "{2}" cho chúng.
+1667|Đã bung {1} tệp vào {2}.
+1668|{1} tệp có bản sao (có thể lấy lại {2}).
+1669|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy nó trước khi nó về tới máy bạn.
+1670|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy nó trước khi chúng về tới máy bạn.
+1671|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy chúng trước khi nó về tới máy bạn.
+1672|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy chúng trước khi chúng về tới máy bạn.
+1673|{1} tệp cần một chương trình nén (đã nén hoặc có mật khẩu).
+1674|Đã lưu {1} tệp vào {2}.
+1675|{1} tệp · {2} · đã mã hoá
+1676|{1} tệp · {2} · lưu trong thư mục tên "{3}"
+1677|{1} tệp · {2} · {3}
+1678|{1} tệp
+1679|{1} tệp được mã hoá vào két riêng và gỡ khỏi thư mục của chúng cùng khỏi danh sách.
+1680|{1} tệp không tách riêng ra được (mật khẩu, nén hoặc một liên kết): hãy dùng "{2}" cho nó.
+1681|{1} tệp không tách riêng ra được (mật khẩu, nén hoặc một liên kết): hãy dùng "{2}" cho chúng.
+1682|Đã bung {1} tệp vào {2}.
+1683|{1} tệp có bản sao (có thể lấy lại {2}).
+1684|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy nó trước khi nó về tới máy bạn.
+1685|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy nó trước khi chúng về tới máy bạn.
+1686|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy chúng trước khi nó về tới máy bạn.
+1687|{1} tệp bên trong trông nguy hiểm (được đánh dấu bên dưới): DDM đã thấy chúng trước khi chúng về tới máy bạn.
+1688|{1} tệp cần một chương trình nén (đã nén hoặc có mật khẩu).
+1689|Đã lưu {1} tệp vào {2}.
+1690|{1} tệp · {2} · đã mã hoá
+1691|{1} tệp · {2} · lưu trong thư mục tên "{3}"
+1692|{1} tệp · {2} · {3}
+1693|{1} tìm thấy mối đe doạ trong tệp này. Đừng mở nó.
+1694|{1} KHÔNG phải tệp mà trang web mô tả: nó hỏng dọc đường hoặc đã bị thay đổi. Hãy tải lại, và đừng mở nếu nó là một chương trình.\n\nMong đợi: {2}\nTệp này: {3}
+1695|{1} đã tải sẵn trong thư mục này.
+1696|Máy này cũng có {1}.\n\nBạn muốn DDM là nơi bắt lượt tải, video và liên kết magnet trước chứ?
+1697|Đã tải và kiểm tra xong {1} (có chữ ký DedSec).\n\nCài ngay chứ? DDM sẽ đóng vài giây rồi tự mở lại; các lượt tải dở sẽ chạy tiếp từ chỗ đang dừng.{2}
+1698|{1} được mã hoá vào két riêng và gỡ khỏi thư mục này cùng khỏi danh sách.
+1699|{1} đúng y tệp mà trang web mô tả ({2}).
+1700|{1} đã xong
+1702|Đã thêm {1} video mới vào danh sách tải.
+1703|Đang tải {1} video mới.
+1704|Đã thêm {1} video mới vào danh sách tải.
+1705|Đang tải {1} video mới.
+1706|{1} tệp bạn đánh dấu trông nguy hiểm. Vẫn tải chứ?
+1707|{1} tệp bạn đánh dấu trông nguy hiểm. Vẫn tải chứ?
+1708|{1} trên {2} mảnh · {3} tracker
+1709|{1} trên {2} mảnh · {3} tracker
+1710|{1} đã xoá tệp này: nó chứa một mối đe doạ.
+1711|{1} báo có trục trặc với tệp này (mã {2}). Hãy xem lại trong {3}.
+1712|{1} ngay lúc này
+1713|Đã gửi {1} · tỷ lệ {2}
+1714|Âm thanh {1}
+1715|{1} torrent
+1716|{1} video
+1717|{1} video
+1718|{1} video · liên kết trên trang này
+1719|{1} video{2}
+1720|{1} video{2} · liên kết trên trang này
+1721|{1} video{2}
+1722|{1} · F3 tìm mục kế tiếp
+1723|{1} · hình + tiếng
+1724|{1} · hình + tiếng{2}
+1729|{1}: không tách ra được ({2}).
+1730|{1}: không lưu được.
+1731|{1}: không tạo được {2}.
+1732|{1}: bị từ chối (cố ghi ra ngoài thư mục).
+1733|{1}: trang của video không trả lời.
+1734|{1}: {2} mục bên trong, không có gì đáng ngờ.
+1740|✓ Đã kết nối ({1} ms)
+1741|✗ Không có kết nối{1}
+E5|Tệp torrent (*.torrent)
+E6|Âm thanh WAV (*.wav)
+E7|Thiết lập DDM (*.json)
+E8|Danh sách DDM (*.ddm;*.json)
+E9|Danh sách DDM, đã mã hoá (*.ddm)
+E10|Danh sách DDM, dạng thường (*.json)
+E11|Chương trình diệt vi-rút (*.exe)
+E12|Danh sách chặn (*.dat;*.p2p;*.txt)
+E14|Ảnh, video, âm thanh và tài liệu Office
+E15|còn {1}
+E16|{1} trước
+E17|{1} Th1
+E18|{1} Th2
+E19|{1} Th3
+E20|{1} Th4
+E21|{1} Th5
+E22|{1} Th6
+E23|{1} Th7
+E24|{1} Th8
+E25|{1} Th9
+E26|{1} Th10
+E27|{1} Th11
+E28|{1} Th12
+E30|Hôm qua
+E31|Đã kết nối: {1}
+E32|{1} đang tải
+E33|{1} trong hàng đợi
+E34|hết tốc lực khi internet đang rảnh
+E35|Bilibili không đưa video này cho DDM (có thể cần bạn đăng nhập, hoặc nó chỉ dành cho thành viên).
+E36|Video Bilibili này đã bị gỡ, hoặc ở chế độ riêng tư.
+E37|Video Bilibili này cần bạn đăng nhập.
+E38|Tập này chỉ dành cho thành viên trả phí của Bilibili.
+E39|Thu nhỏ vào khay hệ thống
+E40|URL
+E41|Kích thước tệp
+E42|Khả năng tiếp tục
+E43|TỐC ĐỘ
+E44|Đỉnh {1}
+E45|Thư mục cho lượt tải chưa xong
+E46|Các lượt tải nằm ở đây cho đến khi xong, rồi mới vào thư mục của chúng: thư mục của bạn chỉ chứa tệp đã hoàn chỉnh.
+E47|Hãy tạm dừng các lượt tải trước, rồi mới đổi thư mục này.
+E48|Đang chuyển vào thư mục của nó…
+E49|Bài đăng TikTok này là trình chiếu ảnh, không có video.
+E50|Thu nhỏ
+E51|Phóng to
+E52|Cửa sổ tải trong khay hệ thống
+E53|Dùng chung biểu tượng của DDM (như IDM)
+E54|Mỗi cái một biểu tượng
+E55|Cửa sổ của nó nằm trong biểu tượng DDM ở khay hệ thống: bấm vào biểu tượng để xem tất cả lượt tải ngay lúc đó, bấm đúp để gọi các cửa sổ về.
+E56|DDM đã cập nhật lên {1} (từ {2}). Phiên bản cũ đã được thay và bộ cài của nó đã bị xoá; lượt tải và thiết lập của bạn vẫn giữ nguyên.
+E57|DDM đã là bản mới nhất
+E58|Có gì mới:
+E59|{1} đang tải · {2}
+E60|Không có gì đang tải
+E61|Hiện không có gì đang tải
+E62|Các lượt tải của bạn hiện ở đây trong lúc chúng chạy.
+E63|Trong khay hệ thống
+E64|+ {1} mục nữa trong DDM
+E65|Hiện các cửa sổ
+E66|Mã nguồn trên GitHub
+E67|Giấy phép (GPL-3.0)
+E68|Miễn phí và mã nguồn mở
+E69|Miễn phí cho mọi người, không giới hạn thời gian. Theo giấy phép GNU GPL phiên bản 3.
+E70|Chọn ngôn ngữ
+E71|{1} ngôn ngữ
+E72|Mọi ngôn ngữ
+E73|Không có phụ đề
+E74|Lưu phụ đề của video ngay cạnh nó (.srt)
+E75|Mọi ngôn ngữ phụ đề mà video này có: hãy đánh dấu những thứ cần lưu
+E76|Kéo tệp từ đây vào một thư mục, ra màn hình nền hoặc vào chương trình khác

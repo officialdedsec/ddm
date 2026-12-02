@@ -9,6 +9,7 @@
 #include "../core/engine.hpp"
 #include "../core/xray.hpp"
 #include "../core/crypto.hpp"
+#include "../core/links.hpp"
 #include "../core/media.hpp"
 #include "../core/mega.hpp"
 #include "../core/torrent.hpp"
@@ -223,7 +224,7 @@ public:
     DropDown category, quality;
     VideoInfo vinfo;
     std::vector<VideoFormat> formats;     // what the Quality list offers
-    std::string videoError;
+    std::string linkError;
     int gen = 0;                           // ignores answers for a video the tab has moved past
     bool isVideo() const { return req.kind == "video"; }
     Button newCat, browse, start, later, cancel, xray;
@@ -352,7 +353,7 @@ public:
         tooltip(h, newCat.hwnd(), "New category");
         tooltip(h, browse.hwnd(), "Save as… (any folder, any name)");
 
-        site = urlSite(req.pageUrl.empty() ? req.url : req.url);
+        site = urlSite(req.pageUrl.empty() ? req.url : req.pageUrl);   // the page it came from, not the file's own host
         fileName = initialName();
         size = req.size;
         setCategory(categoryFor(fileName, req.kind == "torrent"));
@@ -394,7 +395,7 @@ public:
         gen++;
         nameEdited = false;
         probed = false;
-        videoError.clear();
+        linkError.clear();
         formats.clear();
         quality.options = {"Getting qualities…"};
         quality.select(0);
@@ -457,7 +458,7 @@ public:
         subsReady();
         fetchThumb(vinfo.thumbnail);
         formats = offeredFormats(vinfo, req);
-        videoError = formats.empty() ? vinfo.error : "";
+        linkError = formats.empty() ? vinfo.error : "";
         std::vector<std::string> names;
         for (auto& f : formats) names.push_back(formatName(f));
         if (names.empty()) names.push_back("Best available");
@@ -716,9 +717,23 @@ public:
         r.url = trim(url.get()); r.referer = req.pageUrl; r.cookies = req.cookies; r.userAgent = req.userAgent; r.headers = req.headers;
         HWND hw = h;
         std::thread([hw, r] {
+            RequestInfo rr = r;
+            // Google Drive keeps a big file behind its own "we can't scan this for viruses" page. Asking that
+            // page's address what size the file is answers with the size of the page — two kilobytes — so the
+            // way past it is found first, and what this window shows is the file's own size, name and ending.
+            if (links::isDrive(rr.url)) {
+                std::string why;
+                std::string past = links::resolveDrive(rr.url, rr.cookies, &why);
+                if (!why.empty()) {
+                    auto* e = new std::string(why);
+                    if (!IsWindow(hw) || !PostMessageW(hw, WM_APP + 28, 0, reinterpret_cast<LPARAM>(e))) delete e;
+                    return;
+                }
+                rr.url = past;
+            }
             auto* res = new std::pair<ResponseInfo, bool>();
             std::string err;
-            res->second = ddm::probe(r, res->first, &err);
+            res->second = ddm::probe(rr, res->first, &err);
             if (!IsWindow(hw) || !PostMessageW(hw, WM_APP + 20, 0, reinterpret_cast<LPARAM>(res))) delete res;
         }).detach();
     }
@@ -751,7 +766,7 @@ public:
             if (can && (probed || req.kind == "torrent")) warmXRay(xrayRequest());   // read ahead: X-Ray then opens at once
         }
         footHost.setText(site);
-        if (!videoError.empty()) { footResume.setText(videoError); footResume.setColor(P.warn); }
+        if (!linkError.empty()) { footResume.setText(linkError); footResume.setColor(P.warn); }
         else if (!probed && probeStatus.empty()) { footResume.setText(isVideo() ? "Getting qualities…" : "Checking…"); footResume.setColor(P.muted); }
         else if (!probed) { footResume.setText(probeStatus); footResume.setColor(P.muted); }
         else if (req.kind == "torrent") { footResume.setText(isMagnet(req.url) ? "Magnet link" : "Torrent"); footResume.setColor(P.muted); }
@@ -914,6 +929,16 @@ public:
             layout();
             return 0;
         }
+        if (m == WM_APP + 28) {   // the link itself is refused (Google Drive): say so instead of a made-up size
+            auto e = reinterpret_cast<std::string*>(l);
+            probed = true;
+            linkError = *e;
+            delete e;
+            refreshFooter();
+            redraw();
+            layout();
+            return 0;
+        }
         if (m == WM_APP + 21) {
             auto vi = reinterpret_cast<VideoInfo*>(l);
             if (static_cast<int>(w) == gen) videoProbed(vi);
@@ -924,8 +949,8 @@ public:
             auto e = reinterpret_cast<std::pair<MegaEntry, std::string>*>(l);
             if (static_cast<int>(w) == gen) {
                 probed = true;
-                if (e->second.empty()) { if (!nameEdited) fileName = e->first.name; size = e->first.size; setCategory(categoryFor(fileName)); videoError.clear(); }
-                else videoError = e->second;
+                if (e->second.empty()) { if (!nameEdited) fileName = e->first.name; size = e->first.size; setCategory(categoryFor(fileName)); linkError.clear(); }
+                else linkError = e->second;
                 refreshFooter();
                 layout();
                 redraw();

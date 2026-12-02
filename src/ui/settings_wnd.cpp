@@ -179,15 +179,24 @@ public:
             std::string sysName = "English";
             auto langs = i18n::languages();
             for (auto& l : langs) if (l.code == sys) sysName = l.name;
+            std::vector<std::string> flags;
+            auto flagOf = [](const std::string& code) {   // res/flags/<code>.png, embedded as FLAG_<CODE>
+                std::string n = "FLAG_";
+                for (char c : code) n += c == '-' ? '_' : static_cast<char>(toupper(static_cast<unsigned char>(c)));
+                return n;
+            };
             names.push_back("Same as Windows (" + sysName + ")");
             langCodes.push_back("");
+            flags.push_back(flagOf(sys.empty() ? "en" : sys));
             int sel = 0;
             for (auto& l : langs) {
                 names.push_back(l.code == "en" ? l.name : l.name + "  ·  " + l.english);
                 langCodes.push_back(l.code);
+                flags.push_back(flagOf(l.code));
                 if (!s.language.empty() && l.code == s.language) sel = static_cast<int>(langCodes.size()) - 1;
             }
             language = drop(0, "Language", names, sel, S(300));
+            language->images = flags;
         }
         theme = drop(0, "Appearance", {"Same as Windows", "Light", "Dark"}, s.theme == "light" ? 1 : s.theme == "dark" ? 2 : 0, S(220));
         static const char* qv[] = {"ask", "best", "1080", "720", "480", "360", "mp3"};

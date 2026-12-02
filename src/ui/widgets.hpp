@@ -37,6 +37,8 @@ struct MenuItem {
     UINT id = 0;
     bool checked = false, disabled = false, separator = false, bold = false;
     std::vector<MenuItem> sub;
+    std::string image;     // a resource picture drawn before the text (the language flags: "FLAG_FR"); last, so
+                           // the brace-initialised items elsewhere keep working
     static MenuItem sep() { MenuItem m; m.separator = true; return m; }
 };
 // Shows a popup at screen point; returns the chosen id (0 = none).
@@ -114,6 +116,7 @@ public:
     std::vector<std::string> options;
     int selected = 0;
     std::string iconName;
+    std::vector<std::string> images;   // one resource picture per option, drawn before its text
     COLORREF iconColor = 0;
     bool useIconColor = false;
     std::function<void(int)> onChange;

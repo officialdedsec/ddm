@@ -1,4 +1,5 @@
 #include "streams.hpp"
+#include "dashfmt.hpp"
 #include "speedmeter.hpp"
 #include "settings.hpp"
 #include "../common/util.hpp"
@@ -266,11 +267,7 @@ std::string fillTemplate(const std::string& t, const std::string& repId, int64_t
         if (tok == "RepresentationID") { out += repId; continue; }
         int64_t v = tok == "Number" ? number : tok == "Time" ? time : tok == "Bandwidth" ? bandwidth : 0;
         if (tok != "Number" && tok != "Time" && tok != "Bandwidth") { out += "$" + tok + "$"; continue; }
-        std::string f = fmt;
-        if (!f.empty() && f.back() == 'd') f = f.substr(0, f.size() - 1) + "lld";
-        char b[64];
-        snprintf(b, sizeof b, f.c_str(), static_cast<long long>(v));
-        out += b;
+        out += dashNumber(v, fmt);   // never snprintf: the format is the site's own text (see dashfmt.hpp)
     }
     return out;
 }

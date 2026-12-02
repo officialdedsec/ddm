@@ -1,5 +1,55 @@
 # What's new in DDM
 
+## 4.4.2 — December 2026
+**Google Drive, properly this time**
+- Google's confirmation page hands out a token that works for exactly one request. DDM was resolving the link twice — once for the window that shows the file's size, once for the download — and checking each result with a HEAD before using it. Three requests where one would do, and the HEAD spent the token the download was about to need. So the size came back right (3.70 GB) and the download then failed saying it couldn't get past the page
+- The address is now found once and shared: the size window and the download that follows use the same one, kept for four minutes
+- The address is no longer checked with a HEAD first. Google answers a HEAD on it with the page again, so the check was both wrong and expensive. If the address does turn out to be a page, the download sees that in the first bytes and stops before anything reaches the disk
+- A page DDM can't read the form on no longer fails outright: it falls back to the plain address, which is safe now that the first bytes are checked
+- When Drive does answer with a page, the address is thrown away, so Resume looks for a fresh one instead of retrying a spent token
+
+## 4.4.1 — December 2026
+**Google Drive: the 2 KB "download" that was really Google's web page**
+- A big Drive file never comes back from `&confirm=t`: Google always puts its "we can't scan this for viruses" page in the way, and the address behind that page carries a `uuid` only that page knows. When DDM couldn't read the form on that page it handed back the `&confirm=t` address anyway — the one it had just proven answers with HTML — so a 3 GB file arrived as a 2 KB page saved under the file's name. It now says what went wrong instead, and tells you to start the download in your browser so DDM can take it over
+- The address DDM builds from the form is checked before it is used: if Google answers that one with a page too, the download fails with a reason rather than saving it
+- Download File Info asked the Drive page for the file's size, so it showed 2 KB, "Resume: no" and a guessed file type before you had even started. It now gets past the page first, so the size, name and ending you see are the file's own — and when Drive refuses outright, the window says so
+- What Drive answered at each step is written to the log (Options → Data → Logs), so a link that still fails can be diagnosed
+
+## 4.4.0 — December 2026
+**Twenty-one languages, a flag beside each one**
+- Chinese (Simplified) and Chinese (Traditional), written the way each is really used: 檔案 / 軟體 / 影片 / 網路 in the Traditional one, and Microsoft YaHei UI and JhengHei UI so the text isn't drawn in a fallback face. `Same as Windows` sends zh-TW, zh-HK and zh-MO to Traditional and zh-CN to Simplified
+- Ten more languages: German, Russian, Japanese, Korean, Italian, Turkish, Vietnamese, Thai, Polish and Dutch — 1,662 texts each, every window, menu, button, message and notification
+- Every language is now complete. The eight that were already there had gaps; all of them are filled, and all twenty are checked for missing `{1}` pieces and missing line breaks: none left
+- A small flag beside each language in Options → General, drawn by DDM itself so the repository carries no third-party artwork
+- A defect that was already shipping: the merge tool stripped leading and trailing spaces, so " · {1} left" lost its separator in every language. Fixed, and every language rebuilt
+
+**Starts faster and holds less**
+- The language tables are read in two stages. The twenty of them are over a megabyte of text and DDM shows one at a time, so only each one's name is read at startup and a table is parsed when somebody actually reads in that language. Adding ten languages costs nothing at startup
+
+**Google Drive, and any site that sends a page instead of a file**
+- A download that comes back as a web page is no longer saved under your file's name. That was the "it says finished but it won't open": Drive answers with an ordinary 200 and an HTML page when it won't hand the file over, and nothing noticed
+- Drive's refusal is now read and told to you in plain words: its daily limit for that file, not shared with everyone, signed-out, or deleted
+- Large files: the confirm form is answered with every hidden field it carries, not just a guess at one
+- A file is not called finished when what is on the disk is shorter than the size the server gave. A quiet write failure or a part that never arrived is now an error, not a "finished" download
+
+**YouTube**
+- The player request now carries your own session, which is what the "sign in to confirm you're not a bot" check was asking for on shared and VPN addresses, and transient failures are retried three times. Nothing here works around Google's checks; when one is shown, the message names the likely cause and what to try
+
+**Security**
+- A format-string flaw in DASH streaming: a segment template's "%05d" comes out of the site's own manifest and was handed to printf, so a hostile manifest could have written into DDM's memory with "$Number%n$". The width is now read by hand and nothing else is honoured
+- Zip bomb: an archive entry may no longer unpack to more than the archive says it holds
+- curl 8.11.1 → 8.23.0, mbedTLS 3.6.2 → 3.6.8, OpenSSL 3.5.0 → 3.5.10, libtorrent 2.0.10 → 2.0.16, miniz 3.0.2 → 3.1.1
+- Audited and found sound: filename sanitising, archive path traversal, the update mechanism's signature and pinning, the phone remote's key comparison and lockout, cookie scoping
+
+**Updates**
+- DDM looks for a new version at every Windows start and again when a download finishes
+- A version is announced at most three times, and never twice in one day
+
+**Smaller things**
+- Open folder no longer opens DDM's own parts folder while a download runs: it shows the folder the file will be saved in
+- Open on an unfinished download says it hasn't finished, instead of claiming the file was moved or deleted
+- The download dialog shows the page a file came from, not the file's own host
+
 ## 4.3.3 — November 2026
 **The speed reads smoothly, like IDM's**
 - The speed no longer stalls and then leaps. It is now worked out from the bytes of the last second and a half rather than from one half-second bucket, so bursty arrivals from many connections no longer swing the figure

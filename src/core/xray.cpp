@@ -1421,6 +1421,11 @@ bool extract(Source& s, const Index& idx, const std::vector<size_t>& which, cons
                         ok = mz_inflateInit2(&z, -MZ_DEFAULT_WINDOW_BITS) == MZ_OK;
                         std::string in(1 << 20, '\0'), o(1 << 20, '\0');
                         int rc = MZ_OK;
+                        // An entry may not unpack to more than the archive itself says it will. Without this a few
+                        // kilobytes of deflate can expand to as much as the disk holds (a "zip bomb"), and the
+                        // checksum below, which would notice afterwards, comes far too late to help.
+                        int64_t wrote = 0;
+                        const int64_t cap = e.size > 0 ? e.size : 0;
                         while (ok && rc != MZ_STREAM_END) {
                             DWORD got = 0;
                             if (z.avail_in == 0) { if (!ReadFile(pf, &in[0], static_cast<DWORD>(in.size()), &got, nullptr)) { ok = false; break; } z.next_in = reinterpret_cast<const unsigned char*>(in.data()); z.avail_in = got; if (!got) break; }
@@ -1428,7 +1433,9 @@ bool extract(Source& s, const Index& idx, const std::vector<size_t>& which, cons
                             rc = mz_inflate(&z, MZ_NO_FLUSH);
                             if (rc != MZ_OK && rc != MZ_STREAM_END) { ok = false; why = "its data is damaged"; break; }
                             DWORD n = static_cast<DWORD>(o.size() - z.avail_out), w = 0;
+                            if (n && cap > 0 && wrote + static_cast<int64_t>(n) > cap) { ok = false; why = "it unpacks to more than the archive says it holds"; break; }
                             if (n && (!WriteFile(f, o.data(), n, &w, nullptr) || w != n)) { ok = false; why = "couldn't write to the disk"; }
+                            wrote += n;
                         }
                         mz_inflateEnd(&z);
                         if (ok && rc != MZ_STREAM_END) { ok = false; why = "its data ends too early"; }

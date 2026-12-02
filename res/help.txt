@@ -356,17 +356,19 @@ Open `Options` from the toolbar, from `Downloads` → `Options…`, or from the 
 | Save the video's thumbnail / subtitles | Ticks those boxes in Download Video for every video.
 | Subtitle languages | `en`, `en,es` … or `all`.
 
-@topic languages | DDM in your language | language, languages, translation, translate, bengali, bangla, hindi, urdu, arabic, spanish, french, portuguese, brazil, indonesian, english, right to left, rtl
-DDM speaks English, Bengali, Hindi, Urdu, Arabic, Spanish, French, Portuguese (Brazil) and Indonesian. Every window, menu, button, message and notification changes at once — DDM doesn't need to restart.
+@topic languages | DDM in your language | language, languages, translation, translate, bengali, bangla, hindi, urdu, arabic, spanish, french, portuguese, brazil, indonesian, chinese, simplified chinese, traditional chinese, mandarin, taiwan, hong kong, 中文, 简体, 繁體, german, deutsch, russian, русский, japanese, 日本語, korean, 한국어, italian, italiano, turkish, türkçe, vietnamese, tiếng việt, thai, ไทย, polish, polski, dutch, nederlands, english, right to left, rtl, flag, flags
+DDM speaks 21 languages: English, Chinese (Simplified), Chinese (Traditional), Spanish, Hindi, Arabic, Bengali, Portuguese (Brazil), Russian, Urdu, Indonesian, German, Japanese, French, Korean, Italian, Turkish, Vietnamese, Thai, Polish and Dutch. Every window, menu, button, message and notification changes at once — DDM doesn't need to restart.
 **Choosing a language**
 1. Open `Options` → `General`.
-2. Pick one in `Language`. `Same as Windows` uses Windows' display language when DDM has it, and English when it doesn't.
+2. Pick one in `Language`. Each one shows its country's flag beside its own name, so you can find yours without reading English. `Same as Windows` uses Windows' display language when DDM has it, and English when it doesn't.
 3. Click `OK`.
 **What stays as it is**
 - Names: your files, websites, video titles, and the categories and queues you made yourself.
 - This help, and the browser add-on, which are in English.
 **Letters and direction**
-Bengali and Hindi use Windows' own font for them (Nirmala UI; Vrinda or Mangal on Windows 7). Arabic and Urdu read from right to left.
+Bengali and Hindi use Windows' own font for them (Nirmala UI; Vrinda or Mangal on Windows 7). Chinese uses Microsoft YaHei UI for Simplified and Microsoft JhengHei UI for Traditional, falling back to SimSun and PMingLiU on Windows 7. Japanese, Korean and Thai use Windows' own fonts for them (Yu Gothic UI, Malgun Gothic, Leelawadee UI). Arabic and Urdu read from right to left.
+**Simplified or Traditional?**
+`中文（简体）` is the writing used in mainland China and Singapore; `中文（繁體）` is the writing used in Taiwan, Hong Kong and Macau, and it uses Taiwan's words for computing (檔案, 軟體, 影片, 網路). `Same as Windows` picks the right one from Windows' own language, so `zh-TW` and `zh-HK` get Traditional and `zh-CN` gets Simplified.
 **Your own corrections, or a new language**
 Each language is a plain text file with one line per sentence: `English => translation`. `{1}`, `{2}` stand for the parts that change (a file name, a number) and can move inside the sentence. Put a file named after the language code (for example `bn.txt`) in the `lang` folder inside DDM's data folder (`Options` → `Data`): its lines replace DDM's own for that language. A file for a language DDM doesn't have yet adds it to the list when it starts with four lines: `@code xx`, `@name` and the language's own name, `@english` and its English name, and `@rtl 0` (`@rtl 1` for a language written from right to left).
 

@@ -1,0 +1,1665 @@
+@code tr
+@name Türkçe
+@english Turkish
+1|!Dosya taşınamadı (başka bir programda açık olabilir mi?).
+5|1 gün
+6|1 indirme
+8|128 kbit/sn (müzik)
+15|3 saat
+19|6 saat
+21|64 kbit/sn (konuşma)
+22|7z arşivi
+24|Windows'ta güncel bir Chrome (önerilir)
+25|Yem parola, buna birebir benzeyen ikinci ve ayrı bir kasayı açar. Biri sizi kasayı açmaya zorlarsa ona yem parolayı verin: yalnızca yem kasaya koyduklarınızı görür ve bu kasanın varlığını gösteren hiçbir iz kalmaz.
+26|Bir indirme başarısız olduğunda
+27|Bir indirme bittiğinde
+28|İndirme penceresinin – düğmesi
+29|Kısa bağlantılar, dosyanın gerçekte nereden geldiğini gizler.
+30|Yeni bir DDM
+31|Yeni bir DDM çıktı
+32|DDM'nin bir parçası eksik (ffmpeg.exe). DDM'yi yeniden kurun.
+33|Videonun bir parçası çözülemedi.
+34|Videonun bir parçası eksik.
+35|Şifrelenmemiş bir bağlantıdan (http) gelen bir program: yolda değiştirilmiş olabilir.
+36|Kendi kendine açılan bir arşiv (içinde ZIP olan bir program).
+37|Aç ve Klasörü aç düğmeleri olan küçük bir pencere.
+38|JPEG, PNG, BMP veya GIF dosyasının küçültülmüş kopyası (uzun kenarı 1920 piksel)
+39|DDM hakkında
+41|Erişim reddedildi — bağlantının süresi dolmuş olabilir. İndirme bağlantısını yenile'yi kullanın.
+42|Etkinleştir
+43|Bu klasöre konan .torrent dosyalarını ekle
+44|DDM'yi tarayıcınıza ekleyin
+45|URL ekle
+46|URL ekle…
+47|Kategori ekle
+48|Kategori ekle…
+49|Dosya ekle…
+50|Panodan ekle
+51|Yeni indirme ekle…
+52|Kasaya koy
+53|İzleyici ekle
+54|Eklendi
+55|Eklendi / bitti
+56|Telefondan eklendi
+57|Bitince eklenir: Windows SmartScreen ve Office dosyayı açmadan önce denetler
+58|Adres
+59|İndirilecek dosyanın adresi
+60|Adres:
+62|Tüm indirmeler
+63|Tüm indirmeler bittiğinde
+64|Tüm indirmeler tamamlandı
+65|Tüm dosya araçları…
+66|Tüm dosyalar
+68|Tüm zamanlar
+69|İzin ver (önerilir)
+70|Zaten indirildi · Aç
+71|Zaten listede
+72|Yeni videoları da kendiliğinden indir (abone ol)
+73|Videonun resmini de yanına kaydet (.jpg)
+74|Videonun altyazılarını da yanına kaydet (.srt) — diller Seçenekler → Genel'de
+77|Bir videonun birkaç saniyesinden hareketli GIF
+78|Anonim kip (eşlere ve izleyicilere hangi program olduğunu söyleme)
+79|Başka bir virüs programı…
+80|Virüs koruması
+82|Virüs programı (.exe)
+83|Her türden dosya
+84|Görünüm
+85|Uygula
+86|Nisan
+87|Arşiv
+88|Arşivler
+89|Arşivler, disk kalıpları, torrentler ve programlar: indirmeden önce içinde ne olduğunu görün
+91|Seçeneklerdeki gibi
+92|Her seferinde sor
+93|Ses
+94|Ağustos
+95|Otomatik
+96|Bulunabilirlik
+97|Ortalama hız
+98|BZip2 sıkıştırması
+99|Geri
+100|Yedekleme sıklığı
+101|Şimdi yedekle ve klasörü aç
+102|İndirme listesini kendiliğinden yedekle (şifreli .ddm — yalnızca DDM açabilir)
+103|Yedekler
+105|Dengeli
+106|Dikkat
+107|Bu indirmeye dikkat edin
+108|Davranış
+109|En iyi
+110|Var olan en iyisi
+111|En iyi kalite
+112|BitTorrent v1 (her programda çalışır)
+113|Yalnızca BitTorrent v2
+115|Yepyeni siteler, gerçeğine benzeyen adlar (micros0ft…), kötü amaçlı yazılım yayan siteler, resim veya belge kılığına girmiş programlar. Sonuç, İndirme dosya bilgisi'nde ve indirme penceresinin Güvenlik sekmesinde renkli bir düğme olarak görünür. İndirmelerinizle ilgili hiçbir şey hiçbir yere gönderilmez: DDM yalnızca açık bir sicile bir sitenin ne zaman kaydedildiğini sorar.
+117|Geri alındı
+118|Tarayıcı
+119|Tarayıcı DDM'ye ulaşamıyor mu?
+120|Tarayıcı bütünleşmesi…
+121|Bu bilgisayardaki tarayıcılar
+122|Gözat…
+123|Lisans satın al
+124|Kategoriye göre
+126|Cabinet arşivi (CAB)
+127|Dosyanın SHA-256 değerini hesapla (sitede yazanla karşılaştırmak için)
+128|Hesaplanıyor…
+129|Sürdürülebilir
+130|İptal
+131|Kategoriler
+132|Kategori
+133|Klasörü değiştir…
+134|Parolayı değiştir
+135|Parolayı değiştir…
+136|Yem parolayı değiştir…
+137|Sunucu yayımladığında her dosyanın sağlama toplamını denetle (SHA-256, MD5…)
+138|İndirmeden önce ve indirme sırasında her bağlantıyı ve dosyayı denetle
+139|Dosyaları yeniden denetle
+140|Güncellemeleri denetle
+141|Şimdi denetle
+142|Dosyalarda değişiklik olup olmadığını denetleme sıklığı
+143|DDM açılırken sınırı yeniden denetle
+144|Bilgisayarınızın tarihini denetleyin
+145|Denetleniyor
+146|Dosyalar denetleniyor…
+147|Dosya denetleniyor…
+148|Nereden geldiği denetleniyor…
+149|Denetleniyor…
+150|Sağlama toplamı
+151|Sağlama toplamı uyuşmuyor
+152|Sağlama toplamı uyuşuyor
+153|Sağlama toplamları
+154|Bir .wav dosyası seç…
+155|Bir .wav ses dosyası seçin.
+156|Başka bir parola seçin.
+157|Bir klasör seç
+158|Bu bilgisayardaki bir ses dosyasını seçin (ağ paylaşımındaki değil).
+159|Dosya seç…
+160|Klasör seç…
+161|Resim seç…
+162|Paylaşılacak dosyayı veya klasörü seçin.
+163|Video seç…
+164|Virüs programınızın .exe dosyasını seçin ya da Windows'un virüs korumasını kullanın.
+165|Seç…
+167|Chrome uzantıları
+168|Android'de Chrome
+170|Temiz
+171|Temizle
+172|İstatistikleri temizle
+173|URL ekle'ye basın, bir bağlantı yapıştırın (Ctrl+V) ya da tarayıcınızdan bir şey indirin.
+174|Kapat
+175|Komut satırı seçenekleri (%1 = dosya)
+176|Açıklama
+177|Sitenin verdiğiyle karşılaştır…
+178|Tamamlandı
+179|Tamamlandı · sağlama toplamı denetleniyor…
+180|Tamamlandı · bozuk (sağlama toplamı uyuşmuyor)
+181|Tamamlandı · taranıyor…
+182|Tamamlandı · dosya taşınmış veya silinmiş
+183|Tamamlandı · virüs programı tehdit buldu
+184|Tamamlandı · doğrulandı
+185|Bir resmi küçült
+186|Bir videoyu küçült
+187|ZIP'e sıkıştır
+188|Resmi küçült
+189|Videoyu küçült…
+190|Sıkıştırılmış
+191|Sıkıştırılıyor…
+192|Bağlı: 
+193|Eşlere bağlanılıyor…
+194|Bağlanılıyor…
+195|Bağlantı
+196|Bağlantı hızı sınaması
+197|İndirme başına bağlantı
+198|Bağlantılar, tüm torrentler birlikte
+199|Bize ulaşın
+200|İçerik
+201|Denemeyi sürdür
+202|DDM açılırken bitmemiş indirmeleri sürdür
+203|MP3'e dönüştür
+204|MP3'e dönüştürülüyor
+205|MP3'e dönüştürülüyor…
+206|Kopyalandı
+207|Kopyala
+208|Kurulum kimliğini kopyala
+209|Adresi kopyala
+210|Kasaya kopyala
+211|Bağlantıyı kopyala
+212|Magnet bağlantısını kopyala
+213|Sunucuya bağlanılamadı.
+214|ZIP oluşturulamadı.
+215|Kasa oluşturulamadı.
+216|Dosyanın şifresi çözülemedi.
+217|Sunucu bulunamadı — adresi veya internet bağlantınızı denetleyin.
+218|Videonun başı alınamadı.
+219|İçe aktarılamadı
+220|İçine bakılamadı
+221|Sunucuyla güvenli bir bağlantı kurulamadı.
+222|Yem kasa oluşturulamadı.
+223|Resim oluşturulamadı (bellek mi yetmedi?).
+224|Dosya taşınamadı (başka bir programda açık olabilir mi?).
+225|Bu MEGA klasörü açılamadı
+226|Video birleştirilemedi (disk mi doldu?).
+227|MEGA'ya ulaşılamadı. İnternet bağlantınızı denetleyin.
+228|YouTube'a ulaşılamadı. İnternet bağlantınızı denetleyin.
+229|Vekil sunucuya ulaşılamadı.
+230|.torrent dosyasının sunucusuna ulaşılamadı.
+231|Sunucuya ulaşılamadı.
+232|Siteye ulaşılamadı.
+233|Siteye ulaşılamadı. İnternet bağlantınızı denetleyin.
+234|Güncelleme sunucusuna ulaşılamadı. İnternet bağlantınızı denetleyin.
+235|Videonun sunucusuna ulaşılamadı.
+236|Dosya okunamadı.
+237|Bağlantı yenilenemedi
+238|Dosya kaydedilemedi.
+239|Sayfa PDF olarak kaydedilemedi
+240|Kasa kaydedilemedi.
+241|Kasaya yazılamadı.
+242|Dosya yazılamadı — disk mi doldu?
+243|Diske yazılamadı (dolu mu?).
+244|Diske yazılamadı.
+245|Yalnızca bilgisayarınızda sayılır.
+246|Oluştur
+247|ZIP oluştur
+248|Torrent oluştur
+249|Torrent oluştur…
+250|Kasa oluştur
+251|Oluşturuldu
+257|Şimdiki parola
+258|Bir videodan veya şarkıdan parça kes (kalite kaybı olmadan)
+259|DDM yardımı
+260|DDM, resimlerden (JPEG, PNG, WebP), videodan, sesten ve Office belgelerinden (Word, Excel, PowerPoint, OpenDocument) üstveriyi silebilir.
+261|DDM, resimlerden (JPEG, PNG, WebP), videodan, sesten ve Office belgelerinden üstveriyi silebilir.
+262|İndirmeleri önce DDM alsın
+263|DDM birkaç saatte bir bakar ve yeni videoları seçtiğiniz kalitede kendiliğinden indirir.
+264|DDM bu dosyayı okuyamadı.
+265|DDM dosyayı okuyamadı.
+266|DDM bu belgeyi yeniden yazamadı.
+267|DDM temizlenmiş dosyayı kaydedemedi.
+268|DDM sesi kaydedemedi.
+269|DDM bu bilgisayarda oynatıcısını başlatamadı.
+270|DDM etkinleştirildi
+271|DDM'nin süresi doldu
+272|DDM kilitli
+275|DDM'nin etkinleştirilmesi gerekiyor (DDM'yi açın).
+279|DDM'nin veri klasörü
+280|DDM'nin dosyaları değiştirilmiş. Düzeltmek için DDM'yi yeniden kurun. O zamana dek DDM kilitli kalır.
+281|DHT ağı (izleyicisiz eş bulma; çoğu magnet bağlantısı için gerekir)
+282|UYUŞMUYOR
+283|Her gün
+284|Ek bağlantılar için günlük sınır (MB)
+285|Bozuk (sağlama toplamı)
+286|Bozuk indirme
+287|Tehlikeli
+288|Tehlikeli indirme
+289|Koyu
+290|Koyu kip
+291|Veri
+292|Günlük indirilen veri (son 30 gün)
+293|Aralık
+294|Yem parola
+295|Yem parola (gerçeğinden farklı)
+296|Yem kasa
+297|Şifre çözülüyor
+299|Deflate64 sıkıştırması
+301|Sil
+302|Biten hepsini sil
+303|Kategoriyi sil
+304|Veriyi sil
+305|Bitenleri sil
+306|Kuyruktan sil
+307|Yalnızca veriyi sil
+308|Yalnızca indirilen veriyi sil
+309|Kuyruğu sil
+310|.torrent dosyasını sil
+311|Torrenti sil
+312|Torrenti ve veriyi sil
+313|Açıklama
+314|Açıklama veya açıklamanın bir bölümü
+315|Açıklama:
+316|Disk ve ağ
+317|Ekran
+318|Belge
+319|Belgeler
+320|Sunucunun SHA-256 değeriyle uyuşmuyor: dosya bozulmuş ya da değiştirilmiş
+321|Şundan küçük dosyaları alma (KB)
+322|İndirme
+323|Açma
+324|Bir daha anımsatma
+325|Tamam
+326|Tamam. Tarayıcınızı yeniden başlatın.
+327|Aşağı
+328|İndir
+329|İndir 
+330|1 video indir
+331|İndirme dosya bilgisi
+332|Sonra indir
+333|MEGA klasörünü indir
+334|Torrent indir
+335|Video indir
+336|Yeniden indir
+337|Hepsini indir
+338|İndir ve kur
+339|Yine de indir
+340|İndirme tamamlandı
+341|İndirme bozuk
+342|İndirme klasörü
+343|Resimleri indir
+344|Sırayla indir (video bitmeden izlemeye başlayın)
+345|Sırayla indir (video inerken izleyin)
+346|İndirme sınırına ulaşıldı
+347|İndirme sınırına ulaşıldı — bekleniyor
+348|İndirme sınırları
+349|İndirme bağlantısı yenilendi
+350|İndirme bağlantıları
+351|Şundan fazla indirme
+352|Hiçbirini indirme
+353|Oynatma listesini indir
+354|Oynatma listesini veya kanalı indir
+355|Oynatma listesini veya kanalı indir…
+356|Seçilenleri indir
+357|İndirme durumu
+358|Onları indir
+359|Dosyanın tamamını indir
+360|İndirme pencereleri
+361|İndirildi
+362|İndirilen dosyalar
+363|İndirildi, ama dosyanın adı değiştirilemedi (başka bir programda açık olabilir mi?).
+364|İniyor
+365|İndirmeler
+366|Aynı anda indirme sayısı
+367|Dosya, video ve torrent indirir
+368|Yinelenen dosyalar
+369|İndirmeler silinirken ve indirme pencereleri kapanırken veya küçülürken toz etkisi
+371|Edge uzantıları
+372|Bu bilgisayarda Edge veya Chrome başlatılamadı.
+373|Şifreleniyor
+374|Şifreleme
+375|Şifreleme başarısız oldu.
+377|Gir
+378|Başka bir anahtar gir
+379|Lisans anahtarını gir
+380|Lisans anahtarını gir…
+381|DDM'yi satın aldıktan sonra aldığınız lisans anahtarını girin.
+382|Vekil sunucunun adresini girin ya da başka bir vekil ayarı seçin.
+383|Parolanızı girin.
+385|Hata
+386|Hata — başarısız
+388|İndirilen her dosya
+389|Her bağlantı
+390|Her şey bilgisayarınızda olur: dosyalar hiçbir yere yüklenmez.
+391|Çık
+392|DDM'den çık
+393|Bitince DDM'den çık
+394|Dışa aktar
+395|Ayarları dışa aktar
+396|Listeyi dışa aktar
+397|Dışa aktar…
+398|Uzantılar boşlukla ayrılır. Her kategorinin klasörü, ilk gerektiğinde İndirmeler içinde oluşturulur.
+399|Çıkar
+400|İndirdikten sonra arşivleri çıkar (ZIP, 7z, RAR — arşivin yanındaki bir klasöre)
+401|Buraya çıkar
+402|En hızlı indirme
+403|Şubat
+404|Dosya
+405|Dosya özellikleri
+406|Dosya zaten indirildi
+407|Dosya listesi hazır
+408|Dosya adı
+409|Dosya adı veya adın bir bölümü
+410|Paylaşılacak dosya veya klasör
+411|Dosya araçları
+412|Dosya araçları…
+413|Dosya türleri
+414|Dosya türleri (örneğin: psd ai svg)
+415|Alınacak dosya türleri
+416|Dosya türleri…
+417|Dosyalar
+418|Dosyalar içinde kategori klasörlerine ayrılır (Sıkıştırılmış, Belgeler, Müzik, Programlar, Video, Torrentler).
+419|Kuyruktaki dosyalar
+420|Kasadaki dosyalar şifrelidir (AES-256) ve gizlidir. Onları yalnızca DDM, yalnızca sizin parolanızla açabilir — başka hiçbir program ve başka hiçbir Windows kullanıcısı göremez. Parolayı unutursanız dosyaları geri getirmenin yolu yoktur.
+421|crack, keygen, activator gibi adlar taşıyan dosyalar, kötü amaçlı yazılımların en sevdiği saklanma yeridir.
+422|Dosya…
+423|Bul
+424|Yinelenen dosyaları bul
+425|Dosya bul
+426|Sonrakini bul
+427|Yerel ağımda eş ara
+428|Bul:
+429|Eş aranıyor
+430|Özne aranıyor…
+431|Ağınızda en iyi hızı veren bağlantı sayısını bulur ve onu kullanır
+432|Bul…
+433|Bitti
+434|Biten indirmeler
+435|Bitiriliyor
+437|Firefox eklentileri
+438|Windows'ta Firefox
+439|Önce her dosyanın ilk ve son parçaları
+440|Önce her dosyanın ilk ve son parçaları (ön izleme için)
+441|Dosyanın kaydedileceği klasör
+442|Siteye göre klasörler
+443|Klasör…
+444|Süreçleri sonlanmaya zorla
+445|Zorla başlat (sınırları yok say)
+446|İleri
+448|Cuma
+449|İnternetten
+450|Resim, video, ses ve Office dosyalarından GPS konumu, kamera, yazar, tarih ve etiketleri siler
+451|GZ sıkıştırılmış dosya
+452|Genel
+453|Uzantıyı edin
+454|Alınıyor
+455|Kaliteler alınıyor…
+456|Videonun kaliteleri alınıyor…
+457|Torrent bilgisi alınıyor…
+460|Yakalayıcı
+461|Yakalayıcı…
+462|HTTP vekil sunucusu
+463|Bitince modemi kapat
+464|Var
+465|Yardım
+466|Hazırda beklet
+467|Şimdi hazırda beklet
+468|Gizle
+469|Kategorileri gizle
+470|Ayrıntıları gizle
+471|Sekmeleri gizle
+472|Gizle: "
+473|Onu bildirim alanına gizler
+474|Yüksek
+475|Tarayıcının indirmesi için bağlantıya tıklarken Alt tuşunu basılı tutun.
+476|Giriş
+477|Nasıl
+478|Ne kadar küçük?
+479|Melez v1 + v2
+480|İNTERNET İŞARETİ
+481|IP engel listesi dosyası (.dat / .p2p)
+482|ISO disk kalıbı
+483|ISO disk kalıbı (Joliet)
+484|ISO disk kalıbı (UDF)
+485|DDM'yi şöyle tanıt
+486|İçe aktar
+487|Liste içe aktar
+488|Ayarları içe aktar
+489|İçe aktarıldı
+490|İçe aktar…
+491|Dizin
+492|Bilgi özeti
+493|Şimdi kur
+494|Kurulum kimliği
+495|Kurulum kimliği kopyalandı. Anahtarınızı almak için satın alma bilginizle birlikte admin@dedseec.com adresine gönderin.
+497|Dosya türleri, örneğin: psd ai svg
+498|Adı, gerçek uzantısını görünmez karakterlerle gizliyor.
+499|Adı, gerçek uzantısını boşlukların arkasına gizliyor.
+500|Ne olduğunu gizlemek için adı ters çevrilmiş
+501|İmzası bozuk.
+502|Penceresi kendi simgesiyle bildirim alanında: pencereyi geri getirmek için çift tıklayın, duraklatmak, durdurmak veya iptal etmek için sağ tıklayın.
+503|Ocak
+504|Birleştiriliyor
+505|Video ve ses birleştiriliyor…
+506|Temmuz
+507|Haziran
+509|Hepsini sakla
+510|Klasörleri koru
+511|Olduğu gibi bırak
+512|Bittikten sonra paylaşmayı (tohumlamayı) sürdür
+513|Bittikten sonra paylaşmayı sürdür
+514|Son seçimi anımsa
+515|Tür
+516|Dosya türü
+517|BAĞLANTI DENETİMİ
+518|LZMA sıkıştırması
+519|Dil
+520|Son 30 gün
+521|Son 7 gün
+522|Son yeni video
+523|Son deneme
+524|Sonra
+525|İndirildikleri yerde kalmaları için boş bırakın.
+526|Süre
+527|Lisans anahtarı
+528|Lisans…
+529|Lisanslı kullanıcı
+530|Ömür boyu lisans.
+531|İnterneti başka hiçbir şey kullanmazken hız sınırını kaldır
+532|Açık
+533|Açık kip
+534|Bu indirmenin hızını sınırla
+535|Sınırlı
+536|Bağlantı ve site denetimi
+537|Bağlantı denetimi
+538|Bir YouTube oynatma listesinin veya kanalının ya da çok video içeren bir sayfanın bağlantısı
+539|İçine bakılacak bağlantı (arşiv, disk kalıbı, torrent veya program) ya da bu bilgisayardaki bir dosya
+540|Bağlantılar
+541|Konuları listele
+542|Dosyalar listeleniyor…
+543|Canlı DASH yayınları kaydedilemez.
+544|Kilitle
+545|Kullanıcı adı:
+546|Günlükler
+547|Şurada ara
+548|İçine bak
+549|Yinelenenler aranıyor
+550|Eşler aranıyor
+551|Sahte görünüyor
+552|Sahte görünüyor: film ya da müzik gibi adlandırılmış, ama içindeki en büyük dosya bir program.
+553|Düşük
+554|Bir şarkının veya podcast'in bit hızını düşür
+557|MEGA bir indirme adresi vermedi. Daha sonra yeniden deneyin.
+558|MEGA dosya boyutunu vermedi. Daha sonra yeniden deneyin.
+559|MEGA dosyası
+560|MEGA bu dosyayı kaldırdı.
+561|MEGA geçici olarak kullanılamıyor. DDM yeniden deneyecek.
+562|MEGA indirmeyi reddetmeyi sürdürüyor. Daha sonra denemek için Sürdür'e basın.
+563|MEGA bu bağlantıya erişimi reddetti.
+564|MEGA bu bağlantının geçersiz olduğunu söylüyor. Bağlantının tamamını yeniden kopyalayın.
+565|MEGA'nın bağlantınız için verdiği ücretsiz aktarım hakkı tükendi. İlerlemeniz kayıtlı: daha sonra Sürdür'e basın (MEGA birkaç saat içinde serbest bırakır) ya da ağ değiştirin.
+566|MP3 ses
+567|Magnet bağlantısı
+568|Magnet bağlantısı kopyalandı
+569|Ana indirme kuyruğu
+570|Yeni bir gizli bağlantı oluşturulsun mu? Eskisini kullanan telefonlar, yeni QR kodunu okutana dek bağlanamaz.
+571|Bir videoyu çok daha küçük yap (H.264), sesiyle birlikte
+572|GIF oluşturuluyor
+573|Küçültülüyor
+574|GIF oluşturuluyor
+575|Video dosyası oluşturuluyor…
+576|Mart
+577|İndirilen dosyaları, tarayıcının yaptığı gibi internetten gelmiş olarak işaretle (SmartScreen, Korumalı Görünüm)
+578|Büyük/küçük harfe duyarlı
+579|Yalnızca tam dizgi
+580|Sunucunun SHA-256 değeriyle uyuşuyor: dosya tam olarak yayımlanan dosya
+581|En çok eş (0 = Seçeneklerdeki gibi)
+582|Torrent başına en çok eş
+583|Mayıs
+587|Windows'ta Microsoft Edge
+591|Bildirim alanına küçült
+592|Görev çubuğuna küçültür
+593|Mobil
+594|Değiştirilme
+595|Pazartesi
+596|Taşı
+597|Taşı / yeniden adlandır
+598|Taşı / yeniden adlandır…
+599|Aşağı taşı
+600|Fazla kopyaları Geri Dönüşüm Kutusu'na taşı
+601|Biten torrentleri şuraya taşı
+602|Kasaya taşı
+603|Kasadan çıkar…
+604|Dışarı çıkar…
+605|Özel kasaya taşı
+606|Kuyruğa taşı
+607|Kasaya taşı
+608|Şuraya taşı…
+609|Yukarı taşı
+610|Taşı…
+611|Çıkarılıyor
+612|Taşınıyor…
+622|Müzik
+623|Kendi sesim
+624|Ad
+625|Ad (İndirmeler içinde bu adla bir klasör oluşturulur)
+626|Yeni kategorinin adı
+627|Yeni kuyruğun adı
+629|Ağ bağlantıları
+630|Ağ hatası: 
+631|Bu sitelerde asla alma
+632|Yeni kategori
+633|Yeni bağlantı
+634|Yeni ad
+635|Yeni parola (en az 4 karakter)
+636|Yeni kuyruk
+637|Hayır
+639|Bu sayfada indirilebilir video bulunamadı.
+640|Burada henüz indirme yok
+641|Sınır yok
+642|Bu sayfada videolara giden bağlantı bulunamadı.
+643|Bu torrent için henüz magnet bağlantısı yok
+644|İşaret yok
+645|Ağ yok
+646|Ağ bağlantısı bulunamadı
+647|Yeni video yok.
+648|Şu anda bağlı eş yok.
+649|Vekil sunucu yok
+650|Ses yok
+651|Bu resimde özne bulunamadı.
+652|Konu bulunamadı.
+653|İzleyici yok: eşler DHT'den ve eş değişiminden gelir.
+654|Bu indirme için bilinen bir video adresi yok. İndirme bağlantısını yenile'yi kullanın.
+655|Bu sayfada video bulunamadı.
+656|Bu sayfada video bulunamadı. Tarayıcınızda oynatın ve Bu videoyu indir düğmesini kullanın.
+657|Uyarı işareti yok
+658|Şimdilik uyarı işareti yok (dosya hâlâ inceleniyor)
+659|Uyarı işareti yok: site yeni değil, kötü amaçlı yazılım yayanlar arasında kayıtlı değil ve tanınmış bir adı taklit etmiyor.\n
+660|Henüz yok. Bir YouTube oynatma listesi veya kanal bağlantısı yapıştırın (ya da Görevler → Oynatma listesini veya kanalı indir…) ve Abone ol'u işaretleyin.
+661|Normal
+663|Klasör bağlantısı değil.
+664|Etkinleştirilmemiş
+665|Kullanılamıyor
+666|Henüz iletişim kurulmadı
+667|Kasada değil.
+668|Şimdi değil
+669|Çalışmıyor (ilk torrentle başlar).
+670|İmzasız: bu programı kimin yaptığına kimse kefil olmuyor.
+671|Desteklenmiyor
+672|Not
+673|Burada henüz bir şey yok.
+674|İçinde uyan bir şey yok.
+675|Sayfada bu türden bir şey yok.
+676|Dosya listesinde kuşkulu bir şey yok. Yalnızca istediğiniz dosyaları işaretleyin.
+677|Paketlenecek bir şey yok.
+678|Hiçbir şey indirilmeyecek. En az bir dosya kalsın mı?
+679|Henüz bir şey yok.
+680|Kasım
+681|İndirme başarısız olursa her dosya için yeniden deneme sayısı:
+683|Ekim
+684|Kapalı
+685|Kapalı (Seçenekler → Güvenlik)
+686|Bu bilgisayarda
+687|Bir kez, şu saatte
+689|Tek seferlik indirme
+690|Yalnızca dizüstü prize takılıyken indir
+691|Yalnızca bu indirme yavaşlar; diğer indirmeleriniz hızını korur.
+692|PDF olarak yalnızca web sayfaları (http / https) kaydedilebilir.
+693|PDF olarak yalnızca web sayfaları kaydedilebilir.
+694|Aç
+695|DDM'yi aç
+696|Yine de aç
+697|Klasörü aç
+698|Onu aç
+699|İndirme sayfasını aç
+700|Bitince dosyayı aç
+701|Klasörü aç
+702|Bitince şu dosyayı aç:
+703|Sayfayı yeniden aç
+704|Yönlendiricideki kapıyı kendiliğinden aç (UPnP / NAT-PMP)
+705|Önce gerçek kasayı açın.
+706|Önce kasayı açın.
+707|Kasayı aç…
+708|Uzaktan açıldı
+709|Açıldı — orada "Ekle"ye tıklayın
+710|Açılıyor
+711|MEGA bağlantısı açılıyor…
+712|Açılıyor…
+713|Onu her zamanki programıyla açar.
+714|Aç…
+720|Seçenekler
+721|Seçenekler…
+722|Özgün
+723|Diğer
+724|Başka işlemci
+725|Bellek yetersiz.
+726|PDF dosyaları desteklenmiyor: özellikleri, dosyanın içinde bir kopya bırakmadan silinemiyor.
+727|YAYIMLANAN SAĞLAMA TOPLAMI
+728|Bir klasörü yanındaki bir ZIP dosyasına paketle
+729|Sayfa PDF olarak kaydedildi
+731|Dosyanın parçaları — geldikçe dolar
+732|Parola
+733|Parola (isteğe bağlı)
+734|Parola korumalı MEGA bağlantıları desteklenmiyor. Normal bağlantıyı isteyin (anahtarıyla birlikte).
+735|Torrent içindeki parola korumalı arşivler, sizi bir siteye çekmek için sık kullanılan bir oyundur.
+736|Parola:
+737|Bir adres yapıştırın…
+738|Duraklat
+739|Hepsini duraklat
+740|Pil şunun altına düşünce indirmeleri duraklat
+741|Önce indirmeyi duraklatın, sonra taşıyın.
+742|Duraklatıldı
+743|Duraklatılıyor
+744|Tepe
+745|Eş değişimi (eşler birbirine başka eşleri söyler)
+746|Eşler
+747|Düzenli eşitleme
+748|Telefon kumandası
+749|Telefon kumandası açık
+750|Telefon kumandası…
+751|Resim
+752|Resimler
+753|Resimler ve gizlilik
+756|Parça boyutu
+757|Parçalar
+758|Oynat
+759|DDM'de oynat
+760|Tarayıcıda oynat
+761|Onu oynat
+762|Sesleri çal
+763|İnerken oynat
+764|Kapı
+765|Gelen bağlantılar için kapı
+766|Hazırlanıyor
+767|Önceki
+768|Yazdır
+769|Yazdır…
+770|Öncelik
+771|Gizlilik
+772|Gizlilik ilkesi
+773|Özel torrent (yalnızca kendi izleyicileri: DHT yok, eş değişimi yok)
+774|Özel kasa
+775|Özel kasa…
+776|Program
+777|Programlar
+778|Yalnızca programlar, arşivler ve belgeler
+779|İlerleme
+780|Özellikler
+781|Vekil sunucu
+782|Biten indirmeleri doğrudan özel kasaya koy (şifreli, klasörden kaldırılır)
+783|Kalite
+784|Yeni dosyanın kalitesi
+785|Kuyruk
+786|Kuyrukta
+787|Kuyruklar
+788|RAR 5 arşivi
+789|RAR arşivi
+790|Rastgele
+792|MEGA klasörü okunuyor…
+793|Arşiv okunuyor…
+794|Dosyalar okunuyor…
+795|Liste okunuyor…
+796|Sayfa okunuyor…
+797|Resim okunuyor…
+798|Yayın okunuyor…
+799|İçindekiler okunuyor…
+800|Videonun sayfası yeniden okunuyor…
+801|Okunuyor…
+802|Veri alınıyor…
+803|Ses alınıyor…
+804|Canlı yayın kaydediliyor…
+805|Yeniden indir
+806|Referer:
+807|Kenarlar inceltiliyor…
+808|İndirme bağlantısını yenile
+809|İndirme bağlantısını yenile…
+810|DDM'yi kaydet
+811|DDM'yi kaydet…
+812|Bu yolu anımsa
+813|Kaldır
+814|Biten tüm indirmeler listeden kaldırılsın mı? Dosyalar bilgisayarınızda kalır.
+815|Kaldır ve sil
+816|Kaldır ve dosyayı sil
+817|Kaldır ve .torrent dosyasını sil
+818|Kaldır ve torrenti + veriyi sil
+819|Kaldır ve geleni sil
+820|Arka planı kaldır
+821|İndirme listesinden kaldır
+822|Kuyruktan kaldır
+823|Resmin arka planını kaldır
+824|Üstveriyi sil
+825|Üstveriyi sil…
+826|Seçilenleri kaldır
+827|Yem kasayı kaldır
+828|Yem kasa ve içindeki her şey kaldırılsın mı?
+829|Torrenti kaldır (dosyalarını bırak)
+830|Dosyasıyla birlikte kaldır (Geri Dönüşüm Kutusu'na)
+831|Virüs programı kaldırdı
+832|Virüs programı kaldırdı
+833|Üstveri siliniyor
+834|Üstveri siliniyor…
+835|Yeniden adlandır
+836|Kategoriyi yeniden adlandır
+837|Yeniden adlandır…
+838|Yeniden adlandırılıyor
+839|Lisansı yenile
+840|Onar
+841|Onu değiştir
+842|Zorunlu (yalnızca şifreli eşler)
+843|Bir torrent başlarken diskte tüm boyutu ayır
+844|Yeniden başlat
+845|Baştan başlat
+846|Şimdi yeniden başlat
+847|Sürdür
+848|Hepsini sürdür
+849|Sürdürme: hayır
+850|Sürdürme: evet
+851|Bağlantı koptuğunda kendiliğinden yeniden dene
+852|Tarayıcınızda herhangi bir sayfaya sağ tıklayıp "Tüm bağlantıları DDM ile indir"i seçerek oradan dosya seçebilirsiniz.
+853|Sınamayı çalıştır
+854|SOCKS5 vekil sunucusu
+855|Mac'te Safari
+856|iPhone'da Safari
+857|Güvenli bağlantı
+858|Windows ile aynı
+859|Cumartesi
+860|Kaydet
+861|Farklı kaydet
+862|Şuraya kaydet:
+863|Bir kopyasını kaydet…
+864|Hepsini şuraya kaydet
+865|Farklı kaydet… (herhangi bir klasör, herhangi bir ad)
+866|Dosyaları şuraya kaydet
+867|Altyazıları kaydet
+868|Küçük resmi kaydet
+869|Videonun altyazılarını yanına kaydet (.srt)
+870|Videonun küçük resmini yanına kaydet (.jpg)
+871|Şuraya kaydet
+872|Yeni bir adla kaydet
+873|Kaydedildi
+874|PDF olarak kaydedildi
+875|Şuraya kaydedildi
+876|Bir sayfayı PDF olarak kaydetmek için bu bilgisayarda Microsoft Edge ya da Google Chrome gerekir.
+877|İndirilen dosyaları bittiklerinde virüs programıyla tara
+878|Virüs tara
+879|Biter bitmez virüs programınız tarar
+880|Zararlı kod içerebiliyorsa bitişinde taranır
+881|Zamanlama
+882|Zamanlanmış
+883|Zamanlayıcı
+884|Zamanlayıcı…
+885|Ara
+886|Arama vurgusu açık
+887|İçinde ara…
+888|Güvenlik
+889|Güvenlik…
+890|Bu bilgisayarla aynı Wi-Fi'deki telefonunuzdan indirmelerinizi görün ve yönetin.
+891|Tohumlanıyor
+892|Tohumlar
+893|Tohum / eş
+894|Hepsini seç
+895|Hiçbirini seçme
+896|Eylül
+898|Bir yem parola belirle…
+899|Önce özel kasayı kurun (Araçlar → Özel kasa).
+900|Önce özel kasayı kurun: onun için bir parola seçin.
+901|Kasayı kur
+902|Özel kasanızı kurun
+903|Ayarlar
+904|Ayarlar içe aktarıldı.
+905|Ayarlar kaydedildi.
+906|Paylaş (tohumla)
+907|Paylaşıldı
+908|Paylaşılıyor (tohumlanıyor)
+910|Göster
+911|Yeni indirmeler için "İndirme dosya bilgisi"ni göster
+912|Bir indirme bitince "İndirme tamamlandı"yı göster
+913|Bitince "İndirme tamamlandı"yı göster
+914|Kategorileri göster
+915|Ayrıntıları göster
+916|Klasörde göster
+917|Onu göster
+918|Seçenekler → Genel'de yeniden göster
+919|İlerlemeyi göster
+920|İlerleme penceresini göster
+921|Sekmeleri göster
+922|Tarayıcıdaki videolarda "Bu videoyu indir" düğmesini göster
+923|"Güvenlik" sekmesini göster (bağlantı denetimi, anlık SHA-256, virüs koruması)
+924|"Hız sınırlayıcı" sekmesini göster
+925|"Bitince" sekmesini göster
+926|Bir indirme başlayınca ilerleme penceresini göster
+927|Sınıra ulaşıldığında uyarı göster
+928|Kapat
+929|Şimdi kapat
+930|Bitince bilgisayarı kapat
+931|Site adı / İndirme bağlantısı / Üst web sayfası / Referer
+932|Boyut
+933|Boyut:
+934|Uyku
+935|Şimdi uykuya al
+936|Daha küçük ses
+937|Daha küçük ses…
+938|En küçük
+939|Bazı internet sağlayıcıları dönem başına yalnızca belirli bir veri miktarına izin verir. DDM sınıra ulaşıldığında indirmeleri duraklatır ve izin verildiğinde sürdürür.
+940|Kategori klasörlerine ayır (Video, Müzik, Belgeler…)
+941|Ses
+942|Yalnızca ses
+943|Yalnızca ses (MP3)
+944|Sesler
+945|Ses dosyaları en çok 10 MB olabilir (birkaç saniyelik ses fazlasıyla yeter).
+946|Kaynak
+947|Hız
+948|Hız sınırı (tüm indirmeler)
+949|İndirme hız sınırı: indirme penceresindeki Hız sınırlayıcı.
+950|Hız sınırı: kapalı
+951|Hız sınırlayıcı
+952|Şimdiki hız
+953|Hız sınaması
+954|Başlat
+955|DDM'yi Windows ile başlat (bildirim alanında)
+956|İndirmeyi başlat
+957|Başlangıç ve süre saniye olarak (örneğin 0:12 4)
+958|Sayma sıfırdan başlasın mı?
+959|İndirmeyi şu saatte başlat
+960|DDM açılınca indirmeye başla
+961|Şimdi başlat
+962|Kuyruğu başlat
+963|Oluşturulunca DDM'de paylaşmaya başla
+964|Önce torrenti başlatın (ya da paylaşın); sonra DDM diskteki her parçayı denetler.
+965|İzleyicilerinin çalıştığını görmek için torrenti başlatın.
+966|Neye bağlı olduğunu görmek için torrenti başlatın.
+967|Başlatılıyor…
+968|Veri gelince başlar
+969|Durum
+970|İstatistikler
+971|İstatistikler…
+972|Durum
+973|Durum:
+974|Durdur
+975|İndirmeyi şu saatte durdur
+976|Kuyruğu durdur
+977|Paylaşmayı bırak
+978|Paylaşmayı (tohumlamayı) bırak
+979|Şu kadar dakika sonra paylaşmayı bırak (0 = asla)
+980|Şu kadar dakika sonra paylaşmayı bırak (boş = Seçeneklerdeki gibi)
+981|Şu oranda paylaşmayı bırak (0 = asla)
+982|Şu oranda paylaşmayı bırak (boş = Seçeneklerdeki gibi)
+983|Durduruldu
+984|Durduruluyor…
+985|Abone olundu
+986|Abonelik
+987|Abonelikler
+988|Abonelikler…
+989|Altyazı dilleri (en, es, … ya da all)
+990|Pazar
+991|Süper tohumlama (yalnızca onu ilk paylaşan sizseniz)
+992|Destekleniyor
+993|Eşitleme kuyruğu
+994|TAR arşivi
+995|Etiketler (başlık, sanatçı, albüm, yorumlar, kapak resmi), bölümler ve kodlayıcının adı silindi.
+996|Etiketler (başlık, yorumlar, oluşturma tarihi, konum, aygıt), bölümler ve kodlayıcının adı silindi.
+997|İndirmeleri tarayıcılarımdan devral
+998|Görevler
+999|Bağlantıyı sına
+1000|Sınanıyor…
+1001|Bu bir sağlama toplamına benzemiyor. 8, 32, 40, 64, 96 ya da 128 harf ve rakam olmalı (0-9, a-f).
+1002|Bu dosya kullanılamaz.
+1003|Bu dosya artık kasada değil.
+1004|Bu, DDM'nin açabileceği bir bağlantı ya da dosya değil.
+1005|Bu liste eski: düğmeye yeniden basın.
+1006|.torrent dosyası indirilemedi.
+1007|.torrent dosyası kaydedilemedi.
+1008|DASH bildirimi okunamadı.
+1009|DASH bildiriminde içerik yok.
+1010|DASH bildiriminde DDM'nin kaydedebileceği bir şey yok (korumalı olabilir).
+1011|RAR arşivi bozuk.
+1012|ZIP'in içindekiler dizini bozuk.
+1013|ZIP64 içindekiler dizini bozuk.
+1014|Windows'un kullandığı virüs programı
+1015|Virüs programı bir tehdit bulduğunda
+1016|Arka plan silici işini bitiremedi.
+1017|DDM'nin bu kopyasında arka plan silici yok. DDM'yi yeniden kurun.
+1018|Arka plan silicinin dosyası bozuk.
+1019|Tarayıcı bu sayfayı yazdıramadı.
+1020|Kapatma düğmesi (X) DDM'yi bildirim alanında çalışır bırakır
+1021|Bağlantı erken kapandı.
+1022|Videonun sunucusuyla bağlantı koptu.
+1023|Bağlantı koptu.
+1024|Şimdiki parola yanlış.
+1025|Yem parola yeniden
+1026|Yem parola belirlendi. Kasayı kilitleyin ve zararsız dosyalar koymak için yem parolayla açın.
+1027|Yem parola gerçeğinden farklı olmalı.
+1028|Yem kasa kaldırıldı.
+1029|Disk dolu.
+1030|Belgenin özellikleri (yazar, şirket, son kaydeden, tarihler, başlık, etiketler, özel alanlar) silindi.
+1031|İndirme sürüyor
+1032|İndirme listesi kaydedildi.
+1033|İndirme yarıda kesildi.
+1034|İndirilen veri Geri Dönüşüm Kutusu'na gider ve indirme %0'dan yeniden başlar.
+1035|İndirilen dosyalar Geri Dönüşüm Kutusu'na gider. Torrent %0'da duraklatılmış olarak listede kalır: yeniden indirmek için başlatın.
+1036|İndirilen kurulum dosyası güncelleme bilgisiyle uyuşmuyor. Çalıştırılmadı.
+1037|İndirilen kurulum dosyası DedSec tarafından imzalanmamış. Çalıştırılmadı: DDM'yi resmî sayfasından indirin.
+1038|Bitiş, başlangıçtan sonra olmalı.
+1039|Dosya bozuk geldi (MEGA'nın bütünlük denetimi başarısız oldu). Silin ve yeniden indirin.
+1040|Dosya sunucuda değişti — yeniden başlatın.
+1041|Dosya çok erken bitiyor.
+1042|Dosya bozuk.
+1043|Dosya bu araç için fazla büyük (en çok 512 MB).
+1044|Dosya burada gösterilemeyecek kadar büyük.
+1045|Dosya artık diskte değil.
+1046|Dosya artık orada değil.
+1047|Dosya listesi, torrentin bilgisiyle birlikte gelir (magnet bağlantısının önce eşlere gereksinimi vardır).
+1048|Bu 7z arşivinin dosya listesi parola korumalı.
+1049|Bu RAR arşivinin dosya listesi parola korumalı.
+1050|X-Ray okurken sunucudaki dosya değişti. Yeniden deneyin.
+1051|Dosya ya da klasör orada değil.
+1052|Klasör boş.
+1053|Bu MEGA klasör bağlantısındaki anahtar yanlış ya da klasör boş.
+1054|Bu MEGA bağlantısındaki anahtar yanlış. Bağlantının tamamını yeniden kopyalayın.
+1055|Bağlantının süresi dolmuş ya da dosya taşınmış. İndirme bağlantısını yenile'yi kullanın.
+1056|Bağlantı, adı olan bir site değil, çıplak bir IP adresi.
+1057|Yeni parola yeniden
+1058|Sayfada bu video için resim yok.
+1059|Geldiği sayfa, kötü amaçlı yazılım yayanlar arasında kayıtlı (URLhaus).
+1060|Sayfanın yüklenmesi çok uzun sürdü. Yüklenmesi bitince yeniden deneyin.
+1061|Parola değiştirildi.
+1062|Kapı 1024 ile 65535 arasında bir sayı olmalı.
+1063|Özel kasa kilitli
+1064|Farklı adlar altındaki aynı dosya: görün ve yer açın
+1065|Aynı parola yeniden
+1066|Tarama, bir dosya kaydedilir kaydedilmez, siz açmadan önce arka planda çalışır. Tehdit içeren bir dosya listede kırmızıyla işaretlenir ve size bir ileti gelir; virüs programınız silerse DDM bunu söyler.
+1067|Yalnızca seçili kategori
+1068|Sunucu yayımlamadı
+1069|Sunucu aynı dosya için sürekli farklı veri gönderiyor. Baştan başlatın.
+1070|Sunucu bu dosyayı sürdürmeyi reddetti.
+1071|Sunucu dosyanın yanlış bölümünü gönderdi.
+1072|Sunucu yanıt vermeyi kesti.
+1073|Sunucu dosyanın parçalarını göndermeyi kesti, bu yüzden X-Ray sürdüremiyor. Dosyanın tamamını indirin.
+1074|Site reddetti (oturum açmanız gerekebilir). Videoyu tarayıcınızda oynatın ve Bu videoyu indir düğmesini kullanın.
+1075|Sitenin güvenlik sertifikası güvenilir değil.
+1076|Bir videonun sesi ya da herhangi bir ses, MP3 olarak
+1077|Yayında parça yok.
+1078|Yayında indirilecek bir şey yok.
+1079|Yayın hiçbir kalite bildirmiyor.
+1080|Özne, saydam arka plan üzerinde kesilmiş olarak (PNG); bilgisayarınızda hesaplanır, hiçbir şey yüklenmez
+1081|Sınama sunucusuna ulaşılamadı. İnternet bağlantınızı denetleyin.
+1082|Torrent motoru başlayamadı (başka bir program ağ kapısını kullanıyor olabilir). DDM'yi yeniden başlatıp deneyin.
+1083|Torrent motoru başlayamadı (günlüğe bakın).
+1084|Torrent motoru başlayamadı.
+1085|Torrent beklenmedik biçimde durdu. Sürdürmek için Sürdür'e basın.
+1086|Torrent kaldırıldı.
+1087|İki yeni parola birbirinden farklı.
+1088|İki parola birbirinden farklı.
+1089|Güncelleme bilgisi şu anda alınamıyor.
+1090|Güncelleme bilgisi geçerli değil.
+1091|Güncelleme bağlantısı https olmalı.
+1092|Kasa bu Windows hesabında açılamaz.
+1093|Kasa okunamıyor.
+1094|Kasa boş. Dosya ekle…'ye tıklayın ya da buraya dosya bırakın.
+1095|Kasa kilitli.
+1096|Video ve ses birleştirilemedi.
+1097|Video artık sayfasında bulunamadı.
+1098|Video birleştirilemedi.
+1099|Video birleştirici eksik. DDM'yi yeniden kurun.
+1100|Videonun adresinin süresi doldu. Videonun sayfasını yeniden açın (İndirme bağlantısını yenile).
+1101|Bu dosyanın alındığı web sayfası:
+1102|O klasörde dosya yok.
+1103|Bu adda bir kategori zaten var (ya da bu ad kullanılamaz).
+1104|Bu 7z arşivi eksik ya da bozuk.
+1105|Bu 7z arşivi listesini X-Ray'in okuyamayacağı bir biçimde tutuyor. Dosyanın tamamını indirin.
+1106|Bu 7z arşivinin listesi bozuk.
+1107|Bu CAB dosyası bozuk.
+1108|Bu DDM liste dosyası açılamadı.
+1109|Bu DDM liste dosyası bozuk, değiştirilmiş ya da DDM'den gelmiyor.
+1110|Bu MEGA klasörü boş.
+1111|Bu MEGA bağlantısında anahtar yok (# işaretinden sonraki bölüm). Anahtarıyla birlikte tam bağlantıyı isteyin.
+1112|Bu MEGA bağlantısı eksik. Bağlantının tamamını yeniden kopyalayın.
+1113|Bu bilgisayar şu anda bir ağa bağlı değil.
+1114|Bu TikTok videosu özel, kaldırılmış ya da oturum açmanızı gerektiriyor.
+1115|Bu WAV dosyasında ses yok.
+1116|Bu WAV dosyasının ayarları alışılmadık ve kullanılamıyor.
+1117|Bu WAV dosyası, Windows'un ses çalarının oynatamayabileceği bir biçimde sıkıştırılmış. Sıkıştırılmamış (PCM) bir WAV kullanın.
+1118|Bu WAV dosyası bozuk (bir bölümü sonunu aşıyor).
+1119|Bu WAV dosyası bozuk.
+1120|Bu YouTube adresi tek bir video değil.
+1121|Bu belge bozuk (geçerli bir Office dosyası değil).
+1123|Bu dosya bir DDM indirme listesi değil.
+1124|Bu dosya artık paylaşılan klasörde değil.
+1125|Bu dosya artık MEGA'da değil (kaldırılmış ya da bağlantı yanlış).
+1126|Bu bir klasör bağlantısı, dosya değil.
+1127|Bu, yalnızca sitenin oynatıcısında çalışan bir canlı yayın.
+1128|Bu, YouTube'un bitmeyen karışımlarından biri, oynatma listesi değil.
+1129|Bu bir DASH bildirimi değil.
+1130|Bu bir DDM liste dosyası değil.
+1131|Bu bir DDM ayar dosyası değil.
+1132|Bu bir GZ dosyası değil.
+1133|Bu bir WAV ses dosyası değil.
+1134|Bu bir Windows programı değil.
+1135|Bu tam bir ZIP dosyası değil (içindekiler dizini eksik).
+1136|Bu, X-Ray'in bildiği bir disk kalıbı değil.
+1137|Bu bir oynatma listesi ya da kanal değil.
+1138|Bu bir video yayını değil.
+1139|Bu bir web adresi değil.
+1140|Bu öge artık paylaşılan klasörde değil.
+1141|Bu anahtar bu bilgisayarda geçerli değil. Anahtarın tamamını kopyaladığınızı ve bu Kurulum kimliği için oluşturulduğunu denetleyin.
+1142|Bu tür indirme desteklenmiyor.
+1143|Bu bağlantı bir dosya değil, bir web sayfası açıyor.
+1144|Bu listede DDM'nin indirebileceği video yok (özel ya da yalnızca üyelere açık olabilirler).
+1145|Bu canlı yayın henüz başlamadı.
+1146|Bu magnet bağlantısı geçerli değil.
+1147|Bunun için SSE2 destekleyen bir işlemci gerekir (son 20 yılın herhangi bir bilgisayarı).
+1148|Bu resim burada gösterilemez.
+1149|Bu resim fazla büyük (60 megapikselden çok).
+1150|Bu kalite artık sunulmuyor.
+1151|Bu sunucu dosyanın parçalarının okunmasına izin vermiyor, bu yüzden X-Ray içine bakamıyor. Yine de normal biçimde indirebilirsiniz.
+1152|Bu site videoları için altyazı sunmuyor.
+1153|Bu site, kötü amaçlı yazılım yayanlar arasında kayıtlı (URLhaus).
+1154|Bu torrent dosyası bozuk.
+1155|Bu torrent dosyası fazla büyük.
+1156|Bu torrentin dosya listesi henüz bilinmiyor: torrent başlayıp paylaşan başkalarını bulunca gelir.
+1157|Bu kasa dosyası bozuk.
+1158|Bu kasa dosyası değiştirilmiş ya da bozulmuş; açılamıyor.
+1159|Bu videonun DDM'nin okuyabileceği bir adresi yok.
+1160|Bu videonun hiçbir dilde altyazısı yok.
+1161|Bu video yaş kısıtlamalı: YouTube oturum açmanızı istiyor.
+1162|Bu video yalnızca kanalın üyelerine açık.
+1163|Bu video özel.
+1164|Bu video korumalı (DRM): yalnızca sitenin kendi oynatıcısında oynatılabilir.
+1165|Bu video oturum açmanızı gerektiriyor. Tarayıcınızda siteye girin ve oradaki Bu videoyu indir düğmesini kullanın.
+1166|Tehdit bulundu
+1167|Tehdit bulundu!
+1168|Tehdit kaldırıldı
+1169|Perşembe
+1170|Gösterilenlerin hepsini işaretle
+1171|Aranacak en az bir yeri işaretleyin.
+1172|Neyin indirileceğini işaretleyin. İşaretlemek için bir satıra tıklayın; Shift+tıklama aradaki her şeyi işaretler.
+1173|Zaman
+1174|Kalan süre
+1175|Bugün
+1177|Süre
+1178|Araçlar
+1179|Başlıca siteler
+1181|Tor kapısı (9150 Tor Browser, 9050 hizmet)
+1182|Torrent
+1183|Torrent ayrıntıları…
+1185|Torrentler
+1186|Aynı anda torrent sayısı
+1187|Torrentler indirme bağlantısı kullanmaz: DDM dosyayı paylaşan başkalarını kendi bulur.
+1188|İzleyici
+1189|Eklenecek izleyici adresleri, her satıra bir tane
+1190|İzleyiciler
+1191|İzleyiciler (her satıra bir tane; boş satır yedek bir küme başlatır)
+1192|Her yeni torrente eklenen izleyiciler
+1193|Aktarım hızı
+1194|Deneme bitti — indirmeyi sürdürmek için bir lisans anahtarı girin
+1195|Klasörünün dışına yazmaya çalışıyor
+1196|Kırp
+1197|Kırp…
+1198|Yeniden dene
+1199|Deneniyor
+1200|Salı
+1201|Açın, sonra kodu telefonunuzun kamerasıyla okutun.\n\nYalnızca kodu (ya da bağlantısını) olan biri girebilir: bağlantıda gizli bir anahtar vardır. Yalnızca ev ağınızda çalışır; internetten hiçbir şey geçmez.
+1202|Bitince bilgisayarı kapat
+1203|DDM'de kapatıldı (Seçenekler → Tarayıcı).
+1204|Tür
+1205|İzleyici adreslerini (udp://tracker.example.org:1337/announce gibi) her satıra bir tane yazın.
+1206|Tür:
+1208|Geri al
+1209|MEGA'dan beklenmedik yanıt.
+1210|Bitmemiş
+1211|Bitmemiş indirmeler
+1212|Bilinmiyor
+1213|Boyut bilinmiyor
+1214|Kilidi aç
+1215|Abonelikten çık
+1216|Tüm işaretleri kaldır
+1217|Yukarı
+1218|Güncelleme
+1219|DDM kendi kendini güncellesin (hiçbir şey inmezken yeni sürümler sessizce kurulur)
+1220|Şimdi güncelle
+1221|Güncelleme hazır
+1222|Gönderme sınırı (KB/sn, 0 = yok)
+1223|Gönderme sınırı (KB/sn, 0 = sınırsız)
+1224|Önce DDM'yi kullan
+1225|Windows'un vekil sunucu ayarlarını kullan
+1226|Tüm ağ bağlantılarını birlikte kullan (Wi-Fi + Ethernet + etkin nokta)
+1227|En az 4 karakter kullanın.
+1228|Onu kullan
+1229|Yapıştırdığınız, URL ekle ile eklediğiniz ya da kopyaladığınız bağlantılar için kullanılır. Tarayıcınızdan gelen indirmeler tarayıcının kendisininkini korur. Bazı siteler telefonlara, başka tarayıcılara ya da indirme programlarına başka dosyalar verir (ya da hiç vermez).
+1230|Kullanıcı aracısı
+1231|Kullanıcı aracısı (kendi eklediğiniz indirmeler)
+1232|Kullanıcı adı (isteğe bağlı)
+1233|Sağlama toplamını doğrula
+1234|Sağlama toplamını doğrula…
+1235|Video
+1236|Video ve ses
+1238|Video kalitesi
+1239|Videodan GIF
+1240|Videodan GIF…
+1241|Videolar
+1242|Bu sayfadaki videolar
+1244|Görünüm
+1247|Bekliyor
+1248|Şarj aletini bekliyor
+1249|Yeni indirme bağlantısını bekliyor
+1250|Kuyrukta bekliyor
+1251|Panoyu izle: kopyalanan dosya, magnet ve MEGA bağlantıları indirme penceresini açsın
+1252|Web sayfası
+1253|Web sayfaları
+1254|Web tohumları (isteğe bağlı: aynı dosyaları barındıran web adresleri)
+1255|Site
+1256|Çarşamba
+1257|DDM'nin bu bağlantı ve dosya hakkında bulduğu şeyler
+1258|DDM'nin çalışırken not ettikleri (bir şey ters giderse işe yarar)
+1259|Ne taransın
+1260|Bir vekil sunucu ayarlıysa (Bağlantı), eşler de onun üzerinden geçer
+1261|Bitince
+1262|Hangi indirme yöneticisi?
+1263|İnerken
+1264|Kimin imzaladığı, bilgisayarınıza indikten sonra denetlenir.
+1266|Windows yükleyici paketi (MSI)
+1267|Windows bu dosyayı burada oynatamıyor. Tarayıcıda oynat'ı kullanın.
+1268|Windows bu biçimi burada oynatamıyor. Tarayıcıda oynat'ı kullanın.
+1269|Windows bu resmi okuyamıyor (JPEG, PNG, BMP, GIF veya TIFF).
+1270|Windows bu resmi okuyamıyor.
+1271|Windows PNG resimleri kaydedemiyor.
+1272|Windows bu tür resimleri kaydedemiyor.
+1273|Windows kitaplığı (DLL)
+1274|Bu bilgisayardaki Windows'ta H.264 video kodlayıcı yok (Windows N sürümleri Microsoft'un Media Feature Pack'ini gerektirir).
+1275|Windows programı
+1276|Windows kısayolu
+1277|Windows'un ortam oynatıcı parçaları bu bilgisayarda yok (Windows N için Microsoft'un Media Feature Pack'i gerekir). Tarayıcıda oynat'ı kullanın.
+1278|Windows'un sesi
+1279|Eklentiyle DDM indirmeleri yakalar ve videolarda "Bu videoyu indir"i gösterir. Tarayıcının mağazasında tek tıklama yeter.
+1280|Bitişinde hesaplanır
+1281|Çalışıyor…
+1282|Şöyle yazın: 0:12 4 (başlangıç, sonra süre).
+1283|Şöyle yazın: 1:20-2:45 (başlangıç-bitiş).
+1284|Parola yanlış.
+1285|Parola yanlış. Kasa bir süre kilitli kalır.
+1286|X-Ray (içine bak)…
+1287|Bir bağlantıyı ya da dosyayı X-Ray ile inceleyin
+1288|X-Ray onu ayıramıyor
+1289|X-Ray bağlanamadı.
+1290|X-Ray o bölümü indiremedi.
+1291|X-Ray içine bakamadı.
+1292|X-Ray dosyanın o bölümünü okuyamadı.
+1293|X-Ray bu disk kalıbının klasörlerini okuyamadı.
+1294|X-Ray bu dosyanın içine nasıl bakacağını bilmiyor.
+1295|X-Ray: tamam
+1296|X-Ray…
+1300|Evet
+1301|Evet (Windows çalıştırmadan önce denetler)
+1302|Önce iptal etmek için 60 saniyeniz olur.
+1303|YouTube başka bir videoyla ilgili yanıt verdi.
+1304|YouTube bunun bir bot olmadığını doğrulamanızı istedi. Bu tarayıcıda YouTube'da oturum açtığınızdan emin olun, sonra videoyu yeniden oynatın.
+1305|YouTube okunamadı.
+1306|YouTube okunamadı. Birazdan yeniden deneyin.
+1307|YouTube bu video için düz yayın vermedi.
+1308|YouTube bu canlı yayını DDM'ye vermedi. Yayın bittiğinde yeniden deneyin.
+1309|YouTube bu videoyu vermedi.
+1310|YouTube bu listenin olmadığını söylüyor.
+1311|YouTube'un yanıtı okunamadı.
+1312|YouTube'un sayfası okunamadı (özel olabilir).
+1313|YouTube'un yayını okunamadı.
+1314|30 günlük denemeniz bitti. Tüm özellikleri açmak için lisans anahtarınızı girin ya da DDM web sitesinden bir lisans satın alın — anında açılır. Etkinleştirilene dek DDM kullanılamaz.
+1315|DDM lisansınız bugün doluyor
+1316|DDM lisansınız doldu. DDM web sitesinden yenileyin (ya da yeni bir tane alın), sonra yeni anahtarı girin. Geçerli bir lisans girilene dek DDM kilitlidir.
+1317|Bilgisayarınızın tarihi ve saati, DDM'nin son kullanıldığı andan daha geride. Doğru tarih ve saati ayarlayın (ya da internete bağlanın), sonra Yeniden dene'ye tıklayın.
+1318|İndirme listeniz
+1319|Anahtarınız bu bilgisayara bağlıdır: Kurulum kimliğini satın alma bilginizle gönderin (admin@dedseec.com).
+1320|Lisansınız yakında doluyor. DDM'nin çalışmayı sürdürmesi için yenileyin — süresi dolunca yeni bir lisans anahtarı girilene dek DDM kilitlenir.
+1321|Kendi kullanıcı aracınız
+1322|Kendiniz…
+1323|ZIP arşivi
+1324|ZIP arşivi (ZIP64)
+1325|ZIP, TAR, TAR.GZ, GZ ve ISO; arşivin yanındaki bir klasöre
+1326|Zstandard sıkıştırması
+1327|bir bağlantı, dosya değil
+1329|herhangi bir dil
+1332|DedSec Cyber Security Research Institute · admin@dedseec.com
+1333|sunucuda değişti
+1334|sıkıştırılmış (7z)
+1335|sıkıştırılmış (CAB)
+1336|sıkıştırılmış (GZ)
+1337|sıkıştırılmış (RAR)
+1338|indirilemedi
+1339|diske yazılamadı
+1340|dosyayı oluştur
+1347|dosya gider
+1348|dosya aynı anda
+1349|dosyalar gider
+1351|uykuya geç
+1354|desteklenmiyor
+1355|onun .torrent dosyası
+1356|sağlama toplamı uyuşmuyor (sunucuda bozulmuş)
+1357|verisi çok erken bitiyor
+1358|verisi bozuk
+1359|indirilen dosyaları ve .torrent dosyası
+1360|reddetmeyi sürdürüyor
+1363|magnet bağlantısı
+1365|ortam dosyaları
+1367|TLS yok
+1368|dosya değil
+1370|yönlendiricide açık değil
+1371|henüz bir şey indirilmedi
+1372|resimler ve belgeler
+1373|betik programı
+1374|kapan
+1376|boyut henüz bilinmiyor
+1377|boyut bilinmiyor
+1378|yalnızca ses · bilgisayarınızda dönüştürüldü
+1379|yalnızca ses · özgün kalite
+1380|birkaç parçaya bölünmüş
+1381|alışılmadık biçimde saklanmış
+1382|yayın · ses
+1383|yayın · video + ses
+1385|arşiv burada bozuk
+1386|videonun sayfası yanıt vermedi.
+1387|bu liste
+1392|çok fazla deneme
+1393|torrent dosyası
+1394|torrentler: motor başlayamadı: 
+1396|alışılmadık sıkıştırma
+1398|video + ses
+1399|web sayfası
+1401|virüs programınız
+1403|µTP (torrentler çalışırken internet bağlantınıza daha nazik)
+1404|\n\nBu bilgisayarın diğer ağları: {1}
+1405|\n\nİndirilen {1} Geri Dönüşüm Kutusu'na (oradan geri alabilirsiniz).
+1406|\n\nİndirilen {1} Geri Dönüşüm Kutusu'na (oradan geri alabilirsiniz).
+1407|\n\nYenilikler:\n{1}
+1408|\n• {1} — {2} kopya, her biri {3}
+1409|\n• …ve {1} tane daha
+1410|\n• …ve {1} tane daha.
+1411| ({1} sertifikası)
+1412| (sunucu {1} yanıtı verdi)
+1413| ve {1} dosya daha
+1414| {1} saatine dek
+1415| · DHT {1} düğüm
+1416| · yapım {1}
+1417| · {1} içinde okundu ({2})
+1418| · {1} paylaşılıyor
+1419| · {1} sürdü
+1420| · {1} saatine dek
+1421| · tüm torrent {1}
+1422| · sürüde {1} / {2}
+1423| · {1} kaldı
+1424| · {1} kuyrukta
+1425| · {1} çalışıyor, {2} paylaşılıyor
+1426| · {1} fps
+1427|.{1} siteleri sık sık dolandırıcılık ve kötü amaçlı yazılım için kullanılır.
+1428|Bir .tar.gz dosyası, ancak tamamı açıldığında içindekileri gösterir (tek parça hâlinde paketlenmiştir). Gösterilen boyut: içindeki .tar{1}
+1429|{1} arasında bir program
+1430|.{1} kılığına girmiş bir program
+1431|{1} hakkında
+1432|{1} içine ekle
+1433|{1} dosya özel kasaya eklensin mi?
+1434|{1} özel kasaya eklensin mi?
+1435|Temel {1}
+1436|Pil %{1} altında
+1437|En iyisi: {1}.
+1438|Yapım {1}
+1439|Kamera, GPS konumu, tarihler, yazılım, yorumlar ve diğer gizli ayrıntılar silindi ({1} bölüm).
+1440|Kamera, GPS konumu, tarihler, yazılım, yorumlar ve diğer gizli ayrıntılar silindi ({1} bölüm).
+1441|Kategori eklendi: {1}
+1442|{1} ile denetlendi: tehdit bulunamadı.
+1443|Şimdiye dek {1} denetlendi
+1444|Dosyalar denetleniyor… %{1}
+1445|Sağlama toplamı ({1}) uyuşuyor: dosya sağlam geldi.
+1446|{1} karşılaştırılıyor…
+1447|{1} sıkıştırılıyor
+1448|Bağlantılar: toplam {1}
+1450|{1} dönüştürülüyor
+1451|{1} içinde dosya oluşturulamadı.
+1452|{1} oluşturulamadı.
+1453|{1} şifrelenemedi (disk mi dolu?).
+1454|{1} açılamadı (başka bir programda açık olabilir mi?).
+1455|{1} açılamadı.
+1456|{1} paketlenemedi.
+1457|{1} kaydedilemedi (disk mi dolu?).
+1458|{1} kaydedilemedi.
+1459|{1} başlatılamadı.
+1460|Dosya yazılamadı (hata {1}).
+1461|{1} konumuna yazılamadı.
+1462|{1} kesiliyor
+1463|DDM {1} klasörünü oluşturamıyor.
+1464|DDM {1} klasörünü kullanamıyor.
+1465|DDM bu listeye birkaç saatte bir bakar ve yeni videolarını kendiliğinden indirir ({1}).\n\nAraçlar → Abonelikler aboneliklerinizi gösterir ve durdurur.
+1466|DDM {1} adresine birkaç saatte bir bakar ve yeni videoları kendiliğinden indirir ({2}).\n\nAraçlar → Abonelikler aboneliklerinizi gösterir ve durdurur.
+1467|DDM {1} dosyasını okuyamadı.
+1468|DDM PDF'yi {1} içine kaydedemedi.
+1469|DDM bu dosyanın hangi sayfadan geldiğini bilmiyor. O sayfayı tarayıcınızda açın ve dosyanın indirme bağlantısına tıklayın: DDM onu bu indirme olarak tanır ve {1} noktasından sürdürür.
+1470|DDM son {2} saatte {1} MB indirdi. Sınır izin verdiğinde indirmeler sürer.
+1471|DDM bu dosyanın bilgisayarınıza zarar verebileceğine dair işaretler buldu:\n\n{1}\nYalnızca geldiği yere güveniyorsanız indirin.
+1472|DDM lisansının bitmesine {1} gün kaldı
+1473|DDM lisansının bitmesine {1} gün kaldı
+1474|DDM artık tarayıcılarınızdan indirmeleri alıyor ve magnet bağlantılarını açıyor.\n\nBir adım daha: tarayıcılar bir indirmeyi yalnızca tek bir eklentinin almasına izin verir. Her tarayıcıda {1} eklentisini kapatın ki dosyayı DDM'den önce almasın (DDM tarayıcının eklenti sayfasını sizin için açabilir).
+1475|DDM bu dosyanın geldiği sayfayı tarayıcınızda açtı. Orada bu dosyanın indirme bağlantısına tıklayın (site isterse oturum açın veya doğrulamayı geçin). DDM onu bu indirme olarak tanır, yeni bağlantıyı alır ve {1} noktasından sürdürür: indirilmiş hiçbir şey yitmez.
+1476|DDM denemesi — {1} gün kaldı
+1477|DDM denemesi — {1} gün kaldı
+1479|DDM — {1} iniyor · {2}
+1480|Bozuk: {1} sağlama toplamı uyuşmuyor. Yeniden indirin.
+1481|{1} kategorisi silinsin mi?\n\nİndirmeleri ve dosyaları oldukları yerde kalır; yeniden yerleşik kategorilerde listelenirler.
+1482|"{1}" kuyruğu silinsin mi? İndirmeleri listede kalır.
+1483|{1} kasadan temelli silinsin mi? Geri getirilemez.
+1484|Kılık değiştirmiş program: {1}
+1485|Tamam: {1}
+1486|İnen {1} · Giden {2}
+1487|{1} indir
+1488|{1} dosya indir ({2})
+1489|{1} dosya indir ({2})
+1490|{1} öge indirilsin mi? DDM aynı anda birkaç tanesini çalıştırır (Seçenekler → Bağlantı → Aynı anda indirme sayısı).
+1491|{1} video indir
+1492|İniyor %{1}
+1493|Hata — {1}
+1494|Hata: {1}
+1495|{1} çıkarılıyor
+1496|{1} kategorisinin dosya türleri
+1497|{2} içinde {1} bulundu
+1502|"{1}" sekmesini gizle
+1504|Kurulum kimliği: {1}
+1505|.{1} gibi görünen bir program ({2}).
+1506|Adı .{1} ama aslında bir Windows programı.
+1507|Adı .{1} ama aslında bir Windows kısayolu.
+1508|Adı .{1} ama aslında bir betik programı.
+1509|Adı .{1} ama aslında bir Office belgesi ya da kurulum dosyası.
+1510|{1} kalsın
+1511|{1} adına lisanslı · ömür boyu
+1512|{1} adına lisanslı. {2} DDM'yi satın aldığınız için teşekkürler.
+1513|MEGA hatası {1}. DDM yeniden deneyecek.
+1514|MEGA meşgul (hata {1}).
+1515|{1} oluşturuldu — DDM onu paylaşıyor (Torrentler → Tohumlanıyor).
+1516|{1} oluşturuldu.
+1517|{1} küçültülüyor
+1518|{1} konumuna taşındı
+1519|{1} taşınıyor…
+1520|{1} için yeni adres
+1521|Yeni {1} indirmeleri {2} klasörüne gider
+1522|{1} içinde yinelenen yok.
+1523|"{1}" ile eşleşen bir şey yok
+1524|"{1}" ile eşleşen bir şey yok.
+1525|İçinde kuşkulu bir şey yok. Yalnızca işaretlediğiniz dosyalar indirilir{1}
+1526|Şimdi: {1}
+1527|Her satıra bir izleyici adresi. {1}
+1528|Şu anda çevrimiçi: {1}
+1529|{1} açılıyor
+1530|{1} paketleniyor
+1531|{1} paketleniyor…
+1532|%{1} oranında duraklatıldı
+1533|Oynat — {1}
+1534|Kapı {1}
+1535|{1} kapısı kullanılamaz ({2})
+1536|{1} kapısını başka bir program kullanıyor.
+1537|Klasörler okunuyor… {1}
+1538|Dosyalar okunuyor… %{1}
+1539|Liste okunuyor… {1}
+1540|Liste okunuyor… {1} video
+1541|{1} için videonun sayfası yeniden okunuyor…
+1542|Veri alınıyor · {1} tohum · {2} eş
+1543|Veri alınıyor · {1} tohum · {2} eş
+1544|Veri alınıyor · {1} tohum · {2} eş
+1545|Veri alınıyor · {1} tohum · {2} eş
+1547|{1} dosyasının nerede, ne zaman, kim tarafından ve neyle yapıldığını söyleyen her şey (kamera, GPS konumu, tarihler, yazar, yazılım, yorumlar, etiketler) silinsin mi?\n\nResmin, sesin veya metnin kendisi aynen kalır. Özgün dosya Geri Dönüşüm Kutusu'na gider.
+1548|{1} indirme listesinden kaldırılsın mı?{2}
+1549|{1} listeden kaldırılıp .torrent dosyası Geri Dönüşüm Kutusu'na gönderilsin mi?
+1550|{1} listeden kaldırılıp indirilen dosyaları ve .torrent dosyası Geri Dönüşüm Kutusu'na gönderilsin mi?
+1551|{1} kaldırıldı
+1552|{1} ve .torrent dosyası kaldırıldı
+1553|{1} dosyasından üstveri siliniyor
+1554|{1} dosyasının arka planı kaldırılıyor
+1555|Windows ile aynı ({1})
+1556|{1} (saydam arka plan) {2} sn içinde kaydedildi.
+1557|{1} kaydedildi ({2}).
+1558|{1} kaydedildi: {2} → {3}.
+1559|Kodu telefonunuzun kamerasıyla okutun (telefon aynı Wi-Fi'de olmalı) ya da bu bağlantıyı telefonda açın:\n\n{1}\n\nBağlantı ekleyin, indirmeleri duraklatın, sürdürün, durdurun ya da kaldırın ve ilerlemelerini izleyin.\n\nWindows DDM'nin ağınızı kullanıp kullanamayacağını sorarsa özel ağlara izin verin.
+1560|{1} ile tarandı: tehdit bulunamadı.
+1561|{1} ile taranıyor…
+1562|Zamanlanmış · %{1}
+1563|Göster: {1}
+1564|{1} tarafından imzalanmış.
+1565|{1} tarafından imzalanmış. Dosya bilgisayarınıza indiğinde Windows imzayı tümüyle denetler.
+1566|Hız sınırı: {1}
+1567|{1} sn içinde başlıyor…
+1568|{1} kanalının yeni videoları artık indirilmesin mi?\n\nİndirilmiş videolar kalır.
+1569|TEHDİT: {1}
+1570|{1} bağlantıyla sınanıyor…
+1571|{1} bağlantıyla sınanıyor…
+1572|.torrent dosyası indirilemedi (sunucu {1} yanıtı verdi).
+1573|Engel listesi dosyası orada değil: {1}
+1574|Sitenin {1} için gösterdiği sağlama toplamı (MD5, SHA-1, SHA-256, SHA-512 veya CRC-32). Yalnızca dosyanın SHA-256 değerini görmek için boş bırakın
+1575|Temiz kopya {1} olarak kaydedildi (özgün dosya kullanımda olduğu için DDM ona dokunmadı).
+1576|Temiz kopya {1} olarak kaydedildi.
+1577|Dosya artık {1} içinde değil (taşınmış ya da silinmiş).
+1578|İzlenecek klasör orada değil: {1}
+1579|Kurulum dosyası başlatılamadı. Kendiniz çalıştırın: {1}
+1580|Bağlantının süresi dolmuş (sunucu {1} yanıtı verdi). İndirme sayfasını yeniden açın.
+1581|Tutulacak bölüm, başlangıç-bitiş (örneğin 1:20-2:45). Dosyanın süresi {1}
+1582|Oynatıcı durdu ({1}). Tarayıcıda oynat'ı kullanın.
+1583|Sunucu {1} yanıtı verdi (bağlantının süresi dolmuş olabilir).
+1584|Sunucu {1} yanıtı verdi.
+1585|Sunucuda bir sorun oldu ({1}). DDM yeniden deneyecek.
+1586|Sunucu {1} {2} yayımladı
+1587|Sunucu indirmeyi reddetti ({1}).
+1588|Site {1} yanıtı verdi.
+1589|Site {1} tarihinden beri var.
+1590|Site {1} sitesini taklit ediyor ({2}).
+1591|Site yeni ({1} gün önce kaydedilmiş).
+1592|Site {1} adını kullanıyor ama {2} şirketine ait değil ({3}).
+1593|Site yalnızca {1} gün önce kaydedilmiş.
+1594|Site yalnızca {1} gün önce kaydedilmiş.
+1595|Sitenin adı {1} adından tek harf farklı ({2}).
+1596|Sitenin adında, bizimkilere benzeyebilen başka alfabelerden harfler var ({1}).
+1597|Torrent başlatılamadı ({1}).
+1598|Torrent hazır:\n{1}
+1599|Torrent hazır:\n{1}\n\nDosya olmadan paylaşmak için magnet bağlantısı kopyalanabilir.
+1600|Güncelleme indirilemedi: {1}
+1601|Güncelleme sunucusu {1} yanıtı verdi.
+1602|Videonun sunucusu {1} yanıtı verdi.
+1603|{1} içinde üstveri yoktu.
+1604|Bu arşiv, DDM'nin açamayacağı bir biçimde paketlenmiş ({1}). Bir arşiv programıyla açın.
+1605|Bu dosya dönüştürülemedi: {1}
+1606|Bu dosya bozuk ya da gerçekte bir .{1} dosyası değil.
+1607|Adını taşısa da {1} şirketinin kendi sitesi değil ({2}).
+1608|Bu bağlantı zaten indirmelerinizde ({1}).
+1609|Bu torrent dosyası bozuk ya da bir torrent değil ({1}).
+1610|Bu videonun {1} dilinde altyazısı yok.
+1611|Çok fazla yanlış parola. {1} saniye sonra yeniden deneyin.
+1612|Torrent — {1}
+1613|Deneme · {1} gün kaldı
+1614|Deneme · {1} gün kaldı
+1615|{1} açılıyor…
+1616|{1} tarihine dek geçerli.
+1617|Video {1}
+1618|Çalışıyor · {1}
+1619|Çalışıyor… %{1}
+1620|X-Ray arşivlerin (ZIP, RAR, 7z, TAR, CAB), disk kalıplarının (ISO), torrentlerin ve programların (EXE, MSI) içine bakar. {1} bunlardan biri değil.
+1621|30 günün {1}. günündesiniz. Deneme boyunca her şey açıktır. Bittikten sonra DDM'yi kullanmayı sürdürmek için dilediğiniz an bir lisans alın.
+1622|YouTube {1} yanıtı verdi.
+1623|Bilgisayarınız {2} saniye içinde {1}.
+1624|Bilgisayarınız {2} saniye içinde {1}.
+1627|etkin {1}
+1629|{1} başlatılamadı (hata {2})
+1631|iniyor %{1}
+1633|yönlendiricide açık ({1})
+1634|video {1}
+1635|{1}\n\nAçmak bilgisayarınıza zarar verebilir.
+1636|{1}\n\nSHA-256: {2}
+1637|{1}\n\nBundan sonra indirme başına {2} bağlantı kullanılsın mı?
+1638|{1}\n{2} sağlama toplamı uyuşmuyor: dosya yolda bozulmuş. Yeniden indirin.
+1639|{1}\n{2} Onu açmayın.
+1641|{1} (Windows'un virüs koruması)
+1642|{1} / {2}   ·   indirildi
+1643|{1} / {2} bağlı
+1644|{1} / {2} bağlı{3}
+1645|{1} / …   ·   indirildi
+1648|{1} eklentileri
+1649|{1} zaten indirildi
+1650|{1} arşivi
+1651|Bu bilgisayarda {1} de var.\n\nİndirmelerinizi, videolarınızı ve magnet bağlantılarınızı önce DDM mi alsın?
+1652|{1} bu dosyayı engelledi: bir tehdit içerebilir.
+1653|{1} kaldığı yerden sürer.
+1654|{1} şuradan sürer: {2}.
+1655|{1} bağlantı · her biri {2}
+1656|{1} bağlantı: {2}\n
+1657|{1} bağlantı · her biri {2}
+1658|{1} bağlantı: {2}\n
+1659|{1} indirme
+1660|{1} çıkış {2}
+1661|{1} çıkış {2} (süre doldu)
+1662|{1} çıkış {2} (süre doldu){3}
+1663|{1} çıkış {2}{3}
+1664|{1} dosya
+1665|{1} dosya tek başına ayrılamıyor (parola, sıkıştırma ya da bir bağlantı): onun için "{2}" kullanın.
+1666|{1} dosya tek başına ayrılamıyor (parola, sıkıştırma ya da bir bağlantı): onlar için "{2}" kullanın.
+1667|{1} dosya {2} içine çıkarıldı.
+1668|{1} dosyanın kopyaları var ({2} boşaltılabilir).
+1669|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onu bilgisayarınıza ulaşmadan önce gördü.
+1670|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onu bilgisayarınıza ulaşmadan önce gördü.
+1671|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onları bilgisayarınıza ulaşmadan önce gördü.
+1672|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onları bilgisayarınıza ulaşmadan önce gördü.
+1673|{1} dosya bir arşiv programı gerektiriyor (sıkıştırılmış ya da parola korumalı).
+1674|{1} dosya {2} içine kaydedildi.
+1675|{1} dosya · {2} · şifreli
+1676|{1} dosya · {2} · "{3}" adlı bir klasöre kaydedildi
+1677|{1} dosya · {2} · {3}
+1678|{1} dosya
+1679|{1} dosya özel kasaya şifrelenerek alınır ve klasörlerinden ve listeden kaldırılır.
+1680|{1} dosya tek başına ayrılamıyor (parola, sıkıştırma ya da bir bağlantı): onun için "{2}" kullanın.
+1681|{1} dosya tek başına ayrılamıyor (parola, sıkıştırma ya da bir bağlantı): onlar için "{2}" kullanın.
+1682|{1} dosya {2} içine çıkarıldı.
+1683|{1} dosyanın kopyaları var ({2} boşaltılabilir).
+1684|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onu bilgisayarınıza ulaşmadan önce gördü.
+1685|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onu bilgisayarınıza ulaşmadan önce gördü.
+1686|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onları bilgisayarınıza ulaşmadan önce gördü.
+1687|İçindeki {1} dosya tehlikeli görünüyor (aşağıda işaretli): DDM onları bilgisayarınıza ulaşmadan önce gördü.
+1688|{1} dosya bir arşiv programı gerektiriyor (sıkıştırılmış ya da parola korumalı).
+1689|{1} dosya {2} içine kaydedildi.
+1690|{1} dosya · {2} · şifreli
+1691|{1} dosya · {2} · "{3}" adlı bir klasöre kaydedildi
+1692|{1} dosya · {2} · {3}
+1693|{1} bu dosyada bir tehdit buldu. Onu açmayın.
+1694|{1}, sitenin anlattığı dosya DEĞİL: yolda bozulmuş ya da değiştirilmiş. Yeniden indirin ve bir programsa açmayın.\n\nBeklenen: {2}\nBu dosya: {3}
+1695|{1} bu klasöre zaten indirilmiş.
+1696|Bu bilgisayarda {1} de var.\n\nİndirmelerinizi, videolarınızı ve magnet bağlantılarınızı önce DDM mi alsın?
+1697|{1} indirildi ve denetlendi (DedSec imzalı).\n\nŞimdi kurulsun mu? DDM birkaç saniye kapanır ve kendiliğinden yeniden açılır; bitmemiş indirmeler kaldıkları yerden sürer.{2}
+1698|{1} özel kasaya şifrelenerek alınır ve bu klasörden ve listeden kaldırılır.
+1699|{1}, sitenin anlattığı dosyanın tam olarak kendisi ({2}).
+1700|{1} bitti
+1702|{1} yeni video indirmelere eklendi.
+1703|{1} yeni video iniyor.
+1704|{1} yeni video indirmelere eklendi.
+1705|{1} yeni video iniyor.
+1706|İşaretlediğiniz dosyalardan {1} tanesi tehlikeli görünüyor. Yine de indirilsin mi?
+1707|İşaretlediğiniz dosyalardan {1} tanesi tehlikeli görünüyor. Yine de indirilsin mi?
+1708|{2} parçanın {1} tanesi · {3} izleyici
+1709|{2} parçanın {1} tanesi · {3} izleyici
+1710|{1} bu dosyayı kaldırdı: bir tehdit içeriyor.
+1711|{1} bu dosyayla ilgili bir sorun bildirdi (kod {2}). {3} içinde denetleyin.
+1712|şu anda {1}
+1713|{1} gönderildi · oran {2}
+1714|{1} ses
+1715|{1} torrent
+1716|{1} video
+1717|{1} video
+1718|{1} video · bu sayfadaki bağlantılar
+1719|{1} video{2}
+1720|{1} video{2} · bu sayfadaki bağlantılar
+1721|{1} video{2}
+1722|{1} · F3 sonrakini bulur
+1723|{1} · video + ses
+1724|{1} · video + ses{2}
+1729|{1}: ayrılamıyor ({2}).
+1730|{1}: kaydedilemedi.
+1731|{1}: {2} oluşturulamadı.
+1732|{1}: reddedildi (klasörün dışına yazmaya çalışıyor).
+1733|{1}: videonun sayfası yanıt vermedi.
+1734|{1}: içinde {2} öge, kuşkulu bir şey yok.
+1740|✓ Bağlandı ({1} ms)
+1741|✗ Bağlantı yok{1}
+E5|Torrent dosyaları (*.torrent)
+E6|WAV sesleri (*.wav)
+E7|DDM ayarları (*.json)
+E8|DDM listesi (*.ddm;*.json)
+E9|DDM listesi, şifreli (*.ddm)
+E10|DDM listesi, düz (*.json)
+E11|Virüs programı (*.exe)
+E12|Engel listeleri (*.dat;*.p2p;*.txt)
+E14|Resimler, video, ses ve Office belgeleri
+E15|{1} kaldı
+E16|{1} önce
+E17|{1} Oca
+E18|{1} Şub
+E19|{1} Mar
+E20|{1} Nis
+E21|{1} May
+E22|{1} Haz
+E23|{1} Tem
+E24|{1} Ağu
+E25|{1} Eyl
+E26|{1} Eki
+E27|{1} Kas
+E28|{1} Ara
+E30|Dün
+E31|Bağlı: {1}
+E32|{1} iniyor
+E33|{1} kuyrukta
+E34|internet boştayken tam hız
+E35|Bilibili bu videoyu DDM'ye vermedi (oturum açmanız gerekebilir ya da yalnızca üyelere açık olabilir).
+E36|Bu Bilibili videosu kaldırılmış ya da özel.
+E37|Bu Bilibili videosu oturum açmanızı gerektiriyor.
+E38|Bu bölüm yalnızca Bilibili'nin ücretli üyelerine açık.
+E39|Bildirim alanına küçült
+E40|URL
+E41|Dosya boyutu
+E42|Sürdürülebilirlik
+E43|HIZ
+E44|Tepe {1}
+E45|Bitmemiş indirmelerin klasörü
+E46|İndirmeler bitene dek burada durur, sonra kendi klasörlerine gider: sizin klasörlerinizde yalnızca tamamlanmış dosyalar bulunur.
+E47|Önce indirmelerinizi duraklatın, sonra bu klasörü değiştirin.
+E48|Kendi klasörüne taşınıyor…
+E49|Bu TikTok gönderisi, videosuz bir fotoğraf gösterisi.
+E50|Küçült
+E51|Büyüt
+E52|Bildirim alanındaki indirme pencereleri
+E53|DDM'nin simgesini paylaş (IDM gibi)
+E54|Her birine ayrı simge
+E55|Penceresi DDM'nin bildirim alanı simgesinin içinde: tüm indirmelerinizi anlık görmek için simgeye tıklayın, pencereleri geri getirmek için çift tıklayın.
+E56|DDM {1} sürümüne güncellendi ({2} sürümünden). Eski sürüm değiştirildi ve kurulum dosyası silindi; indirmeleriniz ve ayarlarınız olduğu gibi kaldı.
+E57|DDM güncel
+E58|Yenilikler:
+E59|{1} iniyor · {2}
+E60|İnen bir şey yok
+E61|Şu anda inen bir şey yok
+E62|İndirmeleriniz çalışırken burada görünür.
+E63|Bildirim alanında
+E64|+ DDM'de {1} tane daha
+E65|Pencereleri göster
+E66|GitHub'daki kaynak kodu
+E67|Lisans (GPL-3.0)
+E68|Özgür ve açık kaynak
+E69|Herkes için ücretsiz, süre sınırı yok. GNU GPL sürüm 3 ile lisanslanmıştır.
+E70|Dilleri seç
+E71|{1} dil
+E72|Tüm diller
+E73|Altyazı yok
+E74|Videonun altyazılarını yanına kaydet (.srt)
+E75|Bu videonun sunduğu tüm altyazı dilleri: kaydedilecekleri işaretleyin
+E76|Dosyayı buradan bir klasöre, masaüstüne ya da başka bir programa sürükleyin

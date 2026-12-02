@@ -6,7 +6,7 @@ P=third_party/prefix
 CXX=i686-w64-mingw32-g++
 OUT=${OUT:-out}
 mkdir -p $OUT obj
-CFLAGS="-std=c++17 -O2 -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_WIN32_WINNT=0x0601 -DWINVER=0x0601 -DCURL_STATICLIB -DNOMINMAX -I$P/include -Wall -Wno-unused-parameter -Wno-missing-field-initializers -ffunction-sections -fdata-sections"
+CFLAGS="-std=c++17 -O2 -DUNICODE -D_UNICODE -DWIN32_LEAN_AND_MEAN -D_WIN32_WINNT=0x0601 -DWINVER=0x0601 -DCURL_STATICLIB -DNOMINMAX -DMINIZ_NO_ZLIB_COMPATIBLE_NAMES -I$P/include -Wall -Wno-unused-parameter -Wno-missing-field-initializers -ffunction-sections -fdata-sections"
 LIBS="-L$P/lib -lcurl -lminiz -lwbemuuid -loleaut32 -lpowrprof -lmbedtls -lmbedx509 -lmbedcrypto -leverest -lp256m -lws2_32 -lwldap32 -lcrypt32 -lwintrust -lurlmon -lbcrypt -lsecur32 -liphlpapi -lwinhttp -lnormaliz -lshlwapi -lole32 -luuid -lshell32 -luser32 -lgdi32 -lgdiplus -lcomctl32 -lcomdlg32 -luxtheme -ldwmapi -ladvapi32 -lversion -lwinmm -limm32"
 LDFLAGS="-static -static-libgcc -static-libstdc++ -Wl,--gc-sections -s"
 # the built-in torrent engine (libtorrent + OpenSSL, built for Windows 7): only torrent.cpp includes it
@@ -48,7 +48,8 @@ case "$1" in
   *) UI=""; for f in src/ui/*.cpp src/app/*.cpp; do [ -f "$f" ] && UI="$UI $(compile $f)"; done
      # the built-in help: its text and pictures
      { echo 'DDMHELP RCDATA "help.txt"'; for f in res/help/*.png; do n=$(basename "$f" .png | tr a-z A-Z); echo "HLP_$n RCDATA \"help/$(basename "$f")\""; done
-       for f in res/lang/*.txt; do [ -f "$f" ] || continue; n=$(basename "$f" .txt | tr a-z- A-Z_); echo "LANG_$n RCDATA \"lang/$(basename "$f")\""; done; } > res/helpres.rc
+       for f in res/lang/*.txt; do [ -f "$f" ] || continue; n=$(basename "$f" .txt | tr a-z- A-Z_); echo "LANG_$n RCDATA \"lang/$(basename "$f")\""; done
+       for f in res/flags/*.png; do [ -f "$f" ] || continue; n=$(basename "$f" .png | tr a-z- A-Z_); echo "FLAG_$n RCDATA \"flags/$(basename "$f")\""; done; } > res/helpres.rc
      i686-w64-mingw32-windres -I res res/ddm.rc -O coff -o obj/ddm_res.o
      $CXX $CORE $UI obj/ddm_res.o -o $OUT/DDM.exe $LDFLAGS $LIBS -mwindows -municode
      $CXX $CFLAGS src/host/main.cpp obj/src_common_json.o obj/src_common_util.o obj/src_core_ipc.o -o $OUT/ddmhost.exe $LDFLAGS -lshell32 -lole32 -luuid -ladvapi32 -mconsole -municode

@@ -14,6 +14,8 @@ Bytes sha256(const void* data, size_t len);
 inline Bytes sha256(const std::string& s) { return sha256(s.data(), s.size()); }
 Bytes md5(const void* data, size_t len);   // (a site's request signature, not for security)
 inline Bytes md5(const std::string& s) { return md5(s.data(), s.size()); }
+Bytes sha1(const void* data, size_t len);  // (a site's request signature, not for security)
+inline Bytes sha1(const std::string& s) { return sha1(s.data(), s.size()); }
 // Whole file; algo "SHA256" | "SHA1" | "MD5". Empty on error. progress(done, total) optional.
 Bytes hashFile(const std::string& path, const wchar_t* algo, const std::atomic_bool* stop = nullptr);
 // A checksum as people write it: "md5" | "sha1" | "sha256" | "sha384" | "sha512" | "crc32" -> lower-case hex ("" on error)

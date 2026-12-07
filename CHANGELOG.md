@@ -1,5 +1,34 @@
 # What's new in DDM
 
+## 4.4.4 — December 2026
+**Google Drive: the real reason, found at last**
+- Drive hands its own web page to anything that asks for a file without saying where to stop, and hands over the file itself to anything that names a stretch of it. DDM asked the open-ended way — `bytes=0-` — on every fresh download, so Drive answered every big file with the page. That is the whole bug, and it had nothing to do with the confirmation page's one-use token, which is what 4.4.1, 4.4.2 and 4.4.3 each tried to fix
+- DDM now asks Drive for eight megabytes at a time, and asks for the next stretch when one ends. The window that shows a file's size asks the same way, so it shows the file's real size instead of the two kilobytes of Drive's page
+- **Drive downloads can be paused and continued.** Drive serves a stretch from the middle of a file quite happily, so a Drive download now survives a pause, a closed DDM or a restarted PC. Earlier versions said this wasn't possible; that was wrong, and the help has been corrected
+- Drive downloads use one connection. Drive would allow several, but one gets the file reliably, and that matters more here
+- The automatic second try added in 4.4.3 stays, as a safety net rather than a fix
+
+## 4.4.3 — December 2026
+**DDM no longer appears on screen when you log in**
+- Windows starts DDM in the tray, and so does the browser helper when it can't reach a DDM that is still starting up. That second start found DDM already running and asked it to show itself — which is why the window was waiting for you at every login. A start meant for the tray now stays in the tray
+
+**A page that starts downloads by itself can no longer flood you**
+- Adverts and tampered-with pages can begin a download every second or two, and each one used to open its own window — dozens of them, one after another, for as long as the page kept going. Past six in fifteen seconds DDM stops taking them, says so once in the tray, and leaves that kind alone for a minute
+- Nothing is downloaded and nothing is lost: those downloads are simply not asked about. Only what a browser sends on its own is ever held back — a link you paste, drop or add yourself always goes through
+
+**Age-restricted videos, with your own account**
+- YouTube treats a request carrying only cookies as signed out, so a video you are old enough to watch was still refused. DDM now presents your session the way your browser does, by signing the moment, your session and the address together, so your own signed-in account answers for you
+- Sign in to YouTube in your browser, make sure that account's age is confirmed there, and start the download with DDM's browser button. DDM can't confirm your age for you, and doesn't try to: it only stops getting in the way of an account that already has
+- The message you get when you aren't signed in now says exactly what to do
+
+**Joining video and sound is faster**
+- The joined file is now built next to the file it is about to become, so finishing it is a rename instead of a second copy of every byte. DDM's parts folder is often on a different drive from your downloads, and a joined video can be several gigabytes — that copy was pure waste
+- Nothing about the joining itself changed: it still never re-encodes, so the picture and sound are untouched
+
+**Google Drive**
+- The window that shows a Drive file's size uses up the address it was given — Drive hands out one that answers a single request. The download that followed arrived holding that spent address and was sent Drive's page instead of the file, which is why it still failed every so often. The size window now gives its address up afterwards, so the download looks for its own
+- And if a Drive download is handed a page anyway, DDM no longer stops and tells you so. Nothing had reached the disk, so it quietly asks Drive for a fresh address and starts again. Only a second refusal is treated as a real one
+
 ## 4.4.2 — December 2026
 **Google Drive, properly this time**
 - Google's confirmation page hands out a token that works for exactly one request. DDM was resolving the link twice — once for the window that shows the file's size, once for the download — and checking each result with a HEAD before using it. Three requests where one would do, and the HEAD spent the token the download was about to need. So the size came back right (3.70 GB) and the download then failed saying it couldn't get past the page

@@ -1,4 +1,5 @@
 #include "youtube.hpp"
+#include "crypto.hpp"
 #include "http.hpp"
 #include "../common/json.hpp"
 #include "../common/util.hpp"
@@ -80,7 +81,10 @@ std::string friendlyReason(const std::string& status, const std::string& reason)
         return "YouTube wants to be sure you aren't a robot. It asks that when one address is shared by many people, which is what a VPN looks like. "
                "Three things help, in this order: sign in to YouTube in your browser and start the download with DDM's browser button, so DDM uses your own session; "
                "or turn the VPN off for this download; or move the VPN to another country. DDM can't answer the check for you.";
-    if (r.find("age") != std::string::npos) return "This video is age-restricted: YouTube wants you to be signed in.";
+    if (r.find("age") != std::string::npos)
+        return "YouTube keeps this video for signed-in adults. Sign in to YouTube in your browser, make sure that "
+               "account's age is confirmed there, then start the download with DDM's browser button so DDM uses your "
+               "own session. DDM can't confirm your age for you.";
     if (r.find("private") != std::string::npos) return "This video is private.";
     if (r.find("members") != std::string::npos || r.find("join this channel") != std::string::npos) return "This video is for the channel's members only.";
     if (status == "LIVE_STREAM_OFFLINE") return "This live stream hasn't started yet.";
@@ -127,6 +131,39 @@ struct Session { std::string visitor; int64_t at = 0; };
 std::mutex g_mu;
 Session g_session;   // YouTube's visitor id: one per DDM session (like a browser keeps its own)
 
+// One cookie's value out of a "a=1; b=2" header ("" = it isn't there)
+std::string cookieValue(const std::string& cookies, const std::string& name) {
+    for (size_t i = 0; i < cookies.size();) {
+        size_t semi = cookies.find(';', i);
+        std::string one = trim(cookies.substr(i, semi == std::string::npos ? std::string::npos : semi - i));
+        size_t eq = one.find('=');
+        if (eq != std::string::npos && trim(one.substr(0, eq)) == name) return trim(one.substr(eq + 1));
+        if (semi == std::string::npos) break;
+        i = semi + 1;
+    }
+    return "";
+}
+
+// What a signed-in youtube.com page puts in its Authorization header: for each of the session's identity cookies,
+// the moment, that cookie and the page's own address hashed together. YouTube reads it as proof that the request
+// belongs to this person's session; cookies alone it treats as signed out. This presents the person's own session
+// exactly as their browser does — it answers YouTube's check rather than stepping around it.
+std::string sapisidAuth(const std::string& cookies) {
+    static const struct { const char* cookie; const char* scheme; } kinds[] = {
+        {"SAPISID", "SAPISIDHASH"}, {"__Secure-1PAPISID", "SAPISID1PHASH"}, {"__Secure-3PAPISID", "SAPISID3PHASH"},
+    };
+    const std::string origin = "https://www.youtube.com";
+    const std::string at = std::to_string(nowMs() / 1000);
+    std::string out;
+    for (auto& k : kinds) {
+        std::string sid = cookieValue(cookies, k.cookie);
+        if (sid.empty()) continue;
+        if (!out.empty()) out += " ";
+        out += std::string(k.scheme) + " " + at + "_" + crypto::hex(crypto::sha1(at + " " + sid + " " + origin));
+    }
+    return out;
+}
+
 std::string cookieHeader(const std::string& cookies) {
     // YouTube's cookie consent (Europe): accept the basic one so the page is the video's, not a consent form
     if (cookies.find("SOCS=") != std::string::npos || cookies.find("CONSENT=") != std::string::npos) return cookies;
@@ -163,6 +200,17 @@ bool askPlayer(const std::string& id, const std::string& visitor, const std::str
     // instead of asking them to prove they aren't a robot — which is what it tends to ask when the address a
     // request comes from is shared by many people, as a VPN's is.
     if (!cookies.empty()) r.cookies = cookieHeader(cookies);
+    // Signed in, the cookies are not enough on their own: YouTube counts a request without the header below as
+    // signed out, and goes on refusing a video the person is old enough to watch. With it, their own account
+    // answers for them — exactly as it does in the browser they are already signed in to.
+    if (!cookies.empty()) {
+        std::string auth = sapisidAuth(cookies);
+        if (!auth.empty()) {
+            r.headers["Authorization"] = auth;
+            r.headers["X-Origin"] = "https://www.youtube.com";
+            r.headers["X-Goog-AuthUser"] = "0";
+        }
+    }
     std::string out;
     long st = 0;
     for (int tryN = 0; tryN < 3; tryN++) {   // a stumble (no answer, or YouTube busy) is worth asking again

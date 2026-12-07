@@ -3,7 +3,9 @@
 #include "../core/inspect.hpp"
 #include "../core/pagepdf.hpp"
 #include "../core/motw.hpp"
+#include <deque>
 #include <map>
+#include <mutex>
 #include "../common/version.hpp"
 #include "dialogs.hpp"
 #include "gfx.hpp"
@@ -384,6 +386,10 @@ int App::run(HINSTANCE, const std::wstring& cmdLine) {
         auto urls = extractUrls(args);
         if (!torrentPath.empty()) { m["type"] = "link"; m["url"] = torrentPath; m["source"] = "cmdline"; }
         else if (!urls.empty()) { m["type"] = "link"; m["url"] = urls.front(); m["source"] = "cmdline"; }
+        // "DDM.exe /tray" means make sure DDM is running, never show its window. Windows starts DDM that way when
+        // you log in, and so does the browser helper when it can't reach a DDM that is still starting up. Asking
+        // the one already running to show itself is how DDM ended up on screen at every login.
+        else if (tray) { if (mutex) CloseHandle(mutex); return 0; }
         else m["type"] = "show";
         Json r;
         ipcSend(m, r, 3000);
@@ -650,6 +656,31 @@ void App::offerUpdate(bool manual, bool atStart) {
     }).detach();
 }
 
+// A page can start downloads on its own — adverts, or a page someone has tampered with — and a flood of them used
+// to open a window each, one after another, for as long as the page kept going. Past a burst DDM stops taking them,
+// says so once in the tray, and leaves that kind alone for a minute. Nothing is downloaded and nothing is lost:
+// they are simply not asked about. Only what a browser sends by itself is ever held back, never a link you add.
+namespace {
+std::mutex g_floodMu;
+std::deque<int64_t> g_floodAt;   // when the browser last sent downloads nobody asked for
+int64_t g_floodUntil = 0;        // holding them back until this moment
+
+// true = don't take this one. "tell" is filled only on the one that starts the hold, so the person hears it once.
+bool floodHoldsBack(bool& tell) {
+    const int64_t now = nowMs();
+    tell = false;
+    std::lock_guard<std::mutex> g(g_floodMu);
+    if (now < g_floodUntil) return true;
+    while (!g_floodAt.empty() && now - g_floodAt.front() > 15000) g_floodAt.pop_front();
+    g_floodAt.push_back(now);
+    if (g_floodAt.size() <= 6) return false;   // six in fifteen seconds is still somebody clicking
+    g_floodAt.clear();
+    g_floodUntil = now + 60000;
+    tell = true;
+    return true;
+}
+} // namespace
+
 void App::newDownload(const LinkRequest& r0) {
     LinkRequest r = r0;
     if (r.url.empty()) return;
@@ -671,6 +702,19 @@ void App::newDownload(const LinkRequest& r0) {
     if (ui::refreshTake(r)) return;   // the new link for a download waiting for Refresh Download Link
     if (!r.favicon.empty()) wantFavicon(urlSite(r.url), r.favicon);
     if (r.source != "remote" && r.kind != "torrent" && playlists::isListUrl(r.url)) { ui::showPlaylist(mainHwnd(), r.url, r.cookies); return; }   // a whole playlist / channel
+    if (r.source == "browser") {   // downloads the page started by itself, arriving faster than anyone could click
+        bool tell = false;
+        if (floodHoldsBack(tell)) {
+            if (tell) {
+                std::string site = urlSite(r.pageUrl.empty() ? r.referer : r.pageUrl);
+                auto* n = new std::pair<std::string, std::string>("DDM held back a flood of downloads",
+                    (site.empty() ? std::string("A page") : site) + " started several downloads by itself. DDM isn't asking about them for a minute. Nothing was downloaded.");
+                if (!mainHwnd() || !PostMessageW(mainHwnd(), WM_APP + 43, 0, reinterpret_cast<LPARAM>(n))) delete n;
+            }
+            logLine("flood: not taken from the browser: " + r.url.substr(0, 120));
+            return;
+        }
+    }
     if (settings().showPrompt && r.source != "remote") { ui::showPrompt(r); return; }   // (from the phone: straight into the list)
     // silent: straight into the list
     Task t;

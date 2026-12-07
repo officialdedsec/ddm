@@ -36,6 +36,7 @@ Bytes hashWith(const wchar_t* algo, const Bytes* hmacKey, const void* data, size
 Bytes sha256(const void* data, size_t len) { return hashWith(BCRYPT_SHA256_ALGORITHM, nullptr, data, len); }
 Bytes hmacSha256(const Bytes& key, const void* data, size_t len) { return hashWith(BCRYPT_SHA256_ALGORITHM, &key, data, len); }
 Bytes md5(const void* data, size_t len) { return hashWith(BCRYPT_MD5_ALGORITHM, nullptr, data, len); }
+Bytes sha1(const void* data, size_t len) { return hashWith(BCRYPT_SHA1_ALGORITHM, nullptr, data, len); }
 
 Bytes hashFile(const std::string& path, const wchar_t* algo, const std::atomic_bool* stop) {
     Bytes out;

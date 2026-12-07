@@ -89,7 +89,10 @@ bool probe(const RequestInfo& r, ResponseInfo& out, std::string* error) {
     struct curl_slist* hl = nullptr;
     for (auto& kv : r.headers) hl = curl_slist_append(hl, (kv.first + ": " + kv.second).c_str());
     if (hl) curl_easy_setopt(c, CURLOPT_HTTPHEADER, hl);
-    curl_easy_setopt(c, CURLOPT_RANGE, "0-");
+    // Google Drive answers an open-ended range ("bytes=0-") with its own web page and a bounded one with the
+    // file, so it is asked for a stretch instead. Only the headers are wanted either way — the body is dropped
+    // as soon as it starts — and a 206's Content-Range carries the whole file's length, which is what is needed.
+    curl_easy_setopt(c, CURLOPT_RANGE, links::isDrive(r.url) ? "0-1048575" : "0-");
     curl_easy_setopt(c, CURLOPT_TIMEOUT, 40L);
     out = ResponseInfo();
     ProbeSink sink{&out};
@@ -199,6 +202,7 @@ private:
     HANDLE file = INVALID_HANDLE_VALUE;
     int64_t total = -1;
     bool ranges = false, rangesKnown = false;
+    int64_t chunkCap = 0;            // >0: every request asks for a bounded stretch, the very first one included
     int maxConns = 8;
     std::vector<NetAdapter> adapters;
     int nextAdapter = 0;
@@ -291,6 +295,14 @@ bool Download::startConn(int seg) {
     c->first = !rangesKnown;
     if (!ctx.rangeUrl && rangesKnown && ranges && ctx.maxRequest > 0) {   // a piece of the part at a time
         int64_t to = s.pos + ctx.maxRequest - 1;
+        if (s.end >= 0) to = std::min(to, s.end);
+        c->requestedTo = to;
+        curl_easy_setopt(c->h, CURLOPT_RANGE, (std::to_string(s.pos) + "-" + std::to_string(to)).c_str());
+    } else if (!ctx.rangeUrl && chunkCap > 0) {
+        // Google Drive hands out its own web page to anyone who asks for "bytes=0-" and the file to anyone who
+        // names an end, so every request it is sent asks for a fixed stretch — including the first, before
+        // anything is known about the file. When that stretch ends the next one is asked for, as above.
+        int64_t to = s.pos + chunkCap - 1;
         if (s.end >= 0) to = std::min(to, s.end);
         c->requestedTo = to;
         curl_easy_setopt(c->h, CURLOPT_RANGE, (std::to_string(s.pos) + "-" + std::to_string(to)).c_str());
@@ -613,7 +625,8 @@ DownloadResult Download::run() {
         std::lock_guard<std::mutex> g(*ctx.mu);
         snap = *ctx.task;
     }
-    if (links::isDrive(snap.url)) {   // Google Drive: the file itself, past the warning page
+    bool drive = links::isDrive(snap.url);
+    if (drive) {   // Google Drive: the file itself, past the warning page
         std::string why;
         snap.url = links::resolveDrive(snap.url, snap.cookies, &why);
         if (!why.empty()) { std::lock_guard<std::mutex> g(*ctx.mu); ctx.task->error = why; return DownloadResult::Failed; }
@@ -621,6 +634,14 @@ DownloadResult Download::run() {
     const Settings& st = settings();
     maxConns = std::max(1, std::min(32, snap.connections > 0 ? snap.connections : st.connections));
     wantConns = maxConns;
+    if (drive) {
+        // Drive serves a named stretch and refuses an open-ended one, so it is asked eight megabytes at a time.
+        // One connection: Drive does answer a stretch from the middle, so more would work, but a download that
+        // finishes is worth more than one that is fast and occasionally isn't, and this is how Drive behaved
+        // before in practice. Resuming works either way, which it never did until now.
+        chunkCap = 8 * 1024 * 1024;
+        maxConns = wantConns = 1;
+    }
     total = snap.total;
     segs = snap.segments;
     bool fresh = segs.empty() || !fileExists(snap.partPath());
@@ -806,8 +827,27 @@ void wantByte(const std::string& taskId, int64_t offset) {
 }
 
 DownloadResult runHttpDownload(DownloadContext& ctx) {
-    Download d(ctx);
-    return d.run();
+    for (int attempt = 0;; attempt++) {
+        DownloadResult r;
+        { Download d(ctx); r = d.run(); }
+        if (r != DownloadResult::Failed || attempt > 0) return r;
+        // Google Drive gives out an address that answers one request. If anything used this one first — the
+        // window that showed the file's size, or another download a moment earlier — Drive answers with its own
+        // page instead of the file. Nothing was written to the disk, so ask Drive for a fresh address and begin
+        // again, once, without troubling the person: only a second refusal is really a refusal.
+        std::string err, url;
+        { std::lock_guard<std::mutex> g(*ctx.mu); err = ctx.task->error; url = ctx.task->url; }
+        if (err.find("Google Drive sent its own web page") == std::string::npos) return r;
+        if (ctx.stop && ctx.stop->load()) return r;
+        links::forgetDrive(url);
+        logLine("drive: the address was already spent, asking for another and starting over");
+        std::lock_guard<std::mutex> g(*ctx.mu);
+        ctx.task->error.clear();
+        ctx.task->segments.clear();
+        ctx.task->done = 0;
+        ctx.task->total = -1;
+        ctx.task->resumable = false;
+    }
 }
 
 } // namespace ddm

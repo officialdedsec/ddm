@@ -1241,7 +1241,13 @@ std::string joinInto(const std::string& joiner, const std::string& vpath, const 
     for (auto& out1 : outs) {
         std::string out = out1;
         if (fileExists(out)) out = uniquePath(out);
-        std::string tmp = joinPath(partsFolder(), std::to_string(nowMs()) + "-" + std::to_string(GetCurrentThreadId()) + ".joining." + extOf(out));   // (out of sight until it's whole)
+        // Built next to the file it is about to become, so finishing is a rename and not a second copy of every
+        // byte: DDM's parts folder is often on a different drive from the downloads, and a joined video can be
+        // several gigabytes. It carries DDM's own name until it is whole, so a half-joined file is never taken
+        // for the finished one. (If that folder has gone, the parts folder still works.)
+        std::string tmpDir = dirName(out);
+        if (tmpDir.empty() || !dirExists(tmpDir)) { makeDirs(partsFolder()); tmpDir = partsFolder(); }
+        std::string tmp = joinPath(tmpDir, std::to_string(nowMs()) + "-" + std::to_string(GetCurrentThreadId()) + ".joining." + extOf(out));   // (out of sight until it's whole)
         std::vector<std::string> a = {"-hide_banner", "-loglevel", "error", "-y"};
         // what was downloaded is read as the files it is and nothing else: a "video" that is really a list of
         // addresses can't make the joiner open other files or the network

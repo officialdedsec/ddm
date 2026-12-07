@@ -734,6 +734,10 @@ public:
             auto* res = new std::pair<ResponseInfo, bool>();
             std::string err;
             res->second = ddm::probe(rr, res->first, &err);
+            // Asking Drive how big the file is uses up the address found above: Drive gives out one that answers
+            // a single request. The download that follows has to look for its own, or it would arrive holding an
+            // address already spent and be handed Drive's page instead of the file.
+            if (links::isDrive(r.url)) links::forgetDrive(r.url);
             if (!IsWindow(hw) || !PostMessageW(hw, WM_APP + 20, 0, reinterpret_cast<LPARAM>(res))) delete res;
         }).detach();
     }

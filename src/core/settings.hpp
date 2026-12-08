@@ -32,6 +32,7 @@ struct Settings {
     bool showPrompt = true;            // "Download File Info" for new downloads
     bool showProgress = true;          // per-download progress window
     bool showComplete = true;          // "Download complete" window (silent)
+    bool detailsOpen = true;           // how the download window last had Show details: what a new one starts as
     bool startWithWindows = true;
     bool closeToTray = true;
     bool minimizeToTray = true;

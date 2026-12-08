@@ -58,6 +58,7 @@ struct Task {
     std::string queue;                   // queue id ("main", "sync", …) or "" (mirrors queues.json)
     int limitKBps = 0;                   // this download only (progress window → Speed limiter)
     bool openWhenDone = false;           // progress window → When done
+    int detailsOpen = -1;                // its window's Show details: -1 never chosen, 0 closed, 1 open
     bool shutdownWhenDone = false;
     bool scheduled = false;              // in the scheduled queue (runs inside the scheduler's time window)
     bool chargingOnly = false;           // waits while the laptop runs on battery

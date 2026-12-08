@@ -194,6 +194,42 @@ function noteStream(tabId, url, kind, mime, size, headers) {
   saveStreams();
 }
 
+/*
+ * YouTube's player fetches a video as thousands of small pieces of one address, each piece asking for a different
+ * stretch of it. Take away the few things that change from piece to piece and what is left is the whole stream —
+ * one address per quality — which is exactly what the player is playing.
+ *
+ * DDM only ever uses these when YouTube refuses to answer DDM directly. They are not a way past anything: the
+ * browser had to be allowed to play the video for there to be an address here at all. A video it can't play
+ * leaves nothing to find.
+ */
+const YT_PIECE = ['range', 'rn', 'rbuf', 'sq', 'ump', 'srfvp', 'alr'];
+function ytMedia(url) {
+  if (!/^https:\/\/[^/?#]*\.googlevideo\.com\/videoplayback\?/i.test(url)) return null;
+  let u;
+  try { u = new URL(url); } catch (e) { return null; }
+  const itag = u.searchParams.get('itag') || '';
+  if (!/^\d{1,4}$/.test(itag)) return null;              // no quality number: not a stream DDM can name
+  const mime = (u.searchParams.get('mime') || '').toLowerCase().replace('%2f', '/');
+  for (const p of YT_PIECE) u.searchParams.delete(p);
+  const clean = u.toString();
+  return clean.length > 8192 ? null : { url: clean, itag, mime };
+}
+
+/** One entry per quality per tab: the player asks for the same stream again and again. */
+function noteYt(tabId, yt) {
+  const list = tabStreams.get(tabId) || [];
+  const now = Date.now();
+  const hit = list.find((s) => s.kind === 'ytmedia' && s.itag === yt.itag);
+  if (hit) { hit.at = now; hit.url = yt.url; }
+  else {
+    list.push({ url: yt.url, kind: 'ytmedia', itag: yt.itag, mime: yt.mime, at: now, size: -1, headers: undefined });
+    while (list.length > 40) list.shift();
+  }
+  tabStreams.set(tabId, list);
+  saveStreams();
+}
+
 api.webRequest.onBeforeRequest.addListener((d) => {
   if (d.tabId < 0) return;
   const now = Date.now();
@@ -202,6 +238,8 @@ api.webRequest.onBeforeRequest.addListener((d) => {
     reqTab.set(d.url, { tabId: d.tabId, at: now });
     if (reqTab.size > 400) { for (const [k, v] of reqTab) if (now - v.at > 120000) reqTab.delete(k); }
   }
+  const yt = ytMedia(d.url);
+  if (yt) { noteYt(d.tabId, yt); return; }   // kept whole, never as the pieces the player asks for
   const kind = streamKind(d.url, d.type);
   if (kind) noteStream(d.tabId, d.url, kind, '', -1);
 }, { urls: ['<all_urls>'] });
@@ -241,6 +279,11 @@ function onSend(d) {
   const list = tabStreams.get(d.tabId);   // a stream already noted by its address
   const hit = list && list.find((s) => s.url === d.url);
   if (hit) { hit.headers = h; saveStreams(); }
+  const y = ytMedia(d.url);               // the same, for a YouTube stream kept without its piece markers
+  if (y && list) {
+    const e = list.find((s) => s.kind === 'ytmedia' && s.itag === y.itag);
+    if (e && !e.headers) { e.headers = h; saveStreams(); }
+  }
 }
 try { api.webRequest.onSendHeaders.addListener(onSend, { urls: ['<all_urls>'] }, ['requestHeaders', 'extraHeaders']); }   // Chrome: Referer and friends need "extraHeaders"
 catch (e) { try { api.webRequest.onSendHeaders.addListener(onSend, { urls: ['<all_urls>'] }, ['requestHeaders']); } catch (e2) { /* addresses and types alone */ } }

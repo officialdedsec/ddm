@@ -232,13 +232,17 @@
     return videoPage(v).split('#')[0] + '|' + (/^https?:/i.test(src) ? src.split('?')[0] : src.slice(0, 80)) + '|' + d + '|' + pageTurn;
   }
 
-  function usable(v) {
+  // adPlaying = count a video that is showing an advert as usable anyway. Reading ahead what the page's own video
+  // comes in is worth doing while the advert runs — that is most of the wait people notice — and the advert
+  // itself is never what gets read: the qualities come from the page's address, and fileSrc() is held back below
+  // for as long as one is playing. The button and anything downloadable still wait for the advert to end.
+  function usable(v, adPlaying) {
     if (!(v instanceof HTMLVideoElement) || !v.isConnected) return false;
     const r = v.getBoundingClientRect();
     if (r.width < 200 || r.height < 110) return false;               // thumbnails, hover previews
     const vw = window.innerWidth, vh = window.innerHeight;
     if (r.bottom < 40 || r.top > vh - 40 || r.right < 40 || r.left > vw - 40) return false;
-    if (inAd(v)) return false;
+    if (!adPlaying && inAd(v)) return false;
     return !hiddenFor.has(keyOf(v));
   }
 
@@ -346,7 +350,7 @@
   document.addEventListener('playing', (e) => {
     const v = e.target;
     if (!(v instanceof HTMLVideoElement)) return;
-    if (usable(v) && isMainVideo(v, v.getBoundingClientRect())) maybePrefetch(v);   // read its qualities now, before any click
+    if (usable(v, true) && isMainVideo(v, v.getBoundingClientRect())) maybePrefetch(v);   // read its qualities now, before any click — adverts included
     setTimeout(() => { if (!v.paused && usable(v) && isMainVideo(v, v.getBoundingClientRect())) show(v, 4000); }, 700);
   }, true);
   // feeds that swap the address without reloading (Reels, Shorts, TikTok)
@@ -421,12 +425,16 @@
   function request(v, prefetch) {
     const k = keyOf(v), now = Date.now(), hit = answers.get(k);
     if (hit && now - hit.at < 600000) return hit.promise;
-    const src = fileSrc(v);
+    // While an advert is playing it is the advert that is loaded into the player, so none of what the element
+    // itself says belongs to the video being asked about. Only the page's address is passed on; its own media,
+    // length and size are held back until the real video is there.
+    const ad = inAd(v);
+    const src = ad ? '' : fileSrc(v);
     const page = videoPage(v);
     const entry = { at: now, promise: null, done: null };
     const promise = tiktokData(page).then((pageData) => api.runtime.sendMessage({
       type: 'ddm-formats', prefetch: !!prefetch, pageUrl: page, src: /^https?:/i.test(src) ? src : '', title: titleOf(v, page),
-      duration: isFinite(v.duration) ? Math.round(v.duration) : 0, width: v.videoWidth || 0, height: v.videoHeight || 0, pageData,
+      duration: ad || !isFinite(v.duration) ? 0 : Math.round(v.duration), width: ad ? 0 : v.videoWidth || 0, height: ad ? 0 : v.videoHeight || 0, pageData,
     })).then((res) => {
       // an answer without any quality isn't kept: the player may not have loaded its stream yet, so the next look asks again
       if (!res || !res.ok || !(res.formats || []).length) { if (answers.get(k) === entry) answers.delete(k); }
@@ -440,7 +448,7 @@
   }
   function maybePrefetch(v) {
     const k = keyOf(v);
-    if (prefetched.has(k) || off || !enabled || !usable(v)) return;
+    if (prefetched.has(k) || off || !enabled || !usable(v, true)) return;   // an advert is no reason to wait
     prefetched.add(k);
     // read ahead, so the click shows every quality at once. Nothing found yet (the player hasn't loaded its stream):
     // looked at again a little later, a few times, while the video is still on the page

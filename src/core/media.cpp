@@ -470,10 +470,103 @@ namespace {
 void hlsFormats(const std::string& url, const RequestInfo& base, const std::map<std::string, std::string>& headers, VideoInfo& out, std::vector<VideoFormat>& add, std::string& err);
 }
 
+namespace {
+// What the browser on this PC is already playing.
+//
+// When YouTube won't answer DDM — the "prove you aren't a robot" check, most often, which it puts in the way of
+// an address many people share, such as a VPN's — the video is still playing in the browser a few inches away.
+// Its player fetched the streams itself, and the add-on wrote down where from. DDM downloads those.
+//
+// This gets past nothing. The browser had to be allowed to play the video for any of this to exist: a video it
+// can't reach fetched nothing, and there is nothing here to find. What comes out is the quality that was being
+// watched, which is why DDM asks YouTube properly first and only comes here when it is refused.
+bool youtubeFromBrowser(const VideoRequest& r, VideoInfo& out) {
+    struct Pick { const SeenStream* s = nullptr; youtube::ItagInfo i; int itag = 0; };
+    Pick video, sound, together;
+    for (auto& x : r.seen) {
+        if (x.kind != "ytmedia") continue;
+        int itag = youtube::itagOf(x.url);
+        youtube::ItagInfo info;
+        if (itag <= 0 || !youtube::itagInfo(itag, info)) continue;
+        Pick p;
+        p.s = &x; p.i = info; p.itag = itag;
+        if (youtube::itagVideoOnly(itag)) {
+            if (!video.s || info.height > video.i.height || (info.height == video.i.height && info.fps > video.i.fps)) video = p;
+        } else if (youtube::itagAudioOnly(itag)) {
+            if (!sound.s || info.kbps > sound.i.kbps) sound = p;
+        } else if (!together.s || info.height > together.i.height) together = p;
+    }
+    const bool pair = video.s && sound.s;
+    if (!pair && !together.s) return false;
+
+    out.videoId = youtube::videoId(r.url);
+    out.pageUrl = r.url;
+    out.extractor = "Youtube";
+    out.duration = r.duration;
+    out.rawTitle = r.title;
+    out.title = r.title.empty() ? ("YouTube " + (out.videoId.empty() ? std::string("video") : out.videoId)) : r.title;
+
+    VideoFormat f;
+    const Pick& main = pair ? video : together;
+    f.height = main.i.height;
+    f.label = main.i.height > 0 ? std::to_string(main.i.height) + "p" : "Audio";
+    if (main.i.fps >= 50) f.label += std::to_string(main.i.fps);
+    f.tag = main.i.height >= 2160 ? "4K" : main.i.height >= 1080 ? "HD" : "SD";
+    f.group = "Video";
+    f.ext = pair ? (std::string(video.i.ext) == "webm" && std::string(sound.i.ext) == "webm" ? "webm" : "mp4") : main.i.ext;
+    f.size = -1;
+    {   // every YouTube stream address carries its own exact size
+        int64_t a = youtube::clenOf(main.s->url), b = pair ? youtube::clenOf(sound.s->url) : 0;
+        if (a > 0 && b >= 0) { f.size = a + b; f.exact = true; }
+    }
+    f.spec = std::string(pair ? "video + sound" : "video and sound in one") + " · as your browser is playing it";
+    if (pair) {
+        f.selector = std::to_string(video.itag) + "+" + std::to_string(sound.itag);
+        f.videoUrl = video.s->url; f.videoExt = video.i.ext;
+        f.audioUrl = sound.s->url; f.audioExt = sound.i.ext;
+        f.headers = video.s->headers;
+    } else {
+        f.selector = std::to_string(together.itag);
+        f.direct = true;
+        f.directUrl = together.s->url;
+        f.headers = together.s->headers;
+    }
+    if (f.headers.find("Referer") == f.headers.end()) f.headers["Referer"] = "https://www.youtube.com/";
+    out.formats.push_back(f);
+
+    // Sound on its own, when the browser fetched a sound-only stream: the same file, without the picture.
+    if (sound.s) {
+        VideoFormat a;
+        a.label = sound.i.kbps > 0 ? std::to_string(sound.i.kbps) + "k" : "Audio";
+        a.tag = "Audio";
+        a.group = "Audio";
+        a.ext = sound.i.ext;
+        a.spec = std::string(sound.i.acodec) + " · sound only · as your browser is playing it";
+        a.selector = std::to_string(sound.itag);
+        a.direct = true;
+        a.directUrl = sound.s->url;
+        a.headers = sound.s->headers;
+        if (a.headers.find("Referer") == a.headers.end()) a.headers["Referer"] = "https://www.youtube.com/";
+        a.size = youtube::clenOf(sound.s->url);
+        a.exact = a.size > 0;
+        out.formats.push_back(a);
+    }
+    logLine("youtube: YouTube refused DDM, using what the browser is playing (" + f.selector + ")");
+    return true;
+}
+} // namespace
+
 // YouTube with DDM's own reader.
 bool probeYouTube(const VideoRequest& r, VideoInfo& out, std::function<void(const std::string&)> status) {
     youtube::Video v;
-    if (!youtube::read(r.url, r.cookies, v, status)) { out.error = v.error.empty() ? "YouTube couldn't be read. Try again in a moment." : v.error; logLine("youtube: " + v.error); return false; }
+    if (!youtube::read(r.url, r.cookies, v, status)) {
+        logLine("youtube: " + v.error);
+        // Refused. Before giving up, whatever the browser on this PC is already playing (see above).
+        VideoInfo fromTab;
+        if (youtubeFromBrowser(r, fromTab)) { out = fromTab; return true; }
+        out.error = v.error.empty() ? "YouTube couldn't be read. Try again in a moment." : v.error;
+        return false;
+    }
     out.videoId = v.id;
     out.uploader = v.author;
     out.description = v.description;

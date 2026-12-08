@@ -1460,7 +1460,18 @@ public:
         showDone.create(h, "Show \"Download complete\" when it finishes", settings().showComplete);
         openDone.create(h, "Open the file when it finishes", false);
         shutDone.create(h, "Shut down the computer when it finishes", false);
-        hide.onClick = [this] { details = !details; hide.setText(details ? "Hide details" : "Show details"); hide.iconName = details ? "chevronup" : "chevron"; resize(); };
+        hide.onClick = [this] {
+            details = !details;
+            hide.setText(details ? "Hide details" : "Show details");
+            hide.iconName = details ? "chevronup" : "chevron";
+            // Remembered two ways: against this download, so its own window opens as you left it, and as the way
+            // a window you have never touched starts, so the choice carries to the next download as well.
+            const bool open = details;
+            Engine::get().edit(id, [open](Task& t) { t.detailsOpen = open ? 1 : 0; });
+            settings().detailsOpen = open;
+            saveSettings();
+            resize();
+        };
         pause.onClick = [this] {
             Task cur;
             if (!Engine::get().find(id, cur)) return;
@@ -1472,11 +1483,15 @@ public:
         limitOn.onChange = [this](bool) { applyLimit(); };
         openDone.onChange = [this](bool) { applyLimit(); };
         Task cur;
+        details = settings().detailsOpen;   // how the last download window was left
         if (Engine::get().find(id, cur)) {
             if (cur.limitKBps > 0) { limitOn.set(true); for (size_t i = 0; i < limits.size(); i++) if (limits[i] == cur.limitKBps) limitSel = static_cast<int>(i); }
             openDone.set(cur.openWhenDone);
             shutDone.set(cur.shutdownWhenDone);
+            if (cur.detailsOpen >= 0) details = cur.detailsOpen != 0;   // unless this download was left its own way
         }
+        hide.setText(details ? "Hide details" : "Show details");
+        hide.iconName = details ? "chevronup" : "chevron";
         makeFonts();
         applyLook();
         update();

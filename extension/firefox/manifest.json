@@ -2,7 +2,7 @@
   "manifest_version": 2,
   "name": "DDM — DedSec Download Manager",
   "short_name": "DDM",
-  "version": "4.0.8",
+  "version": "4.0.10",
   "description": "Sends downloads and videos to DDM for Windows: 32 connections, resume, safety checks, a Download this video button.",
   "author": "DedSec Cyber Security Research Institute",
   "homepage_url": "https://dedseec.com",

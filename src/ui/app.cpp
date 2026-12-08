@@ -74,10 +74,13 @@ static LinkRequest requestFromJson(const Json& j) {
     for (auto& s : j["streams"].list()) {
         std::string su = s["url"].str(), sl = lower(su);
         if (!(startsWith(sl, "http://") || startsWith(sl, "https://")) || su.size() > 8192 || r.seen.size() >= 60) continue;
-        r.streams.push_back(su);
+        std::string sk = s["kind"].str();
+        // A YouTube stream the browser is playing is kept to one side: it is what DDM falls back on when YouTube
+        // refuses to answer it, never something to read as a playlist or offer as a file of its own.
+        if (sk != "ytmedia") r.streams.push_back(su);
         SeenStream x;
-        x.url = su; x.kind = s["kind"].str(); x.mime = lower(s["mime"].str()).substr(0, 80); x.size = s["size"].i64(-1);
-        if (x.kind != "hls" && x.kind != "dash" && x.kind != "file") x.kind.clear();
+        x.url = su; x.kind = sk; x.mime = lower(s["mime"].str()).substr(0, 80); x.size = s["size"].i64(-1);
+        if (x.kind != "hls" && x.kind != "dash" && x.kind != "file" && x.kind != "ytmedia") x.kind.clear();
         {   // what the browser sent when it asked for it: names and values checked, nothing that DDM sets itself
             int n = 0;
             for (auto& kv : s["headers"].items()) {

@@ -8,7 +8,7 @@ SetCompressor /SOLID lzma
 !define APP "DDM"
 !define FULL "DDM - DedSec Download Manager"
 !ifndef VER
-  !define VER "4.4.4"
+  !define VER "4.4.8"
 !endif
 !define ORG "DedSec Cyber Security Research Institute"
 !define UNINST "Software\Microsoft\Windows\CurrentVersion\Uninstall\DDM"

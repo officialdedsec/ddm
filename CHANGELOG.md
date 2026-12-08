@@ -1,5 +1,40 @@
 # What's new in DDM
 
+## 4.4.8 — December 2026
+**The qualities are usually already there when you click**
+- DDM has always read a video's qualities ahead of the click, so the list opens at once. On YouTube it almost never got the chance: while an advert plays, the player is marked as showing an advert, and DDM waited for that to finish before reading anything. By the time the advert ended you were often already clicking — so you watched `Getting the video's qualities…` instead of the list
+- Reading ahead no longer waits for the advert. It starts as soon as the player does, so the list is normally ready before you reach for the button
+- The advert itself is never what gets read. Only the page's address is used while one is playing; the advert's own stream, length and size are held back until the real video is there. The button still waits for the advert to finish, as before
+- Together with 4.4.7, which stopped DDM downloading a megabyte of page before every video, this is most of the wait gone
+
+## 4.4.7 — December 2026
+**YouTube qualities appear much faster**
+- Before asking YouTube which qualities a video comes in, DDM downloaded the video's whole watch page — a megabyte or two of it — every single time. It needed almost nothing from it: YouTube's visitor id, which DDM keeps for six hours once it has one, and the video's own details, which YouTube's answer carries anyway
+- That page is no longer fetched unless something actually wants it. The first video after DDM starts still fetches it once, to get the visitor id; every video after that skips it entirely, so DDM asks YouTube once instead of twice and sends a megabyte less across the wire each time
+- If YouTube refuses every way of asking, DDM now reads the page and tries once more with the visitor id from it, rather than giving up a round trip early
+
+## 4.4.6 — December 2026
+**The download window remembers whether you had details showing**
+- Expand or collapse `Show details` and that download's window opens the same way every time afterwards — when you reopen it, and after DDM or the PC has been restarted. Each download keeps its own
+- A download you have never touched opens the way you last left a window, so the choice carries to new downloads without your having to set it again
+- Downloads from before this version are not assumed to be either way: they follow the general choice until you tell one of them otherwise
+- Unchanged: on a small screen, or with large text, details still start hidden when the window would not otherwise fit — Pause and Cancel have to stay reachable. That is about the screen, not your preference, and it doesn't overwrite it
+
+## 4.4.5 — December 2026
+**When YouTube won't answer DDM, DDM uses what your browser is playing**
+- YouTube sometimes refuses DDM's own request and asks it to prove it isn't a robot. It does that to an address shared by many people, which is what a VPN, a company network or some mobile carriers look like. The video plays in your browser the whole time, so the refusal was DDM's problem and not yours
+- The add-on already watched what the browser fetched. It now keeps YouTube's streams too — whole, rather than as the thousands of small pieces the player asks for — and when YouTube refuses DDM, DDM downloads exactly what your browser is playing, asking the way your browser asks. This is how the best-known download managers have always done it
+- **This gets past nothing.** Your browser had to be allowed to play the video for there to be anything to find. A video it can't play leaves nothing behind, and DDM will still tell you so
+- What you get is the quality you were watching. Pick 1080p in the player before you download and you get 1080p. This is why DDM still asks YouTube properly first — that way you get every quality and the exact titles — and only falls back when it is refused
+
+**And if there is nothing to fall back on, DDM asks a different way**
+- YouTube has several of its own apps and serves them all differently. If the first way DDM asks is refused and your browser hasn't played the video, DDM asks again as a living-room TV and then as the iPhone app, both of which YouTube still answers plainly
+- These usually offer less choice, sometimes only 360p, so they really are a last resort rather than a preference
+- **An age check stops all of this.** When YouTube says a video is for signed-in adults, DDM stops asking and tells you. Asking a different way until the question goes away is exactly what DDM won't do: that needs your own signed-in, age-confirmed account and nothing else
+
+**Known limit, said plainly**
+- YouTube is moving some videos to a way of serving them that has no plain address at all. When that is in use there is nothing for anybody to pick up, your browser included, and no download manager can take it. DDM says so rather than failing quietly
+
 ## 4.4.4 — December 2026
 **Google Drive: the real reason, found at last**
 - Drive hands its own web page to anything that asks for a file without saying where to stop, and hands over the file itself to anything that names a stretch of it. DDM asked the open-ended way — `bytes=0-` — on every fresh download, so Drive answered every big file with the page. That is the whole bug, and it had nothing to do with the confirmation page's one-use token, which is what 4.4.1, 4.4.2 and 4.4.3 each tried to fix

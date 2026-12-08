@@ -15,12 +15,36 @@ namespace youtube {
 
 namespace {
 
-// YouTube's app for Apple Vision Pro: its streams come as plain addresses (nothing to decode, no extra token), the
-// same way the best-known downloaders ask today.
-const char* kClientName = "VISIONOS";
-const char* kClientVersion = "1.02";
-const char* kClientId = "101";
-const char* kClientUA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15";
+// Which of YouTube's own apps DDM asks as. All of these are given plain stream addresses — nothing to decode and
+// no extra token — which is why they are the ones worth asking.
+//
+// DDM asks as the first and only moves down the list when YouTube refuses to answer at all, which it does to an
+// address shared by many people, such as a VPN's. The ones further down answer more often but offer less, so they
+// are a last resort rather than a preference.
+//
+// The "embedded player" clients are deliberately absent. Their one real use is getting round YouTube's age check,
+// and DDM doesn't do that: an age-restricted video needs the person's own signed-in, age-confirmed account and
+// nothing else will do.
+struct PlayerClient {
+    const char* name;
+    const char* version;
+    const char* id;          // X-YouTube-Client-Name
+    const char* ua;
+    const char* make;
+    const char* model;
+    const char* osName;
+    const char* osVersion;
+    const char* what;        // for the log
+};
+const PlayerClient kClients[] = {
+    {"VISIONOS", "1.02", "101", "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
+     "Apple", "RealityDevice17,1", "visionOS", "26.5.23O471", "the Apple Vision Pro app"},
+    {"TVHTML5", "7.20250120.19.00", "7", "Mozilla/5.0 (PlayStation; PlayStation 4/12.00) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.0 Safari/605.1.15",
+     "Sony", "PS4", "PlayStation", "12.00", "a living-room TV"},
+    {"IOS", "20.03.02", "5", "com.google.ios.youtube/20.03.02 (iPhone16,2; U; CPU iOS 18_2_1 like Mac OS X;)",
+     "Apple", "iPhone16,2", "iOS", "18.2.1.22C161", "the iPhone app"},
+};
+const char* kClientUA = kClients[0].ua;
 const char* kWebUA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36";
 
 // tests only (DDM_TEST_UI with DDM_TEST_YOUTUBE=http://127.0.0.1:port): a stand-in YouTube
@@ -170,11 +194,11 @@ std::string cookieHeader(const std::string& cookies) {
     return cookies.empty() ? "SOCS=CAI" : cookies + "; SOCS=CAI";
 }
 
-bool askPlayer(const std::string& id, const std::string& visitor, const std::string& cookies, Json& pr, std::string& err) {
+bool askPlayer(const PlayerClient& cl, const std::string& id, const std::string& visitor, const std::string& cookies, Json& pr, std::string& err) {
     Json client = Json::object();
-    client["clientName"] = kClientName; client["clientVersion"] = kClientVersion;
-    client["deviceMake"] = "Apple"; client["deviceModel"] = "RealityDevice17,1";
-    client["userAgent"] = kClientUA; client["osName"] = "visionOS"; client["osVersion"] = "26.5.23O471";
+    client["clientName"] = cl.name; client["clientVersion"] = cl.version;
+    client["deviceMake"] = cl.make; client["deviceModel"] = cl.model;
+    client["userAgent"] = cl.ua; client["osName"] = cl.osName; client["osVersion"] = cl.osVersion;
     client["hl"] = "en"; client["timeZone"] = "UTC"; client["utcOffsetMinutes"] = 0;
     if (!visitor.empty()) client["visitorData"] = visitor;
     Json ctx = Json::object();
@@ -191,9 +215,9 @@ bool askPlayer(const std::string& id, const std::string& visitor, const std::str
     body["racyCheckOk"] = true;
     RequestInfo r;
     r.url = base() + "/youtubei/v1/player?prettyPrint=false";
-    r.userAgent = kClientUA;
-    r.headers["X-YouTube-Client-Name"] = kClientId;
-    r.headers["X-YouTube-Client-Version"] = kClientVersion;
+    r.userAgent = cl.ua;
+    r.headers["X-YouTube-Client-Name"] = cl.id;
+    r.headers["X-YouTube-Client-Version"] = cl.version;
     r.headers["Origin"] = "https://www.youtube.com";
     if (!visitor.empty()) r.headers["X-Goog-Visitor-Id"] = visitor;
     // The person's own YouTube cookies, the same ones their browser sends. Signed in, YouTube serves the video
@@ -256,44 +280,87 @@ bool read(const std::string& url, const std::string& cookies, Video& out, std::f
     if (out.id.empty()) { out.error = "This YouTube address isn't one video."; return false; }
     out.userAgent = kClientUA;
     if (status) status("Getting the video's qualities…");
-    // 1) the watch page: the title and description, and YouTube's visitor id for this session
+    // 1) the watch page — only when something is actually wanted from it.
+    //
+    // It is a megabyte or two, and almost nothing here needs it: YouTube's visitor id, which is kept for six
+    // hours after the first video, and the video's own details, which the answer in step 2 carries anyway.
+    // Fetching it up front every single time is what made DDM sit there before it could show the qualities.
+    // So it is fetched when there is no visitor id yet, and otherwise only if step 2 turns out to need it.
     std::string visitor;
     {
         std::lock_guard<std::mutex> g(g_mu);
         if (!g_session.visitor.empty() && nowMs() - g_session.at < 6LL * 3600 * 1000) visitor = g_session.visitor;
     }
     Json page;
-    {
+    bool pageRead = false;
+    auto readWatchPage = [&] {
+        if (pageRead) return;
+        pageRead = true;
         RequestInfo r;
         r.url = base() + "/watch?v=" + out.id + "&bpctr=9999999999&has_verified=1";
         r.userAgent = kWebUA;
         r.cookies = cookieHeader(cookies);
         r.headers["Accept-Language"] = "en-US,en;q=0.9";
         std::string html;
-        if (http::get(r, html, nullptr, 8 * 1024 * 1024, 30) == 200) {
-            if (visitor.empty()) {
-                size_t at = html.find("\"VISITOR_DATA\":\"");   // (a plain search: the page is a megabyte)
-                size_t end = at == std::string::npos ? at : html.find('"', at + 16);
-                if (end != std::string::npos && end - at - 16 < 512) {
-                    visitor = html.substr(at + 16, end - at - 16);
-                    std::lock_guard<std::mutex> g(g_mu);
-                    g_session.visitor = visitor; g_session.at = nowMs();
-                }
+        if (http::get(r, html, nullptr, 8 * 1024 * 1024, 30) != 200) return;
+        if (visitor.empty()) {
+            size_t at = html.find("\"VISITOR_DATA\":\"");   // (a plain search: the page is a megabyte)
+            size_t end = at == std::string::npos ? at : html.find('"', at + 16);
+            if (end != std::string::npos && end - at - 16 < 512) {
+                visitor = html.substr(at + 16, end - at - 16);
+                std::lock_guard<std::mutex> g(g_mu);
+                g_session.visitor = visitor; g_session.at = nowMs();
             }
-            std::string pj = jsonAfter(html, "ytInitialPlayerResponse");
-            if (!pj.empty()) page = Json::parse(pj);
         }
-    }
+        std::string pj = jsonAfter(html, "ytInitialPlayerResponse");
+        if (!pj.empty()) page = Json::parse(pj);
+    };
+    if (visitor.empty()) readWatchPage();   // the first video since DDM started: this is where the id comes from
+
     // 2) the streams
     Json pr;
-    if (!askPlayer(out.id, visitor, cookies, pr, out.error)) return false;
-    const Json& ps = pr["playabilityStatus"];
-    std::string st = ps["status"].str();
-    if (st != "OK") {
-        out.error = friendlyReason(st, ps["reason"].str());
+    std::string st;
+    bool answered = false;
+    for (size_t ci = 0; ci < sizeof kClients / sizeof kClients[0] && !answered; ci++) {
+        std::string err;
+        if (!askPlayer(kClients[ci], out.id, visitor, cookies, pr, err)) { if (out.error.empty()) out.error = err; continue; }
+        const Json& ps0 = pr["playabilityStatus"];
+        st = ps0["status"].str();
+        if (st == "OK") { answered = true; if (ci) logLine("youtube: answered when asked as " + std::string(kClients[ci].what)); break; }
+        std::string reason = ps0["reason"].str();
+        out.error = friendlyReason(st, reason);
+        // An age check is the person's own to answer. Asking a different way until it stops being asked is
+        // exactly what DDM won't do, so this is where it stops: their signed-in, age-confirmed account or nothing.
+        if (lower(reason).find("age") != std::string::npos || lower(reason).find("confirm your age") != std::string::npos) break;
+        if (st == "ERROR") break;   // "Video unavailable": no other way of asking will do better
+        logLine("youtube: refused as " + std::string(kClients[ci].what) + " (" + st + ")");
+    }
+    if (!answered && !pageRead) {
+        // Refused every way, and the page hasn't been looked at. It carries a visitor id of its own, which is
+        // sometimes the whole reason: ask once more with it rather than give up a round trip early.
+        readWatchPage();
+        if (!visitor.empty()) {
+            out.error.clear();
+            for (size_t ci = 0; ci < sizeof kClients / sizeof kClients[0] && !answered; ci++) {
+                std::string err;
+                if (!askPlayer(kClients[ci], out.id, visitor, cookies, pr, err)) { if (out.error.empty()) out.error = err; continue; }
+                const Json& ps1 = pr["playabilityStatus"];
+                st = ps1["status"].str();
+                if (st == "OK") { answered = true; logLine("youtube: answered once the page's visitor id was used"); break; }
+                std::string reason = ps1["reason"].str();
+                out.error = friendlyReason(st, reason);
+                if (lower(reason).find("age") != std::string::npos || lower(reason).find("confirm your age") != std::string::npos) break;
+                if (st == "ERROR") break;
+            }
+        }
+    }
+    if (!answered) {
+        if (out.error.empty()) out.error = "YouTube couldn't be read.";
         out.tryHelper = st != "ERROR";   // "Video unavailable": the helper can't do better
         return false;
     }
+    // The answer normally carries the video's own details. Only when it doesn't is the page worth a trip.
+    if (!pr["videoDetails"].isObject()) readWatchPage();
     const Json& vd = pr["videoDetails"].isObject() ? pr["videoDetails"] : page["videoDetails"];
     const Json& pvd = page["videoDetails"].isObject() ? page["videoDetails"] : vd;
     if (vd["videoId"].isString() && vd["videoId"].str() != out.id) { out.error = "YouTube answered about another video."; return false; }

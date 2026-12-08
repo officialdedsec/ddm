@@ -2,6 +2,7 @@
 // (no helper program, nothing to install). When YouTube refuses this way (age check, "made for kids", live
 // streams, sign-in), DDM falls back to its video helper.
 #pragma once
+#include "ytitag.hpp"   // what YouTube's stream numbers mean, for when YouTube itself won't say
 #include <cstdint>
 #include <functional>
 #include <string>

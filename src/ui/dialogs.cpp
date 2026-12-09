@@ -10,6 +10,7 @@
 #include "../core/xray.hpp"
 #include "../core/crypto.hpp"
 #include "../core/links.hpp"
+#include "../core/mediaext.hpp"
 #include "../core/media.hpp"
 #include "../core/mega.hpp"
 #include "../core/torrent.hpp"
@@ -1525,9 +1526,36 @@ public:
     void resize() {
         SIZE o = outerSize();
         minSize = o;   // (it opens at its full size: without this it couldn't get shorter)
-        SetWindowPos(h, nullptr, 0, 0, o.cx, o.cy, SWP_NOMOVE | SWP_NOZORDER);
+        // The size this person last dragged the window to, kept apart for the two states: a window with the
+        // details showing and the same window without them are different shapes, and wanted at different sizes.
+        const Settings& st = settings();
+        int wantW = details ? st.progressW : st.progressCompactW;
+        int wantH = details ? st.progressH : st.progressCompactH;
+        SIZE want = o;
+        if (wantW > 0 && wantH > 0) {   // never smaller than it needs to be, whatever was saved
+            want.cx = std::max<LONG>(o.cx, wantW);
+            want.cy = std::max<LONG>(o.cy, wantH);
+        }
+        SetWindowPos(h, nullptr, 0, 0, want.cx, want.cy, SWP_NOMOVE | SWP_NOZORDER);
         layout();
         redraw();
+    }
+    // Dragged to a new size: remembered for next time, for this state of the window. WM_EXITSIZEMOVE arrives once
+    // when the drag ends, never while DDM is sizing the window itself and never when it is maximised, so what
+    // gets kept is only ever a size the person chose.
+    void rememberSize() {
+        if (!IsWindow(h) || IsIconic(h) || IsZoomed(h) || !IsWindowVisible(h)) return;
+        RECT wr{};
+        if (!GetWindowRect(h, &wr)) return;
+        const int cw = static_cast<int>(wr.right - wr.left), ch = static_cast<int>(wr.bottom - wr.top);
+        if (cw < 100 || ch < 100) return;
+        Settings& st = settings();
+        int& sw = details ? st.progressW : st.progressCompactW;
+        int& sh = details ? st.progressH : st.progressCompactH;
+        if (sw == cw && sh == ch) return;
+        sw = cw;
+        sh = ch;
+        saveSettings();
     }
 
     void showTab(int i) {
@@ -2059,6 +2087,7 @@ public:
                     return 0;
                 }
                 break;
+            case WM_EXITSIZEMOVE: rememberSize(); break;   // the person finished dragging it: keep that size
             case kTrayMsg:
                 switch (LOWORD(l)) {
                     case WM_LBUTTONDBLCLK: fromTray(); return 0;
@@ -2387,7 +2416,18 @@ std::vector<VideoFormat> offeredFormats(VideoInfo& vinfo, const LinkRequest& req
     }
     if (formats.empty() && !blob) {   // the extractor couldn't read the page, but the browser plays a plain file: take that
         VideoFormat o;
-        o.group = "Video"; o.label = "Original"; o.tag = ""; o.spec = "video + sound"; o.ext = extOf(fileNameFromUrl(req.direct)); if (o.ext.empty() || o.ext.size() > 4) o.ext = "mp4";
+        o.group = "Video"; o.label = "Original"; o.tag = ""; o.spec = "video + sound";
+        // What the browser was told this file is, if the add-on watched it go past: its type, and its size, so
+        // the quality reads "MP4 · 712 MB" rather than "PHP · size unknown" on a site that serves its videos
+        // from something like player.php.
+        std::string mime;
+        for (const auto& s : req.seen) {
+            if (s.url != req.direct) continue;
+            mime = s.mime;
+            if (s.size > 0) { o.size = s.size; o.exact = true; }
+            break;
+        }
+        o.ext = mediaExtFor(extOf(fileNameFromUrl(req.direct)), mime);
         o.direct = true; o.directUrl = req.direct; o.selector = "";
         formats.push_back(o);
     }

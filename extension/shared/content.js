@@ -425,10 +425,12 @@
   function request(v, prefetch) {
     const k = keyOf(v), now = Date.now(), hit = answers.get(k);
     if (hit && now - hit.at < 600000) return hit.promise;
-    // While an advert is playing it is the advert that is loaded into the player, so none of what the element
-    // itself says belongs to the video being asked about. Only the page's address is passed on; its own media,
-    // length and size are held back until the real video is there.
-    const ad = inAd(v);
+    // Only when reading ahead. Reading ahead is the one thing that happens while an advert is playing, and then
+    // it is the advert loaded into the player, so none of what the element says belongs to the video being asked
+    // about: only the page's address is passed on. A click is different. The button waits for the advert to
+    // finish, so by then the element holds the real video — and on sites DDM can't read, that address is the
+    // only thing there is to download. Holding it back there left the person with no qualities at all.
+    const ad = prefetch && inAd(v);
     const src = ad ? '' : fileSrc(v);
     const page = videoPage(v);
     const entry = { at: now, promise: null, done: null };

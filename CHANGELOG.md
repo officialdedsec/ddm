@@ -1,5 +1,37 @@
 # What's new in DDM
 
+## 4.5.2 — December 2026
+**Bilibili videos download again**
+- Asking for "everything from here to the end" is the ordinary way to begin a download, and almost every server answers it. Bilibili's video servers refuse it with a 403 and serve only a range that names where to stop. DDM asked the ordinary way, so every Bilibili video stopped at `Connecting…`, tried six fresh addresses, and gave up with "Access denied"
+- Bilibili is now asked eight megabytes at a time, and asked again for the next stretch. Measured against its own servers: a named stretch comes back with the video, an open-ended one comes back 403, every time
+- **Bilibili downloads can be paused and continued**, and still use every connection, because its servers serve a stretch from the middle just as happily as one from the start
+- This is the same fault Google Drive had in 4.4.4, on a different site. Nothing else changed: everywhere else still begins a download the ordinary way
+
+## 4.5.1 — December 2026
+**Sites that only offer one quality work again while the video is playing**
+- 4.4.8 began reading a video's qualities while an advert was still running, and held back what the player itself was loaded with so an advert could never be mistaken for the video. That holding back was applied to a click as well, not only to the reading ahead — and on a site DDM can't read, the player's own address is the only thing there is to offer. So those sites showed their quality before the video started and nothing once it was playing
+- A click now gets the player's address as it always did. The holding back stays where it belongs: on the reading ahead, which is the only thing that happens while an advert is running. The button still waits for the advert, so by the time anyone clicks, the player holds the real video
+
+**A refused download says so instead of sitting on "Connecting…"**
+- When a server turns a download away, DDM asks the page for a fresh address and tries again — up to six times. None of that was written down anywhere, so a download being refused over and over looked frozen, with nothing in the log to say what the server had actually answered
+- The log now records what came back: the site, the answer it gave, and how many fresh addresses have been tried. Only the first few in a row, so a long retry can't fill the log
+
+## 4.5.0 — December 2026
+**Fast downloads are shown in MB/s**
+- Past a thousand kilobytes a second the speed turns into megabytes: `1.5 MB/s` rather than `1,536.0 KB/s`. Below that it reads in kilobytes exactly as before
+- Everywhere the speed appears follows the same rule — the download window, the list, the tray panel and the tooltip
+
+**The download window opens at the size you left it**
+- Drag the window to the size you like and it opens that way from then on, for every download, and after DDM or the PC has been restarted
+- The two states are remembered separately: the window with the details showing and the same window without them are different shapes, and they are kept at whatever size you gave each. Collapsing the details no longer throws away the size you chose
+- Maximising isn't mistaken for a choice, and the window is never remembered smaller than it needs to be to show its buttons
+
+## 4.4.9 — December 2026
+**Videos from sites that serve them from a program's address**
+- Some sites hand their videos out from an address like `player.php` or `get_file.cgi`. DDM took the ending of that address at its word, so the only quality on offer read `Original · PHP · size unknown` — which told you nothing and saved the file with the wrong ending
+- DDM now believes an address's ending only when it is one a video or sound really comes in. Otherwise it uses what the browser was told the file is, and falls back to mp4. The same look-up gives the file's size when the browser was told that too, so the quality reads `Original · MP4 · 712 MB`
+- The file itself downloads exactly as before. This is about naming it correctly
+
 ## 4.4.8 — December 2026
 **The qualities are usually already there when you click**
 - DDM has always read a video's qualities ahead of the click, so the list opens at once. On YouTube it almost never got the chance: while an advert plays, the player is marked as showing an advert, and DDM waited for that to finish before reading anything. By the time the advert ended you were often already clicking — so you watched `Getting the video's qualities…` instead of the list

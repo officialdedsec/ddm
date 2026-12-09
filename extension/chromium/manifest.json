@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "DDM — DedSec Download Manager",
   "short_name": "DDM",
-  "version": "4.0.10",
+  "version": "4.0.11",
   "description": "Sends downloads and videos to DDM for Windows: 32 connections, resume, safety checks, a Download this video button.",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEArjTrHk8fANg5S/LXbM5G6doOPpKyqsCmkv6fBleMnGgZRm4FnqQv7YJ59kqI5wLBn3NtomWaNUQUAj4ns2BAA+go4P6yxw1l6eTJqDEc5TM87RdKcbsXmoVAuf+REYYN1UaXefL3cdmD4kv4HXiZXRPPzFKHeovObI1TiLOc4/C4X2+8Tmw44gBjdjYqY3DWJq7hS5cTT7P3N/xF6QxYjN74VKMtDaTFbKaM7kzQxV0bRrW6jkhGod8h7Gj91NiA/M6Hpoh+h0PVPWY9ZEcFRiOFsqTlyYm9vUVDgSKaaucnW5Ex6CNFNEYOI5qdPULalAKGsuw/lhIbpgibc54rdQIDAQAB",
   "minimum_chrome_version": "111",

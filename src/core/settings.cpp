@@ -51,7 +51,7 @@ void loadSettings() {
         auto S = [&](const char* k, std::string& v) { if (j[k].isString()) v = j[k].str(); };
         I("connections", s.connections); I("maxActive", s.maxActive); I("speedLimitKBps", s.speedLimitKBps); I("retries", s.retries);
         B("useAllAdapters", s.useAllAdapters); S("proxyMode", s.proxyMode); S("proxyAddress", s.proxyAddress); S("proxyHost", s.proxyHost); I("proxyPort", s.proxyPort);
-        S("theme", s.theme); S("language", s.language); B("showPrompt", s.showPrompt); B("showProgress", s.showProgress); B("showComplete", s.showComplete); B("detailsOpen", s.detailsOpen);
+        S("theme", s.theme); S("language", s.language); B("showPrompt", s.showPrompt); B("showProgress", s.showProgress); B("showComplete", s.showComplete); B("detailsOpen", s.detailsOpen); I("progressW", s.progressW); I("progressH", s.progressH); I("progressCompactW", s.progressCompactW); I("progressCompactH", s.progressCompactH);
         B("startWithWindows", s.startWithWindows); B("closeToTray", s.closeToTray); B("minimizeToTray", s.minimizeToTray);
         B("catchBrowser", s.catchBrowser); S("browserTypes", s.browserTypes); I("minCatchKB", s.minCatchKB);
         I("winX", s.winX); I("winY", s.winY); I("winW", s.winW); I("winH", s.winH); B("winMax", s.winMax); I("treeWidth", s.treeWidth); B("hideTree", s.hideTree); S("manualUA", s.manualUserAgent); I("manualUAPreset", s.manualUserAgentPreset);
@@ -85,7 +85,7 @@ void saveSettings() {
     Json j = Json::object();
     j["connections"] = s.connections; j["maxActive"] = s.maxActive; j["speedLimitKBps"] = s.speedLimitKBps; j["retries"] = s.retries;
     j["useAllAdapters"] = s.useAllAdapters; j["proxyMode"] = s.proxyMode; j["proxyAddress"] = s.proxyAddress; j["proxyHost"] = s.proxyHost; j["proxyPort"] = s.proxyPort;
-    j["theme"] = s.theme; j["language"] = s.language; j["showPrompt"] = s.showPrompt; j["showProgress"] = s.showProgress; j["showComplete"] = s.showComplete; j["detailsOpen"] = s.detailsOpen;
+    j["theme"] = s.theme; j["language"] = s.language; j["showPrompt"] = s.showPrompt; j["showProgress"] = s.showProgress; j["showComplete"] = s.showComplete; j["detailsOpen"] = s.detailsOpen; j["progressW"] = s.progressW; j["progressH"] = s.progressH; j["progressCompactW"] = s.progressCompactW; j["progressCompactH"] = s.progressCompactH;
     j["startWithWindows"] = s.startWithWindows; j["closeToTray"] = s.closeToTray; j["minimizeToTray"] = s.minimizeToTray;
     j["catchBrowser"] = s.catchBrowser; j["browserTypes"] = s.browserTypes; j["minCatchKB"] = s.minCatchKB;
     j["winX"] = s.winX; j["winY"] = s.winY; j["winW"] = s.winW; j["winH"] = s.winH; j["winMax"] = s.winMax; j["treeWidth"] = s.treeWidth; j["hideTree"] = s.hideTree; j["manualUA"] = s.manualUserAgent; j["manualUAPreset"] = s.manualUserAgentPreset;

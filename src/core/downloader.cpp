@@ -1,6 +1,7 @@
 #include "downloader.hpp"
 #include "speedmeter.hpp"
 #include "pagecheck.hpp"
+#include "boundedrange.hpp"
 #include "links.hpp"
 #include "settings.hpp"
 #include "../common/util.hpp"
@@ -601,6 +602,14 @@ void Download::finishConn(Conn* c, CURLcode rc) {
             adapters.erase(std::remove_if(adapters.begin(), adapters.end(), [&](const NetAdapter& a) { return a.ip == c->ip; }), adapters.end());
             permanent = false;
         }
+        // Why a connection came back empty-handed. Without this a download that keeps being refused looks frozen
+        // on "Connecting…" with nothing in the log to say what the server actually said. Only the first few in a
+        // row, so a long retry can't fill the log.
+        if (failuresInRow <= 3 || failuresInRow % 20 == 0)
+            logLine("download " + snap.id + ": " + urlHost(ctx.urlNow ? ctx.urlNow() : snap.url) + " answered " +
+                    (status > 0 ? std::to_string(status) : std::string("nothing")) +
+                    (rc ? std::string(" (") + curl_easy_strerror(static_cast<CURLcode>(rc)) + ")" : "") +
+                    (renewals > 0 ? ", " + std::to_string(renewals) + " fresh address(es) tried" : ""));
         bool anyProgress = doneBytes() > 0;
         if (permanent && !anyProgress) fatalError = friendlyError(rc, status);
         else if (permanent && status >= 400) {
@@ -641,6 +650,12 @@ DownloadResult Download::run() {
         // before in practice. Resuming works either way, which it never did until now.
         chunkCap = 8 * 1024 * 1024;
         maxConns = wantConns = 1;
+    } else if (wantsBoundedRange(urlSite(snap.pageUrl.empty() ? snap.url : snap.pageUrl), urlHost(snap.url))) {
+        // Bilibili answers a named stretch and refuses "bytes=0-" with a 403, which is why its videos stopped at
+        // "Connecting…". Measured against its own servers: 0-1048575 and 0-8388607 come back 206, a stretch from
+        // the middle comes back 206, "bytes=0-" comes back 403 every time. The middle working is why this keeps
+        // every connection it would otherwise have had, unlike Drive above.
+        chunkCap = 8 * 1024 * 1024;
     }
     total = snap.total;
     segs = snap.segments;

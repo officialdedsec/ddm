@@ -317,12 +317,15 @@ std::string groupThousands(int64_t n) {
 
 std::string formatKBps(double bps) {
     if (bps <= 0) return "";
-    double kb = bps / 1024.0;
-    if (kb >= 100000) return groupThousands(static_cast<int64_t>(kb + 0.5)) + " KB/s";
-    int64_t whole = static_cast<int64_t>(kb);
-    int tenth = static_cast<int>((kb - static_cast<double>(whole)) * 10 + 0.5);
+    // Past a thousand kilobytes a second the number stops being readable at a glance, so it turns into megabytes:
+    // "1.4 MB/s" rather than "1,432.7 KB/s". Exactly a thousand reads as "1.0 MB/s".
+    double v = bps / 1024.0;
+    const char* unit = " KB/s";
+    if (v >= 1000) { v /= 1024.0; unit = " MB/s"; }
+    int64_t whole = static_cast<int64_t>(v);
+    int tenth = static_cast<int>((v - static_cast<double>(whole)) * 10 + 0.5);
     if (tenth >= 10) { whole++; tenth = 0; }
-    return groupThousands(whole) + "." + std::to_string(tenth) + " KB/s";
+    return groupThousands(whole) + "." + std::to_string(tenth) + unit;
 }
 
 std::string formatDuration(int64_t s) {

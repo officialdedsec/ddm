@@ -328,7 +328,7 @@ long performOn(CURL* c, const RequestInfo& r, const std::string* data, const std
     curl_easy_setopt(c, CURLOPT_HEADERDATA, &sink);
     CURLcode rc = curl_easy_perform(c);
     long status = 0;
-    if (rc == CURLE_OK) curl_easy_getinfo(c, CURLINFO_RESPONSE_CODE, &status);
+    if (rc == CURLE_OK || rc == CURLE_WRITE_ERROR) curl_easy_getinfo(c, CURLINFO_RESPONSE_CODE, &status);
     char* eff = nullptr;
     if (info && curl_easy_getinfo(c, CURLINFO_EFFECTIVE_URL, &eff) == CURLE_OK && eff) info->finalUrl = eff;
     curl_easy_setopt(c, CURLOPT_HTTPHEADER, nullptr);

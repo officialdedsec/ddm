@@ -23,8 +23,8 @@ void torrentShutdown();                              // after the downloads stop
 void restartSeeding();                               // DDM started: share again what was sharing when it closed
 void torrentSettingsChanged();                       // Options → Torrents changed
 std::string torrentMagnet(const std::string& taskId);   // its magnet link ("" if it can't be made)
-void torrentDeleteFiles(const Task& t, bool data, bool torrentFile);   // after it left the list: its data and/or .torrent to the Recycle Bin
-void torrentDeleteData(const std::string& taskId);     // only what was downloaded goes; it stays in the list, paused at 0%
+void torrentDeleteFiles(const Task& t, bool data, bool torrentFile, bool permanent = false);   // after it left the list: its data and/or .torrent to the Recycle Bin (or for good)
+void torrentDeleteData(const std::string& taskId, bool permanent = false);   // only what was downloaded goes; it stays in the list, paused at 0%
 
 namespace bt {
 

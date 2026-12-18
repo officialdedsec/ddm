@@ -1076,18 +1076,9 @@ bool createTorrent(const CreateRequest& r, std::function<bool(int, int)> progres
 } // namespace bt
 
 namespace {
-void toRecycleBin(const std::string& p) {
+void toRecycleBin(const std::string& p, bool permanent = false) {
     if (p.empty() || (!fileExists(p) && !dirExists(p))) return;
-    HRESULT co = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE);
-    std::wstring from = W(p);
-    from.push_back(L'\0');
-    SHFILEOPSTRUCTW op{};
-    op.wFunc = FO_DELETE;
-    op.pFrom = from.c_str();
-    op.fFlags = FOF_ALLOWUNDO | FOF_NOCONFIRMATION | FOF_SILENT | FOF_NOERRORUI;
-    int r = SHFileOperationW(&op);
-    if (r != 0 || op.fAnyOperationsAborted) logLine("recycle " + p + ": failed (" + std::to_string(r) + ")");
-    if (SUCCEEDED(co)) CoUninitialize();
+    trashOrDelete(p, permanent);
 }
 } // namespace
 
@@ -1115,25 +1106,25 @@ std::string torrentMagnet(const std::string& id) {
     return "";
 }
 
-void torrentDeleteFiles(const Task& t, bool data, bool torrentFile) {
-    if (data && !t.fileName.empty() && !t.dir.empty()) toRecycleBin(t.path());   // what arrived (a file or a folder), to the Recycle Bin
+void torrentDeleteFiles(const Task& t, bool data, bool torrentFile, bool permanent) {
+    if (data && !t.fileName.empty() && !t.dir.empty()) toRecycleBin(t.path(), permanent);   // what arrived (a file or a folder)
     if (torrentFile) {
         DeleteFileW(W(sourcePath(t.id)).c_str());
         DeleteFileW(W(resumePath(t.id)).c_str());
         DeleteFileW(W(optionsPath(t.id)).c_str());
-        if (isTorrentFile(t.url) && fileExists(t.url)) toRecycleBin(t.url);   // the .torrent you opened
+        if (isTorrentFile(t.url) && fileExists(t.url)) toRecycleBin(t.url, permanent);   // the .torrent you opened
     }
 }
 
-void torrentDeleteData(const std::string& id) {
-    std::thread([id] {
+void torrentDeleteData(const std::string& id, bool permanent) {
+    std::thread([id, permanent] {
         Engine::get().pause(id);
         for (int i = 0; i < 300; i++) { Task t; if (!Engine::get().find(id, t) || t.state != State::Running) break; Sleep(50); }
         stopSeeding(id);
         removeFromSession(id);
         Task t;
         if (!Engine::get().find(id, t)) return;
-        if (!t.fileName.empty() && !t.dir.empty()) toRecycleBin(t.path());
+        if (!t.fileName.empty() && !t.dir.empty()) toRecycleBin(t.path(), permanent);
         DeleteFileW(W(resumePath(id)).c_str());   // its progress goes too: it starts again from 0% when you start it
         Engine::get().edit(id, [](Task& x) {
             x.state = State::Paused; x.pausedByUser = true; x.done = 0; x.segments.clear(); x.finished = 0; x.activeMs = 0; x.error.clear(); x.status = "Paused";

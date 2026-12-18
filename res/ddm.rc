@@ -2,6 +2,10 @@
 1 ICON "ddm.ico"
 1 RT_MANIFEST "ddm.manifest"
 CACERT RCDATA "cacert.crt"
+// Tools -> Remove image background needs its network here, not only in res/core.rc: core.rc is linked into
+// the test programs, and DDM.exe is built from this file alone. Without this line FindResourceW("DDMBGNET")
+// finds nothing and the tool reports that the remover is missing from this copy of DDM.
+DDMBGNET RCDATA "u2netp.ddmn"
 VS_VERSION_INFO VERSIONINFO
 FILEVERSION 4,0,0,0
 PRODUCTVERSION 4,0,0,0

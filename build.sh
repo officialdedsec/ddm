@@ -49,7 +49,11 @@ case "$1" in
      # the built-in help: its text and pictures
      { echo 'DDMHELP RCDATA "help.txt"'; for f in res/help/*.png; do n=$(basename "$f" .png | tr a-z A-Z); echo "HLP_$n RCDATA \"help/$(basename "$f")\""; done
        for f in res/lang/*.txt; do [ -f "$f" ] || continue; n=$(basename "$f" .txt | tr a-z- A-Z_); echo "LANG_$n RCDATA \"lang/$(basename "$f")\""; done
-       for f in res/flags/*.png; do [ -f "$f" ] || continue; n=$(basename "$f" .png | tr a-z- A-Z_); echo "FLAG_$n RCDATA \"flags/$(basename "$f")\""; done; } > res/helpres.rc
+       for f in res/flags/*.png; do [ -f "$f" ] || continue; n=$(basename "$f" .png | tr a-z- A-Z_); echo "FLAG_$n RCDATA \"flags/$(basename "$f")\""; done
+       # the country flags shown beside a download's server (res/cflags, drawn by tools/make_country_flags.py)
+       for f in res/cflags/*.png; do [ -f "$f" ] || continue; n=$(basename "$f" .png | tr a-z- A-Z_); echo "CFLAG_$n RCDATA \"cflags/$(basename "$f")\""; done
+       # which country an address is in, worked out on this PC (tools/make_geoip.py)
+       [ -f res/geoip.bin ] && echo 'GEOIPDB RCDATA "geoip.bin"'; } > res/helpres.rc
      i686-w64-mingw32-windres -I res res/ddm.rc -O coff -o obj/ddm_res.o
      $CXX $CORE $UI obj/ddm_res.o -o $OUT/DDM.exe $LDFLAGS $LIBS -mwindows -municode
      $CXX $CFLAGS src/host/main.cpp obj/src_common_json.o obj/src_common_util.o obj/src_core_ipc.o -o $OUT/ddmhost.exe $LDFLAGS -lshell32 -lole32 -luuid -ladvapi32 -mconsole -municode

@@ -1,5 +1,55 @@
 # What's new in DDM
 
+## 4.5.6 — December 2026
+**`Play while downloading` now actually appears on a stream**
+- It was added in 4.5.4 and never showed up, because it looked for the pieces in the wrong place. `fetch()`
+  writes them to `<name>.stream0.<ext>.pieces` where the extension is the stream's own — `.ts` for almost
+  every HLS — while the menu looked under the extension of the finished video, `.mp4`. Two different folders,
+  so it found nothing and quietly offered nothing
+- The pieces folder that is actually on disk is now found by looking, whatever container the stream uses
+  (`.ts`, `.m4s`, `.mp4`, `.aac`), in the parts folder or beside the video
+- The type sent to the player comes from the same place, so a `.ts` stream is announced as `video/mp2t`
+  rather than as the MP4 it will eventually become
+- Checking whether anything can be played stops at the first piece instead of counting them all, so a
+  right-click on a long film doesn't stat two thousand files
+
+## 4.5.5 — December 2026
+**A pasted stream link now downloads the stream, not the playlist**
+- Pasting an `.m3u8` or `.mpd` link into `Add new download` saved what the link literally is: a text file of a few hundred bytes, finished in an instant. DDM only treated a pasted link as a video when the site it came from was one it recognised, and a stream's own playlist comes from a CDN that no list could name
+- Now a link whose path ends in `.m3u8`, `.m3u` or `.mpd` is read as a stream and downloaded as one. The query is ignored, so the access tokens these links carry make no difference
+- This is how the Cat-Catch extension and similar tools hand a stream to a download manager, and how anyone who finds a stream by hand passes it on. It is also the only way to try `Play while downloading` on a stream without going through a site
+
+**Help**
+- The `Play while downloading` topic now covers streams, what cannot be done while one is still arriving, and which players open a `.ts` address
+
+## 4.5.4 — December 2026
+**Remove image background now works at all**
+- It never did. The network it needs was in the repository and named in `res/core.rc`, but `core.rc` is linked only into the test programs — `DDM.exe` is built from `res/ddm.rc`, which never mentioned it. So `FindResourceW("DDMBGNET")` found nothing and the tool said the remover was missing from this copy of DDM and to reinstall, which could never have helped. The tests passed the whole time because the test program *did* have the network
+- Fixed by naming it in `res/ddm.rc` beside the certificate bundle, which is there for the same reason. Verified by reading DDM.exe's own resource directory: `DDMBGNET`, 4,511,963 bytes, byte-identical to `res/u2netp.ddmn`, header reading exactly as `bgremove.cpp` reads it. DDM.exe grows by 4.5 MB, which is what the feature costs
+- A `.gitattributes` now marks every binary in the repository as binary, so a clone on Windows with `core.autocrlf` on can't quietly rewrite the network, the country table, the flags or the certificates
+
+**Play while downloading now works for streams (HLS and DASH)**
+- Asked for by a user who downloads anime over a 300 KB/s line and would rather start watching than wait. Until now a stream could only be played once finished
+- A stream arrives in pieces and DDM joins them with nothing added, so the pieces already on disk, read from the start with no gap, are byte for byte the beginning of the finished video. DDM sends them to the player one after another and keeps sending as more arrive
+- Pieces don't arrive in order, so what plays is the unbroken run from the first one: a piece still missing in the middle holds playback there instead of being skipped
+- No seeking while a stream is still arriving, and no promised length — the finished size isn't known, and a length DDM couldn't deliver would cut the player off mid-video. It is sent the way live streams are sent, which is why it can keep growing
+- Playing ends when the download does, because DDM then makes the final MP4; open that file to watch it through
+- Checked against a real 30-second HLS stream: a player connected when a single piece was on disk and received all fifteen — the full duration, both streams, decoding end to end, byte-identical to the finished join. Also checked with a gap filling in late, with the player walking away early, and with the download finishing under it
+
+## 4.5.3 — December 2026
+**Deleting a download asks where the file should go**
+- Removing a download together with its file always sent the file to the Recycle Bin. A user asked for the choice, so DDM now asks: **Move it to the Recycle Bin**, or **Delete it permanently, right now**. The question appears in the middle of the window it belongs to, not in a corner of the screen
+- Whichever you pick becomes the one selected next time. Tick **Remember my choice and stop asking** and DDM stops asking and just does it — Options → General has both settings if you change your mind
+- It covers every way a downloaded file is deleted: ordinary downloads, MEGA, torrents (data and the .torrent file), "Delete only the data", and the data a Restart throws away. Restarting doesn't ask a second time; it follows the choice you last made
+- A permanent delete that the shell refuses (a read-only file, a file the Recycle Bin won't take) is then removed directly, so "permanently" means permanently
+
+**The download window shows which country the server is in**
+- The progress window has a new **Server** row, under Resume capability: the flag, the country, and the host the data is arriving from. It updates as the download moves between addresses
+- The country is worked out **on your PC**, from a table inside DDM.exe. No address you connect to and nothing you download is sent anywhere to be looked up, and it works with no connection at all. The table is the public-domain `server-country` data set (Open Data Commons PDDL 1.0), built for locating servers rather than people
+- IPv4 is exact. IPv6 is read to a /64, which answers all but about 2% of its ranges
+- Flags are drawn by DDM, not fetched, so nothing third-party ships in the repository. 81 countries have one. A country whose flag is a coat of arms, an emblem, an animal, a map or writing shows a globe instead of a wrong flag drawn out of rectangles
+- It costs 550 KB in the installer and about 2 MB of memory, and only once a download window is actually opened
+
 ## 4.5.2 — December 2026
 **Bilibili videos download again**
 - Asking for "everything from here to the end" is the ordinary way to begin a download, and almost every server answers it. Bilibili's video servers refuse it with a 403 and serve only a range that names where to stop. DDM asked the ordinary way, so every Bilibili video stopped at `Connecting…`, tried six fresh addresses, and gave up with "Access denied"

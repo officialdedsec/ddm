@@ -2,6 +2,8 @@
 #include "crypto.hpp"
 #include "downloader.hpp"
 #include "engine.hpp"
+#include "media.hpp"
+#include "streams.hpp"
 #include "webserver.hpp"
 #include "../common/util.hpp"
 #include <windows.h>
@@ -36,6 +38,39 @@ int64_t readyFrom(const Task& t, int64_t at) {
     return best;
 }
 
+// Playing a stream while it downloads.
+//
+// The pieces on disk from the start, with no gap, are exactly the beginning of the finished video, so they
+// are sent one after another as one body. Two things follow from the download still being in flight:
+//
+//   - No Content-Length, and the body ends when the connection closes. The finished size is not known (for a
+//     live recording it never will be), and promising a length DDM cannot deliver would cut the player off
+//     mid-video. This is the framing live streams use, and players read it as one continuous video that
+//     keeps going as pieces land - which is the whole point.
+//   - No seeking. There is no index over a video that is still arriving, so Accept-Ranges says none and a
+//     Range request is answered from the beginning rather than refused.
+//
+// When the download finishes, fetch() joins the pieces and ffmpeg remuxes them into the final MP4, so the
+// pieces go away and the finished file is not byte-identical to what was being sent. The body therefore ends
+// there; the finished video is then played from the file itself.
+void streamOut(const std::string& id, const std::string& spath, const Task& t, const web::Request& rq, web::Response& rs) {
+    if (streams::readyPrefix(spath, 1).pieces <= 0) { rs.status = 503; rs.body = "nothing to play yet"; return; }
+    // The pieces are the stream's own container (.ts for most HLS), not whatever the finished video will be
+    // called, so the type is read from the path fetch() is writing to.
+    std::string type = mimeOf(lower(extOf(spath)));
+    if (type.empty()) type = "video/mp2t";   // what a muxed HLS piece almost always is
+    bool head = rq.method == "HEAD";
+    rs.stream = [id, spath, type, head](std::function<bool(const char*, size_t)> send) {
+        std::string h = "HTTP/1.1 200 OK\r\nContent-Type: " + type +
+                        "\r\nAccept-Ranges: none\r\nConnection: close\r\nCache-Control: no-store\r\n\r\n";
+        if (!send(h.data(), h.size()) || head) return;
+        streams::streamTo(spath, [id] {
+            Task now;
+            return Engine::get().find(id, now) && (now.state == State::Running || now.state == State::Queued);
+        }, send);
+    };
+}
+
 void handle(const web::Request& rq, web::Response& rs) {
     // /play/<key>/<task id>/<name>
     auto parts = split(rq.path, '/');
@@ -43,6 +78,10 @@ void handle(const web::Request& rq, web::Response& rs) {
     std::string id = parts[3];
     Task t;
     if (!Engine::get().find(id, t) || !canPlay(t)) { rs.status = 404; rs.body = "not found"; return; }
+    // A stream that is still downloading is served from its pieces, which needs none of the single-file
+    // machinery below: see streamOut().
+    std::string spath = t.state == State::Complete ? std::string() : streamPreviewFile(t);
+    if (!spath.empty()) { streamOut(id, spath, t, rq, rs); return; }
     int64_t total = t.total;
     if (total <= 0) { rs.status = 503; rs.body = "size not known yet"; return; }
     int64_t a = 0, b = total - 1;
@@ -104,6 +143,13 @@ void handle(const web::Request& rq, web::Response& rs) {
 bool canPlay(const Task& t) {
     if (mimeOf(lower(extOf(t.fileName))).empty()) return false;
     if (t.state == State::Complete) return fileExists(t.path());
+    // A stream (HLS / DASH). Its pieces are joined with nothing added, so the run of them already on disk is
+    // byte for byte the start of the finished video and a player can read it as it stands. This also covers a
+    // live recording, whose finished size is never known, so it is settled before the size test below.
+    {
+        std::string sp = streamPreviewFile(t);
+        if (!sp.empty()) return streams::readyPrefix(sp, 1).pieces > 0;   // is there anything at all
+    }
     if (t.total <= 0) return false;
     if (t.kind == "http") return true;
     // a video kept as one file while it downloads (not picture + sound joined at the end, not a stream)

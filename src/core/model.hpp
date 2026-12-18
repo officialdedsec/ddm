@@ -49,6 +49,7 @@ struct Task {
     std::vector<std::string> partState; // progress of each stream (saved, so a pause continues)                // the video as one plain file (DDM's own engine); falls back to the extractor
     int64_t total = -1, done = 0;
     bool resumable = false;
+    std::string serverIp;                // the address the data last came from (the progress window names its country)
     State state = State::Paused;
     std::string error;
     std::vector<Segment> segments;

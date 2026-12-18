@@ -930,7 +930,7 @@ void MainWindow::contextMenu(POINT pt) {
     v.push_back(MenuItem::sep());
     v.push_back({"Copy address", "", CmdCopyUrl});
     v.push_back({"Remove from download list", "Del", CmdDelete});
-    v.push_back({done ? "Remove with file (to the Recycle Bin)" : "Remove and delete what arrived", "Shift+Del", CmdDeleteWithFile});
+    v.push_back({done ? "Remove with file…" : "Remove and delete what arrived", "Shift+Del", CmdDeleteWithFile});
     bool allTorrents = true;
     for (auto& i : sel) { Task x; if (!Engine::get().find(i, x) || x.kind != "torrent") allTorrents = false; }
     if (allTorrents) {   // like a torrent program: what goes with it
@@ -974,25 +974,33 @@ void MainWindow::deleteSelected(bool withFile) {
     if (sel.empty()) return;
     Task one;
     std::string what = sel.size() == 1 && Engine::get().find(sel[0], one) ? "\"" + one.fileName + "\"" : std::to_string(sel.size()) + " downloads";
-    int r = askBox(h, withFile ? "Remove and delete" : "Remove", "Remove " + what + " from the download list?" +
-                   std::string(withFile ? "\n\nThe downloaded " + std::string(sel.size() == 1 ? "file goes" : "files go") + " to the Recycle Bin (you can restore " + (sel.size() == 1 ? "it" : "them") + " from there)." :
-                                          "\n\nFinished files stay on your disk; unfinished parts are cleaned up."),
-                   {withFile ? "Remove and delete" : "Remove", "Cancel"}, 0);
+    if (withFile) {   // you choose each time where the downloaded file goes (until you say "stop asking")
+        int c = deleteChoiceBox(h, "Remove and delete", "Remove " + what + " from the download list, and what " +
+                                std::string(sel.size() == 1 ? "was downloaded" : "was downloaded with them") + " from your disk?",
+                                "Remove and delete");
+        if (c < 0) return;
+        removeWithUndo(sel, true, 0, what, c == 1);
+        return;
+    }
+    int r = askBox(h, "Remove", "Remove " + what + " from the download list?"
+                   "\n\nFinished files stay on your disk; unfinished parts are cleaned up.",
+                   {"Remove", "Cancel"}, 0);
     if (r != 0) return;
-    removeWithUndo(sel, withFile, 0, what);
+    removeWithUndo(sel, false, 0, what);
 }
 
 // ---------------------------------------------------------------- removal with Undo
-void MainWindow::removeWithUndo(const std::vector<std::string>& ids, bool withFile, int torrentMode, const std::string& what) {
+void MainWindow::removeWithUndo(const std::vector<std::string>& ids, bool withFile, int torrentMode, const std::string& what, bool permanent) {
     if (ids.empty()) return;
-    commitPendingDelete();      // an earlier removal still waiting: it goes now
+    commitPendingDelete();      // an earlier removal still waiting: it goes now, the way it was asked for
     UpdateWindow(h);            // the question box is gone from the picture before the rows turn to dust
     list.dustRemove(ids);
-    pending.ids = ids; pending.withFile = withFile; pending.torrentMode = torrentMode;
+    pending.ids = ids; pending.withFile = withFile; pending.torrentMode = torrentMode; pending.permanent = permanent;
     pendingIds.clear();
     pendingIds.insert(ids.begin(), ids.end());
     std::string n = ids.size() == 1 ? what : std::to_string(ids.size()) + " downloads";
-    toastText = "Removed " + n + (torrentMode == 2 || withFile ? " and " + std::string(ids.size() == 1 ? "its" : "their") + " files" : torrentMode == 1 ? " and the .torrent file" : "");
+    toastText = "Removed " + n + (torrentMode == 2 || withFile ? " and " + std::string(ids.size() == 1 ? "its" : "their") + " files" +
+                                     std::string(permanent ? " for good" : " (in the Recycle Bin)") : torrentMode == 1 ? " and the .torrent file" : "");
     refresh();
     showToast();
 }
@@ -1008,13 +1016,14 @@ void MainWindow::commitPendingDelete() {
         Task t;
         bool have = Engine::get().find(id, t);
         bool tor = have && t.kind == "torrent" && p.torrentMode > 0;
-        Engine::get().remove(id, tor ? false : p.withFile);
-        if (tor) {   // after the torrent let go of its files: its data and/or .torrent to the Recycle Bin
+        Engine::get().remove(id, tor ? false : p.withFile, p.permanent);
+        if (tor) {   // after the torrent let go of its files: its data and/or .torrent, the way you chose
             int mode = p.torrentMode;
-            std::thread([t, mode] {
+            bool perm = p.permanent;
+            std::thread([t, mode, perm] {
                 for (int i = 0; i < 12; i++) {
                     Sleep(i == 0 ? 1500 : 1000);
-                    torrentDeleteFiles(t, mode == 2, true);
+                    torrentDeleteFiles(t, mode == 2, true, perm);
                     if (mode != 2 || (!fileExists(t.path()) && !dirExists(t.path()))) break;
                 }
             }).detach();
@@ -1265,7 +1274,8 @@ void MainWindow::command(UINT id) {
         case CmdBrowser: showOptionsWindow(h, 5); break;
         case CmdForceStart: for (auto& i : sel) e.forceStart(i); break;
         case CmdRestart:
-            if (askBox(h, "Restart", "The downloaded data goes to the Recycle Bin and the download starts again from 0%.", {"Restart", "Cancel"}, 1) == 0)
+            if (askBox(h, "Restart", std::string("The downloaded data ") + (settings().deletePermanent ? "is deleted" : "goes to the Recycle Bin") +
+                       " and the download starts again from 0%.", {"Restart", "Cancel"}, 1) == 0)
                 for (auto& i : sel) { std::string id = i; std::thread([id] { Engine::get().restart(id); }).detach(); }
             break;
         case CmdQueueRemove: for (auto& i : sel) e.removeFromQueue(i); break;
@@ -1314,15 +1324,21 @@ void MainWindow::command(UINT id) {
             Task one;
             std::string what = sel.size() == 1 && e.find(sel[0], one) ? "\"" + one.fileName + "\"" : std::to_string(sel.size()) + " torrents";
             bool all = id == CmdDelTorrentAll;
-            if (askBox(h, all ? "Delete torrent + data" : "Delete the .torrent file", "Remove " + what + " from the list and send " +
-                       (all ? std::string("its downloaded files and its .torrent file") : std::string("its .torrent file")) + " to the Recycle Bin?", {"Delete", "Cancel"}, 1) != 0) break;
-            removeWithUndo(sel, false, all ? 2 : 1, what);
+            int c = deleteChoiceBox(h, all ? "Delete torrent + data" : "Delete the .torrent file",
+                                    "Remove " + what + " from the list and delete " +
+                                    (all ? std::string("its downloaded files and its .torrent file") : std::string("its .torrent file")) + "?",
+                                    "Delete");
+            if (c < 0) break;
+            removeWithUndo(sel, false, all ? 2 : 1, what, c == 1);
             break;
         }
         case CmdDelTorrentData: {
             if (sel.empty()) break;
-            if (askBox(h, "Delete only the data", "The downloaded files go to the Recycle Bin. The torrent stays in the list, paused at 0%: start it to download again.", {"Delete data", "Cancel"}, 1) != 0) break;
-            for (auto& i : sel) torrentDeleteData(i);
+            int c = deleteChoiceBox(h, "Delete only the data",
+                                    "The downloaded files go. The torrent stays in the list, paused at 0%: start it to download again.",
+                                    "Delete data");
+            if (c < 0) break;
+            for (auto& i : sel) torrentDeleteData(i, c == 1);
             break;
         }
         case CmdToggleTree: toggleTree(); break;

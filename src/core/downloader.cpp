@@ -547,9 +547,18 @@ int64_t Download::doneBytes() const {
 
 void Download::sync(const char* status) {
     int active = 0;
-    for (auto& c : conns) if (c && c->h) active++;
+    std::string peer;      // the address the bytes are arriving from, for the progress window's Server row
+    for (auto& c : conns)
+        if (c && c->h) {
+            active++;
+            if (peer.empty()) {
+                char* p = nullptr;
+                if (curl_easy_getinfo(c->h, CURLINFO_PRIMARY_IP, &p) == CURLE_OK && p && *p) peer = p;
+            }
+        }
     std::lock_guard<std::mutex> g(*ctx.mu);
     Task& t = *ctx.task;
+    if (!peer.empty()) t.serverIp = peer;
     t.segments = segs;
     t.done = doneBytes();
     if (total >= 0) t.total = total;

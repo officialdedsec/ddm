@@ -697,6 +697,75 @@ DownloadResult fetch(const RequestInfo& base, const Plan& plan0, const std::stri
     return DownloadResult::Done;
 }
 
+Ready readyPrefix(const std::string& outFile, int limit) {
+    Ready out;
+    std::string dir = outFile + ".pieces";
+    if (!dirExists(dir)) return out;        // nothing started yet, or it is all joined and cleaned up
+    // The same names fetch() writes, so this reads what that wrote and makes no second rule about naming.
+    std::string initPath = joinPath(dir, "init.part");
+    int64_t initSize = fileSize(initPath);
+    if (initSize > 0) {
+        out.files.push_back(initPath);
+        out.sizes.push_back(initSize);
+        out.bytes += initSize;
+    }
+    // writeFileAtomic renames a finished piece into place, so a piece here is never half written: a size
+    // above zero means the whole piece is readable.
+    for (size_t i = 0;; i++) {
+        char b[32];
+        snprintf(b, sizeof b, "%07u.part", static_cast<unsigned>(i));
+        std::string p = joinPath(dir, b);
+        int64_t s = fileSize(p);
+        if (s <= 0) break;                 // the first gap ends what can be played
+        out.files.push_back(p);
+        out.sizes.push_back(s);
+        out.bytes += s;
+        out.pieces++;
+        if (limit > 0 && out.pieces >= limit) break;
+    }
+    return out;
+}
+
+void streamTo(const std::string& outFile, std::function<bool()> keepGoing,
+              std::function<bool(const char*, size_t)> send) {
+    std::vector<char> buf(256 * 1024);
+    size_t at = 0;          // which piece of the run is being sent
+    int64_t within = 0;     // how far into that piece
+    int64_t idle = 0;
+    for (;;) {
+        Ready r = readyPrefix(outFile);
+        if (at >= r.files.size()) {                  // caught up with what has arrived
+            if (!keepGoing || !keepGoing()) return;  // paused, finished or failed: nothing more is coming
+            if (idle > 120000) return;               // two minutes without a new piece: let the player go
+            Sleep(200);
+            idle += 200;
+            continue;
+        }
+        idle = 0;
+        // Opened and closed one piece at a time: a piece is a few seconds of video, and holding none of them
+        // open keeps this out of the way of the join that happens the moment the download finishes.
+        HANDLE f = CreateFileW(W(r.files[at]).c_str(), GENERIC_READ,
+                               FILE_SHARE_READ | FILE_SHARE_WRITE | FILE_SHARE_DELETE, nullptr,
+                               OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, nullptr);
+        if (f == INVALID_HANDLE_VALUE) { Sleep(200); continue; }
+        bool broken = false;
+        for (;;) {
+            LARGE_INTEGER li;
+            li.QuadPart = within;
+            DWORD got = 0;
+            if (!SetFilePointerEx(f, li, nullptr, FILE_BEGIN) ||
+                !ReadFile(f, buf.data(), static_cast<DWORD>(buf.size()), &got, nullptr)) { broken = true; break; }
+            if (got == 0) break;                     // the end of this piece: on to the next
+            if (!send(buf.data(), got)) { broken = true; break; }
+            within += got;
+        }
+        CloseHandle(f);
+        if (broken) return;                          // the player went away, or the piece did
+        at++;
+        within = 0;
+    }
+}
+
 bool hlsText(const RequestInfo& r, const std::string& playlistUrl, std::string& out, std::string& error) {
     Plan plan;
     if (!hlsPlan(r, playlistUrl, plan, error)) {

@@ -123,7 +123,7 @@ private:
     void deleteSelected(bool withFile);
     void updateToolbar();
     // removal with Undo: the downloads leave the list at once, and really go 3 seconds later unless Undo is clicked
-    struct PendingDelete { std::vector<std::string> ids; bool withFile = false; int torrentMode = 0; };   // torrentMode: 1 .torrent file, 2 .torrent + data
+    struct PendingDelete { std::vector<std::string> ids; bool withFile = false; int torrentMode = 0; bool permanent = false; };   // torrentMode: 1 .torrent file, 2 .torrent + data
     PendingDelete pending;
     std::set<std::string> pendingIds;
     HWND toast = nullptr;
@@ -131,7 +131,7 @@ private:
     bool toastHover = false;
     std::string toastText;
     RECT toastUndo{};
-    void removeWithUndo(const std::vector<std::string>& ids, bool withFile, int torrentMode, const std::string& what);
+    void removeWithUndo(const std::vector<std::string>& ids, bool withFile, int torrentMode, const std::string& what, bool permanent = false);
     void undoDelete();
     void showToast();
     void placeToast(double slide);

@@ -28,6 +28,7 @@ bool dirExists(const std::string& path);
 bool makeDirs(const std::string& path);
 std::vector<std::string> listDir(const std::string& dir);   // file and folder names (no . and ..)
 void removeTree(const std::string& dir);                  // a folder with everything in it (permanently)
+bool trashOrDelete(const std::string& path, bool permanent);   // a file or folder to the Recycle Bin, or gone for good
 int64_t fileSize(const std::string& path);
 std::string joinPath(const std::string& a, const std::string& b);
 std::string dirName(const std::string& path);

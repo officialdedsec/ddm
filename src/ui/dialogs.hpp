@@ -28,6 +28,10 @@ protected:
 };
 
 int askBox(HWND owner, const std::string& title, const std::string& text, const std::vector<std::string>& buttons, int defaultButton);
+// Deleting a downloaded file: the Recycle Bin or for good, in the middle of the window it belongs to.
+// Returns 0 (Recycle Bin), 1 (for good) or -1 (Cancel). Answers from the remembered choice, without asking,
+// once you ticked "Remember my choice".
+int deleteChoiceBox(HWND owner, const std::string& title, const std::string& text, const std::string& deleteLabel);
 bool inputBox(HWND owner, const std::string& title, const std::string& label, std::string& value);
 
 // Licence

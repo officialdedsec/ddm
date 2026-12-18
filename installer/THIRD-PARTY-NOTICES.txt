@@ -1054,3 +1054,15 @@ The background remover uses the "u2netp" weights of U²-Net (https://github.com/
 Zichen Zhang, Chenyang Huang, Masood Dehghan, Osmar R. Zaiane and Martin Jagersand, licensed under the Apache License,
 Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0). The weights were converted into DDM's own file format
 without other changes; DDM's code runs them.
+
+
+================================================================
+Server country table (the Server row in the download window)
+================================================================
+
+The table that tells DDM which country an address belongs to is the "server-country" data set from
+ip-location-db (https://github.com/sapics/ip-location-db), dedicated to the public domain under the Open Data
+Commons Public Domain Dedication and Licence (PDDL) 1.0 (https://opendatacommons.org/licenses/pddl/1-0/), which
+asks for no attribution. Country names come from the ISO 3166-1 list. DDM packs the data into its own format
+(tools/make_geoip.py) without changing what it says, and looks addresses up on your own PC: nothing about what
+you download leaves it.

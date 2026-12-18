@@ -1,0 +1,28 @@
+# Keep Git's hands off the files that are not text.
+#
+# Without this, a clone on Windows with core.autocrlf=true can rewrite line endings inside a binary that Git
+# guessed wrong about, and the damage is silent: the file is there, the right size give or take, and the
+# program that reads it fails with something that sounds unrelated. The network for Remove image background,
+# the country table, the drawn flags and the certificate bundle all have to arrive byte for byte.
+* text=auto
+
+*.ddmn binary
+*.bin binary
+*.png binary
+*.ico binary
+*.jpg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.crt binary
+*.pem binary
+*.sig binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+
+# Shell scripts and the NSIS installer script must keep Unix endings wherever they are checked out.
+*.sh text eol=lf
+*.nsi text eol=crlf

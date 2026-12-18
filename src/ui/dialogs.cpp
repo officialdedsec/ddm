@@ -10,6 +10,7 @@
 #include "../core/xray.hpp"
 #include "../core/crypto.hpp"
 #include "../core/links.hpp"
+#include "../core/geoip.hpp"
 #include "../core/mediaext.hpp"
 #include "../core/media.hpp"
 #include "../core/mega.hpp"
@@ -136,6 +137,31 @@ public:
     }
 };
 
+// Delete: the Recycle Bin or for good, with the choice remembered when you ask it to be.
+class DeleteBox : public Dialog {
+public:
+    Label msg;
+    CheckBox optBin, optGone, remember;
+    Button del, cancel;
+    bool permanent = false;
+    int msgH = 0;
+    void layout() override {
+        RECT r = client();
+        int x = S(20), w = r.right - S(40);
+        int y = S(18);
+        msg.move(x, y, w, msgH);
+        y += msgH + S(14);
+        optBin.move(x, y, w, S(22));
+        y += S(28);
+        optGone.move(x, y, w, S(22));
+        y += S(32);
+        remember.move(x, y, w, S(22));
+        int bw = std::max(S(96), del.preferredWidth()), cw = std::max(S(96), cancel.preferredWidth());
+        cancel.move(r.right - S(20) - cw, r.bottom - S(52), cw, S(34));
+        del.move(r.right - S(20) - cw - S(8) - bw, r.bottom - S(52), bw, S(34));
+    }
+};
+
 class InputBox : public Dialog {
 public:
     Label lbl;
@@ -178,6 +204,60 @@ int askBox(HWND owner, const std::string& title, const std::string& text, const 
     if (!d.createDialog(owner, title, width, calc.bottom + S(100) + (d.rows - 1) * S(42))) return -1;
     d.build(buttons);
     return d.runModal();
+}
+
+int deleteChoiceBox(HWND owner, const std::string& title, const std::string& text, const std::string& deleteLabel) {
+    Settings& s = settings();
+    if (!s.deleteAsk) return s.deletePermanent ? 1 : 0;   // you told DDM to stop asking
+    DeleteBox d;
+    d.permanent = s.deletePermanent;
+    int width = S(520);
+    HDC dc = GetDC(nullptr);
+    RECT calc{0, 0, width - S(40), 0};
+    std::wstring wt = W(i18n::tr(text));
+    HGDIOBJ o = SelectObject(dc, fontUI());
+    DrawTextW(dc, wt.c_str(), -1, &calc, DT_CALCRECT | DT_WORDBREAK | DT_EDITCONTROL | DT_NOPREFIX);
+    SelectObject(dc, o);
+    ReleaseDC(nullptr, dc);
+    d.msgH = calc.bottom;
+    if (!d.createDialog(owner, title, width, calc.bottom + S(186))) return -1;
+    HWND hw = d.hwnd();
+    d.msg.create(hw, text);
+    d.msg.wrap = true;
+    d.optBin.radio = true;
+    d.optGone.radio = true;
+    d.optBin.create(hw, "Move it to the Recycle Bin, so I can restore it from there", !d.permanent);
+    d.optGone.create(hw, "Delete it permanently, right now (this can't be undone)", d.permanent);
+    d.remember.create(hw, "Remember my choice and stop asking", false);
+    d.optBin.onChange = [&d](bool on) { if (on) { d.permanent = false; d.optGone.set(false); } else d.optBin.set(true); };
+    d.optGone.onChange = [&d](bool on) { if (on) { d.permanent = true; d.optBin.set(false); } else d.optGone.set(true); };
+    d.del.create(hw, deleteLabel, BtnStyle::Primary);
+    d.cancel.create(hw, "Cancel");
+    d.del.onClick = [&d] { d.close(d.permanent ? 1 : 0); };
+    d.cancel.onClick = [&d] { d.close(-1); };
+    d.onEnter = d.del.onClick;
+    d.layout();
+    // in the middle of the window it belongs to, not of the screen, and never off the monitor
+    if (owner && IsWindowVisible(owner) && !IsIconic(owner)) {
+        RECT ow{}, me{};
+        GetWindowRect(owner, &ow);
+        GetWindowRect(hw, &me);
+        int ww = me.right - me.left, hh = me.bottom - me.top;
+        int x = ow.left + ((ow.right - ow.left) - ww) / 2, y = ow.top + ((ow.bottom - ow.top) - hh) / 2;
+        MONITORINFO mi{sizeof mi};
+        GetMonitorInfoW(MonitorFromWindow(owner, MONITOR_DEFAULTTONEAREST), &mi);
+        x = std::max<int>(mi.rcWork.left, std::min<int>(x, mi.rcWork.right - ww));
+        y = std::max<int>(mi.rcWork.top, std::min<int>(y, mi.rcWork.bottom - hh));
+        SetWindowPos(hw, nullptr, x, y, 0, 0, SWP_NOSIZE | SWP_NOZORDER | SWP_NOACTIVATE);
+    }
+    SetFocus(d.del.hwnd());
+    int r = d.runModal();
+    if (r >= 0) {   // what you picked this time is what the next one starts as
+        s.deletePermanent = r == 1;
+        if (d.remember.checked) s.deleteAsk = false;
+        saveSettings();
+    }
+    return r;
 }
 
 bool inputBox(HWND owner, const std::string& title, const std::string& label, std::string& value) {
@@ -1517,7 +1597,7 @@ public:
         styleLimitButtons();
     }
 
-    int bodyH() const { return details ? S(482) : S(414); }
+    int bodyH() const { return details ? S(507) : S(439); }   // 8 rows in the card (the Server row added one)
     SIZE outerSize() const {   // the window's size for bodyH() (with its own title bar: no Windows title bar on top)
         RECT r{0, 0, S(600), bodyH() + capH()};
         AdjustWindowRectEx(&r, static_cast<DWORD>(GetWindowLongW(h, GWL_STYLE)), FALSE, 0);
@@ -1774,11 +1854,20 @@ public:
         std::string rate = running ? formatKBps(glidedSpeed(id, t.speed)) : "—";
         std::string left = running && t.eta >= 0 ? formatDuration(t.eta) : "—";
         std::string resume = unknown ? "Checking…" : (t.resumable ? "Yes" : "No");
-        struct Row { const char* k; std::string v; COLORREF c; HFONT f; int kind; };   // kind: 0 text, 1 a name / address (never translated)
+        // Server: the country the address DDM is talking to belongs to, looked up in the table inside DDM.exe
+        if (t.serverIp != geoIp) { geoIp = t.serverIp; geoPlace = geoip::Place{}; geoDone = false; }
+        if (!geoDone && !geoIp.empty()) {
+            if (geoip::ready()) { geoPlace = geoip::of(geoIp); geoDone = true; }
+            else geoip::preload();                      // the first lookup loads the table, off this thread
+        }
+        std::string server = geoIp.empty() ? (running ? "Connecting…" : "—")
+                                           : (geoPlace.known() ? geoPlace.name : "Country not known");
+        struct Row { const char* k; std::string v; COLORREF c; HFONT f; int kind; };   // kind: 0 text, 1 a name / address (never translated), 2 the Server row
         Row rows[] = {{"URL", t.url, V.text, fontUI(), 1}, {"Status", st, stC, fontBold(), 0}, {"File size", size, V.text, fontUI(), 0},
                       {"Downloaded", got, V.text, fontBold(), 0}, {"Transfer rate", rate, V.text, fontUI(), 0}, {"Time left", left, V.text, fontUI(), 0},
-                      {"Resume capability", resume, unknown ? V.muted : t.resumable ? V.good : V.warn, fontBold(), 0}};
-        RECT box{pad, S(98), right, S(289)};
+                      {"Resume capability", resume, unknown ? V.muted : t.resumable ? V.good : V.warn, fontBold(), 0},
+                      {"Server", server, geoIp.empty() ? V.muted : V.text, fontUI(), 2}};
+        RECT box{pad, S(98), right, S(314)};
         card(dc, box, Sf(12), V.card, V.cardLine);
         int lw = S(150);
         for (const Row& rw : rows) { SIZE ks = textSize(dc, rw.k, fontUI()); lw = std::max(lw, static_cast<int>(ks.cx) + S(18)); }
@@ -1790,12 +1879,25 @@ public:
             RECT k{box.left + S(16), y, box.left + S(16) + lw, y + S(25)};
             text(dc, rw.k, k, V.muted, fontUI(), DT_VCENTER | DT_SINGLELINE);
             RECT v{box.left + S(16) + lw, y, box.right - S(16), y + S(25)};
-            if (rw.kind == 1) textName(dc, rw.v, v, rw.c, rw.f, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_PATH_ELLIPSIS);
+            if (rw.kind == 2 && !geoIp.empty()) {
+                RECT fr{v.left, y + S(6), v.left + S(21), y + S(20)};        // the flag, or a globe for a country DDM doesn't draw
+                std::string img = "CFLAG_";
+                for (char c : geoPlace.code) img += static_cast<char>(toupper(static_cast<unsigned char>(c)));
+                if (geoPlace.code.empty() || !drawResImage(dc, fr, img)) drawResImage(dc, fr, "CFLAG_ZZ");
+                v.left += S(29);
+                SIZE cs = textSize(dc, rw.v, rw.f);
+                text(dc, rw.v, v, rw.c, rw.f, DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
+                RECT hr{std::min<LONG>(v.left + cs.cx + S(12), v.right), y, v.right, y + S(25)};
+                std::string where = urlHost(t.url);
+                if (where.empty()) where = geoIp;
+                if (hr.right - hr.left > S(40)) textName(dc, where, hr, V.muted, fontSmall(), DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_PATH_ELLIPSIS);
+            }
+            else if (rw.kind == 1) textName(dc, rw.v, v, rw.c, rw.f, DT_LEFT | DT_VCENTER | DT_SINGLELINE | DT_PATH_ELLIPSIS);
             else text(dc, rw.v, v, rw.c, rw.f, DT_VCENTER | DT_SINGLELINE | DT_END_ELLIPSIS);
             y += S(25);
         }
         // the progress bar: green-blue while it downloads (stripes slide along), amber when paused, red on an error
-        RECT bar{pad, S(300), right, S(322)};
+        RECT bar{pad, S(325), right, S(347)};
         COLORREF a1 = V.accent, a2 = lookFor ? RGB(56, 189, 248) : RGB(14, 165, 233);
         if (t.state == State::Error) { a1 = RGB(220, 38, 38); a2 = RGB(248, 113, 113); }
         else if (paused() || t.state == State::Queued) { a1 = RGB(234, 140, 8); a2 = RGB(251, 191, 36); }
@@ -1812,14 +1914,14 @@ public:
             progressBar(dc, b, 1.0, V.track, a1, a2, Sf(11));
         }
         // under the bar: the connections and the best speed so far
-        RECT cap{pad, S(328), right, S(344)};
-        if (t.state == State::Error) { RECT er{pad, S(327), right, S(355)}; text(dc, t.error, er, V.bad, fontSmall(), DT_WORDBREAK | DT_END_ELLIPSIS); }
+        RECT cap{pad, S(353), right, S(369)};
+        if (t.state == State::Error) { RECT er{pad, S(352), right, S(380)}; text(dc, t.error, er, V.bad, fontSmall(), DT_WORDBREAK | DT_END_ELLIPSIS); }
         int conns = std::max(0, t.activeConnections);
         if (running && conns > 0) text(dc, std::to_string(conns) + (conns == 1 ? " connection" : " connections") + " · " + formatKBps(glidedSpeed(id, t.speed) / conns) + " each", cap, V.muted, fontSmall());
         if (peak > 0) text(dc, "Peak " + formatKBps(peak), cap, V.muted, fontSmall(), DT_RIGHT);
         if (!details) return;
         // each part of the file, filled as it arrives
-        RECT pcap{pad, S(358), right, S(374)};
+        RECT pcap{pad, S(383), right, S(399)};
         text(dc, "Parts of the file — filled as they arrive", pcap, V.muted, fontSmall());
         const int cells = 32;
         double cover[cells] = {0};
@@ -1841,12 +1943,16 @@ public:
         for (int i = 0; i < cells; i++) {
             int col = i % 16, row = i / 16;
             LONG cx0 = pad + static_cast<LONG>(col * (cw + S(3)) + 0.5), cx1 = pad + static_cast<LONG>(col * (cw + S(3)) + cw + 0.5);
-            RECT c{cx0, S(380) + row * S(19), cx1, S(380) + row * S(19) + S(15)};
+            RECT c{cx0, S(405) + row * S(19), cx1, S(405) + row * S(19) + S(15)};
             fillRound(dc, c, Sf(3), V.cellOff);
             double f = std::min(1.0, cover[i]);
             if (f > 0) { RECT d = c; d.right = c.left + std::max<LONG>(S(2), static_cast<LONG>((c.right - c.left) * f)); fillRound(dc, d, Sf(3), paused() ? V.warn : V.accent); }
         }
     }
+    std::string geoIp;        // the address the Server row was worked out from
+    geoip::Place geoPlace;    // and what came back, kept so painting doesn't look it up every frame
+    bool geoDone = false;
+
     bool paused() const { return t.state == State::Paused || t.state == State::Error; }
 
     void paintLimiter(HDC dc, RECT r) {

@@ -700,7 +700,8 @@ void App::newDownload(const LinkRequest& r0) {
     else if (isMegaLink(r.url)) {
         r.kind = "mega";
         if (isMegaFolderLink(r.url)) { ui::showMegaFolder(r); return; }
-    } else if (r.kind == "http" && r.source != "browser" && isVideoSite(r.url) && !isTorrentFile(r.url)) r.kind = "video";   // a pasted video page
+    } else if (r.kind == "http" && r.source != "browser" && !isTorrentFile(r.url) &&
+               (isVideoSite(r.url) || isStreamPlaylistUrl(r.url))) r.kind = "video";   // a pasted video page, or a stream's own playlist
     if (r.kind == "video" && !settings().catchVideos && r.source == "browser") return;
     if (ui::refreshTake(r)) return;   // the new link for a download waiting for Refresh Download Link
     if (!r.favicon.empty()) wantFavicon(urlSite(r.url), r.favicon);

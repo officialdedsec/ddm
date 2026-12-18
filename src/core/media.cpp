@@ -20,6 +20,14 @@
 
 namespace ddm {
 
+bool isStreamPlaylistUrl(const std::string& url) {
+    std::string l = lower(trim(url));
+    if (l.rfind("http://", 0) != 0 && l.rfind("https://", 0) != 0) return false;
+    size_t q = l.find_first_of("?#");                  // the query often carries a token; the path decides
+    if (q != std::string::npos) l = l.substr(0, q);
+    return endsWith(l, ".m3u8") || endsWith(l, ".m3u") || endsWith(l, ".mpd");
+}
+
 bool isVideoSite(const std::string& url) {
     static const char* sites[] = {"youtube.com", "youtu.be", "youtube-nocookie.com", "facebook.com", "fb.watch", "tiktok.com", "instagram.com", "twitter.com", "x.com",
                                   "vimeo.com", "dailymotion.com", "dai.ly", "twitch.tv", "reddit.com", "v.redd.it", "bilibili.com", "pinterest.com", "linkedin.com", "snapchat.com",
@@ -1579,6 +1587,31 @@ bool isStreamTask(const Task& t) {
 }
 
 } // namespace
+
+// Which file's pieces a stream download is filling, so Play while downloading can read them. "" means there
+// is nothing a player could make sense of yet.
+//
+// Only a stream whose picture and sound arrive together can be played while it downloads. Where a site keeps
+// them apart DDM fetches two streams and ffmpeg joins them at the end, so until that moment there is no one
+// file to play; and a download on its way to MP3 is not a video to watch at all.
+std::string streamPreviewFile(const Task& t) {
+    if (!isStreamTask(t)) return "";
+    if (!t.audioUrl.empty() || !t.convertTo.empty()) return "";
+    // fetch() writes to <base>.stream0.<ext>.pieces, and that extension is the stream's own - ts, m4s, mp4 -
+    // chosen by the plan, not by the name the finished video will carry. A download called stream.mp4 is
+    // being written as .stream0.ts.pieces, so guessing from the task's own extension looks in the wrong
+    // place and finds nothing. Look for the folder that is actually there instead.
+    struct Place { std::string dir, prefix; };
+    std::vector<Place> places;
+    if (!t.dir.empty()) places.push_back({t.dir, stem(t.fileName) + ".stream0."});
+    places.push_back({partsFolder(), (t.id.empty() ? std::string("video") : t.id) + ".stream0."});
+    const std::string tail = ".pieces";
+    for (const Place& p : places)
+        for (const std::string& name : listDir(p.dir))
+            if (name.size() > p.prefix.size() + tail.size() && startsWith(name, p.prefix) && endsWith(name, tail))
+                return joinPath(p.dir, name.substr(0, name.size() - tail.size()));
+    return "";
+}
 
 DownloadResult runVideoDownload(DownloadContext& ctx) {
     Task t;

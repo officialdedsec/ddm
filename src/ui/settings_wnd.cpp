@@ -86,6 +86,7 @@ public:
     std::vector<std::string> langCodes;   // the dropdown's languages ("" = Windows' language)
     DropDown *theme{}, *quality{}, *conns{}, *maxActive{}, *limit{}, *proxyMode{}, *cat{}, *backupEvery{};
     CheckBox *startWin{}, *prompt{}, *progress{}, *complete{}, *closeTray{}, *minTray{}, *allAdapters{}, *autoRetry{}, *autoResume{}, *autoExtract{};
+    CheckBox *delPerm{}, *delAsk{};
     CheckBox *seed{}, *sequential{}, *catchBrowser{}, *catchVideos{}, *clipboard{}, *backup{};
     Field *proxyHost{}, *proxyPort{}, *proxyUser{}, *proxyPass{}, *torPort{}, *boostCap{}, *folder{}, *exts{}, *baseFolder{}, *partsDir{}, *rules{};
     Field *peers{}, *activeTorrents{}, *upload{}, *types{}, *minKB{}, *skip{};
@@ -210,6 +211,10 @@ public:
         closeTray = check(0, "The close button (X) keeps DDM running in the tray", s.closeToTray);
         minTray = check(0, "Minimize to the tray", s.minimizeToTray);
         autoUpd = check(0, "Update DDM by itself (new versions install quietly when nothing is downloading)", s.autoUpdate);
+        delAsk = check(0, "Ask each time whether a deleted download\'s file goes to the Recycle Bin or for good", s.deleteAsk);
+        delPerm = check(0, "When it doesn\'t ask: delete the file for good, not to the Recycle Bin", s.deletePermanent);
+        pages[0].back().when = [this] { return !delAsk->checked; };
+        delAsk->onChange = [this](bool) { showTab(0); };
         minTarget = drop(0, "A download window's – button", {"Hides it in the tray", "Minimizes it to the taskbar"}, s.progressToTray ? 0 : 1, S(260), "Download windows");
         trayIcons = drop(0, "Download windows in the tray", {"Share DDM's icon (like IDM)", "Get an icon each"}, s.trayOneIcon ? 0 : 1, S(260));
         tabLimit = check(0, "Show the \"Speed limiter\" tab", s.tabLimiter);
@@ -583,6 +588,7 @@ public:
         static const char* qv[] = {"ask", "best", "1080", "720", "480", "360", "mp3"};
         s.videoQuality = qv[std::max(0, std::min(6, quality->selected))];
         s.startWithWindows = startWin->checked; s.showPrompt = prompt->checked; s.showProgress = progress->checked; s.showComplete = complete->checked;
+        s.deleteAsk = delAsk->checked; s.deletePermanent = delPerm->checked;
         s.closeToTray = closeTray->checked; s.minimizeToTray = minTray->checked;
         s.connections = connVals[static_cast<size_t>(std::max(0, conns->selected))];
         s.maxActive = maxActive->selected + 1;

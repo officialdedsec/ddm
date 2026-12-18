@@ -30,7 +30,7 @@ public:
     void start(const std::string& id);             // queued; runs when a slot is free
     void pause(const std::string& id);
     void stop(const std::string& id);              // like Pause, but Resume all and queues leave it stopped; a torrent also stops sharing
-    void remove(const std::string& id, bool deleteFile);
+    void remove(const std::string& id, bool deleteFile, bool permanent = false);   // permanent: for good, not the Recycle Bin
     void redownload(const std::string& id);        // from zero
     void refreshLink(const std::string& id, const std::string& newUrl);
     // Refresh Download Link: the new address (and the browser's cookies for it) for an interrupted download.

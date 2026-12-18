@@ -66,5 +66,33 @@ struct Progress { int64_t done = 0, estimate = -1; double speed = 0; int active 
 DownloadResult fetch(const RequestInfo& base, const Plan& plan, const std::string& outFile, int connections, int limitKBps,
                      std::atomic<bool>* stop, std::function<void(const Progress&)> onProgress, std::string& error);
 
+// How much of a stream can already be played, for Play while downloading.
+//
+// fetch() joins the pieces in order with nothing added, so the pieces already on disk, read from the start
+// with no gap, are byte for byte the beginning of the finished file - which means a player can read them as
+// they are. Pieces arrive out of order, so this is the unbroken run from the first one, not however many
+// have been fetched: with piece 3 still missing, only 0 to 2 can be played however many came after it.
+struct Ready {
+    std::vector<std::string> files;   // the initialization piece (when the stream has one), then 0, 1, 2…
+    std::vector<int64_t> sizes;       // each file's size, so a byte offset finds its file without a stat
+    int64_t bytes = 0;                // all of them together: what can be played right now
+    int pieces = 0;                   // how many media pieces that is (the init piece isn't counted)
+};
+// limit > 0 stops once that many pieces are found. The menu only needs to know whether there is anything to
+// play at all, and walking two thousand pieces of a long film on every right-click would be felt.
+Ready readyPrefix(const std::string& outFile, int limit = 0);
+
+// Sends the stream as it arrives, for Play while downloading.
+//
+// Walks the pieces from the first and hands their bytes to send(), then waits for the next one and carries on,
+// so a player reading the other end sees one continuous video that keeps growing. Returns when there is
+// nothing more coming (keepGoing() says the download stopped, or no new piece arrived for two minutes) or
+// when send() returns false because the player closed the connection.
+//
+// keepGoing: whether the download is still running or queued. Asked each time the end of what has arrived is
+// reached, so a paused or failed download ends the playback rather than hanging on it.
+void streamTo(const std::string& outFile, std::function<bool()> keepGoing,
+              std::function<bool(const char*, size_t)> send);
+
 } // namespace streams
 } // namespace ddm

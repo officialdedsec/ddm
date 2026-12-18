@@ -1,6 +1,7 @@
 #include "util.hpp"
 #include <windows.h>
 #include <shlobj.h>
+#include <shellapi.h>
 #include <knownfolders.h>
 #include <algorithm>
 #include <cctype>
@@ -416,5 +417,31 @@ void removeTree(const std::string& dir) {
         else { if (a & FILE_ATTRIBUTE_READONLY) SetFileAttributesW(W(p).c_str(), a & ~FILE_ATTRIBUTE_READONLY); if (a & FILE_ATTRIBUTE_DIRECTORY) RemoveDirectoryW(W(p).c_str()); else DeleteFileW(W(p).c_str()); }
     }
     RemoveDirectoryW(W(dir).c_str());
+}
+
+bool trashOrDelete(const std::string& path, bool permanent) {
+    if (path.size() < 4) return false;                          // never a drive root
+    if (!fileExists(path) && !dirExists(path)) return true;     // already gone
+    HRESULT co = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE);
+    std::wstring from = W(path);
+    from.push_back(L'\0');
+    SHFILEOPSTRUCTW op{};
+    op.wFunc = FO_DELETE;
+    op.pFrom = from.c_str();
+    op.fFlags = static_cast<FILEOP_FLAGS>(FOF_NOCONFIRMATION | FOF_SILENT | FOF_NOERRORUI | (permanent ? 0 : FOF_ALLOWUNDO));
+    int r = SHFileOperationW(&op);
+    bool ok = r == 0 && !op.fAnyOperationsAborted;
+    if (SUCCEEDED(co)) CoUninitialize();
+    if (!ok && permanent) {   // the shell said no (read-only, or a name it doesn't like): the plain way
+        DWORD a = GetFileAttributesW(W(path).c_str());
+        if (a != INVALID_FILE_ATTRIBUTES && (a & FILE_ATTRIBUTE_DIRECTORY)) removeTree(path);
+        else {
+            if (a != INVALID_FILE_ATTRIBUTES && (a & FILE_ATTRIBUTE_READONLY)) SetFileAttributesW(W(path).c_str(), a & ~FILE_ATTRIBUTE_READONLY);
+            DeleteFileW(W(path).c_str());
+        }
+        ok = !fileExists(path) && !dirExists(path);
+    }
+    if (!ok) logLine(std::string(permanent ? "delete " : "recycle ") + path + ": failed (" + std::to_string(r) + ")");
+    return ok;
 }
 } // namespace ddm

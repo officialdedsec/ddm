@@ -427,7 +427,7 @@ void Engine::pause(const std::string& id) {
     fire(EngineEvent::Changed, id);
 }
 
-void Engine::remove(const std::string& id, bool deleteFile) {
+void Engine::remove(const std::string& id, bool deleteFile, bool permanent) {
     queues::removeTask(id);
     stopSeeding(id);
     std::shared_ptr<Task> t;
@@ -442,25 +442,14 @@ void Engine::remove(const std::string& id, bool deleteFile) {
     }
     dirty = true;
     fire(EngineEvent::Removed, id);   // gone from the list at once; the files are cleaned up behind the scenes
-    auto clean = [this, id, t, deleteFile] {
+    auto clean = [this, id, t, deleteFile, permanent] {
         // its worker lets go of the part file first (at most 10 s)
         for (int i = 0; i < 200; i++) { { std::lock_guard<std::mutex> g(mu); if (!stops.count(id)) break; } Sleep(50); }
         deleteLeftovers(*t);
         if (deleteFile && t->state == State::Complete && !t->fileName.empty()) {
-            // to the Recycle Bin, never a hard delete
+            // to the Recycle Bin, or for good when that is what you chose
             std::string p = t->path();
-            if (fileExists(p) || dirExists(p)) {
-                HRESULT co = CoInitializeEx(nullptr, COINIT_APARTMENTTHREADED | COINIT_DISABLE_OLE1DDE);
-                std::wstring from = W(p);
-                from.push_back(L'\0');
-                SHFILEOPSTRUCTW op{};
-                op.wFunc = FO_DELETE;
-                op.pFrom = from.c_str();
-                op.fFlags = FOF_ALLOWUNDO | FOF_NOCONFIRMATION | FOF_SILENT | FOF_NOERRORUI;
-                int r = SHFileOperationW(&op);
-                if (r != 0 || op.fAnyOperationsAborted) logLine("recycle " + p + ": failed (" + std::to_string(r) + ")");
-                if (SUCCEEDED(co)) CoUninitialize();
-            }
+            if (fileExists(p) || dirExists(p)) trashOrDelete(p, permanent);
         }
     };
     if (running) std::thread(clean).detach(); else clean();
@@ -1064,13 +1053,10 @@ void Engine::restart(const std::string& id) {
     for (int i = 0; i < 100; i++) { { std::lock_guard<std::mutex> g(mu); if (!stops.count(id)) break; } Sleep(50); }
     std::string part, done;
     { std::lock_guard<std::mutex> g(mu); part = t->partPath(); done = t->path(); }
-    auto recycle = [](const std::string& p) {
+    bool perm = settings().deletePermanent;   // the way you last chose to delete a downloaded file
+    auto recycle = [perm](const std::string& p) {
         if (!fileExists(p) && !dirExists(p)) return;
-        std::wstring from = W(p);
-        from.push_back(0);
-        SHFILEOPSTRUCTW op{};
-        op.wFunc = FO_DELETE; op.pFrom = from.c_str(); op.fFlags = FOF_ALLOWUNDO | FOF_NOCONFIRMATION | FOF_SILENT | FOF_NOERRORUI;
-        SHFileOperationW(&op);
+        trashOrDelete(p, perm);
     };
     recycle(part);
     if (t->state == State::Complete || t->kind == "torrent") recycle(done);

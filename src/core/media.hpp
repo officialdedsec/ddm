@@ -66,6 +66,13 @@ bool probeVideo(const VideoRequest& r, VideoInfo& out, std::function<void(const 
 DownloadResult runVideoDownload(DownloadContext& ctx);
 
 bool isVideoSite(const std::string& url);
+
+// A link that is itself a stream playlist rather than a page: .m3u8 (HLS), .m3u, or .mpd (DASH).
+//
+// Pasted on its own, such a link used to be saved as what it literally is - a text file of a few hundred
+// bytes - which is never what anyone wanted. People do paste these: the Cat-Catch extension and similar
+// tools hand them out, and a site's stream found by hand is one of these too.
+bool isStreamPlaylistUrl(const std::string& url);
 // Sites that show video after video on one page (feeds, reels): the page's address may still name the previous video.
 bool isFeedSite(const std::string& url);
 // The video's own page for a player that sits inside another page (or keeps one address for every video): from the
@@ -94,5 +101,9 @@ int saveSubtitles(const std::string& videoPath, const std::vector<SubTrack>& pic
                   const std::string& cookies, const std::string& userAgent, std::string& error);
 // A language's own name for a code ("en" -> "English"); the code itself when unknown.
 std::string languageName(const std::string& code);
+
+// The file whose pieces a stream (HLS / DASH) download is filling, for Play while downloading; "" when the
+// download is not a stream, or its picture and sound arrive apart and only join at the end.
+std::string streamPreviewFile(const Task& t);
 
 } // namespace ddm

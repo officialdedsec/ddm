@@ -35,6 +35,8 @@ struct Settings {
     bool detailsOpen = true;           // how the download window last had Show details: what a new one starts as
     int progressW = 0, progressH = 0;         // the download window's size, as the person last left it (0 = never changed)
     int progressCompactW = 0, progressCompactH = 0;   // and its size with the details hidden
+    bool deletePermanent = false;      // deleting a downloaded file: for good, instead of the Recycle Bin
+    bool deleteAsk = true;             // ask which of the two each time (off once you ticked "Remember my choice")
     bool startWithWindows = true;
     bool closeToTray = true;
     bool minimizeToTray = true;

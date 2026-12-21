@@ -1,16 +1,24 @@
 <p align="center">
   <img src="screenshots/ddm-icon.png" width="110" alt="DDM - DedSec Download Manager logo">
 </p>
-> 📱 **Also on Android** → [DDM for Android](https://github.com/officialdedsec/ddm-android)
+
+<p align="center">
+  <b>📱 Also on Android →</b>
+  <a href="https://github.com/officialdedsec/ddm-android"><b>DDM for Android</b></a>
+</p>
+
 <h1 align="center">DDM — DedSec Download Manager</h1>
 
 <p align="center">
   <b>The fast, secure download manager and video downloader for Windows — a modern IDM alternative.</b><br>
   Up to 32 connections per file · YouTube, TikTok, Facebook, Instagram and other video sites · Torrents · MEGA · Phone remote<br>
   Windows 11 · 10 · 8.1 · 8 · 7 &nbsp;|&nbsp; Chrome · Edge · Firefox · Opera · Brave · Vivaldi
-  
-  ⭐ **Enjoying DDM? Show your support by giving it a star!**
-  DDM is completely ad-free and has no marketing budget. Every star helps more people discover the project, grow the community, and keep it moving forward. Your support truly makes a difference!
+</p>
+
+<p align="center">
+  ⭐ <b>Enjoying DDM? Show your support by giving it a star!</b><br>
+  DDM is completely ad-free and has no marketing budget. Every star helps more people discover the
+  project, grow the community, and keep it moving forward. Your support truly makes a difference!
 </p>
 
 <p align="center">

@@ -8,7 +8,7 @@
   <b>The fast, secure download manager and video downloader for Windows — a modern IDM alternative.</b><br>
   Up to 32 connections per file · YouTube, TikTok, Facebook, Instagram and other video sites · Torrents · MEGA · Phone remote<br>
   Windows 11 · 10 · 8.1 · 8 · 7 &nbsp;|&nbsp; Chrome · Edge · Firefox · Opera · Brave · Vivaldi
-  
+  > 📱 **Also on Android** → [DDM for Android](https://github.com/officialdedsec/ddm-android)
   ⭐ **Enjoying DDM? Show your support by giving it a star!**
   DDM is completely ad-free and has no marketing budget. Every star helps more people discover the project, grow the community, and keep it moving forward. Your support truly makes a difference!
 </p>
